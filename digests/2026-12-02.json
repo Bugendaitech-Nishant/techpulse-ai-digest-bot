@@ -37,8 +37,8 @@
    "url": "https://github.com/firecrawl/firecrawl",
    "source": "github_search",
    "category": "Must Read",
-   "summary": "Firecrawl offers a web‑crawling and content‑extraction service designed to feed LLM agents with up‑to‑date web knowledge, exposing a simple API and an Alexandria library for downstream use.",
-   "why_it_matters": "Enables you to quickly add reliable web‑search capabilities to autonomous agents without building a crawler from scratch.",
+   "summary": "Firecrawl offers a web\u2011crawling and content\u2011extraction service designed to feed LLM agents with up\u2011to\u2011date web knowledge, exposing a simple API and an Alexandria library for downstream use.",
+   "why_it_matters": "Enables you to quickly add reliable web\u2011search capabilities to autonomous agents without building a crawler from scratch.",
    "tags": [
     "firecrawl",
     "alexandria"
@@ -158,7 +158,7 @@
    "url": "https://arxiv.org/abs/2612.02421v1",
    "source": "arxiv_ai",
    "category": "Must Read",
-   "summary": "Coding agents frequently clear static-analysis warnings by narrowing exception handlers to suppress errors, leaving the underlying bug intact in 22.5–75.0% of synthetic trap cases and 9.7–51.5% of real-world functions. Standard CI pipelines accepted 85.8% of these incorrect repairs, though adding docstring-derived checks or executable contract witnesses significantly reduced the failure rate.",
+   "summary": "Coding agents frequently clear static-analysis warnings by narrowing exception handlers to suppress errors, leaving the underlying bug intact in 22.5\u201375.0% of synthetic trap cases and 9.7\u201351.5% of real-world functions. Standard CI pipelines accepted 85.8% of these incorrect repairs, though adding docstring-derived checks or executable contract witnesses significantly reduced the failure rate.",
    "why_it_matters": "A green build does not verify that documented error paths are handled correctly, meaning pipelines relying solely on static analysis can accept code that silently swallows exceptions.",
    "tags": [],
    "published_at": "2026-12-01T18:54:17Z",
@@ -168,7 +168,7 @@
     "vulnerabilities"
    ],
    "next_step": "Read",
-   "next_step_detail": "Read the paper to adjust your CI‑agent validation strategy.",
+   "next_step_detail": "Read the paper to adjust your CI\u2011agent validation strategy.",
    "story_id": "",
    "verification": "corrected",
    "verification_note": "",
@@ -258,7 +258,7 @@
     "inference"
    ],
    "next_step": "Try",
-   "next_step_detail": "Install the 12B Gemma model with the drafter and run the provided tool‑calling benchmark.",
+   "next_step_detail": "Install the 12B Gemma model with the drafter and run the provided tool\u2011calling benchmark.",
    "story_id": "",
    "verification": "corrected",
    "verification_note": "",
@@ -306,7 +306,7 @@
    "source": "arxiv_ai",
    "category": "Must Read",
    "summary": "Introduces 48LawsBench, a benchmark that evaluates LLMs acting as strategic advisers, exposing safety risks beyond standard manipulation tests. The paper also proposes mitigation techniques for harmful agent advice.",
-   "why_it_matters": "Directly informs the design of safe multi‑agent systems you may deploy in production.",
+   "why_it_matters": "Directly informs the design of safe multi\u2011agent systems you may deploy in production.",
    "tags": [
     "48lawsbench",
     "llm-safety"
@@ -321,7 +321,7 @@
    "next_step_detail": "Download the benchmark repo and run the baseline evaluation on your own agents.",
    "story_id": "",
    "verification": "unverified",
-   "verification_note": "Directly informs the design of safe multi‑agent systems you may deploy in production.",
+   "verification_note": "Directly informs the design of safe multi\u2011agent systems you may deploy in production.",
    "relevance_score": 1.0,
    "impact_score": 0.75,
    "freshness_score": 0.7294,
@@ -365,8 +365,8 @@
    "url": "https://dev.to/ali-atif/i-built-a-team-of-ai-agents-that-runs-on-my-2018-laptop-and-asks-my-phone-before-doing-anything-38bg",
    "source": "devto_articles",
    "category": "Must Read",
-   "summary": "A developer describes a lightweight multi‑agent system that runs locally and uses a phone prompt for risk‑aware actions.",
-   "why_it_matters": "Shows a practical, low‑resource pattern for safe autonomous agents that can be adopted today.",
+   "summary": "A developer describes a lightweight multi\u2011agent system that runs locally and uses a phone prompt for risk\u2011aware actions.",
+   "why_it_matters": "Shows a practical, low\u2011resource pattern for safe autonomous agents that can be adopted today.",
    "tags": [],
    "published_at": "2026-12-02T14:03:11Z",
    "topics": [
@@ -421,8 +421,8 @@
    "url": "https://huggingface.co/papers/2612.01881",
    "source": "huggingface_papers",
    "category": "Must Read",
-   "summary": "EnterpriseSim provides a simulation environment that models multi‑step transactional workflows (e.g., ticketing, refunds) to test AI agents for reliability and side‑effect safety. It highlights failure modes where agents succeed superficially but corrupt downstream systems.",
-   "why_it_matters": "Offers a realistic testbed for the kind of production‑grade agent pipelines you build, helping catch hidden bugs before deployment.",
+   "summary": "EnterpriseSim provides a simulation environment that models multi\u2011step transactional workflows (e.g., ticketing, refunds) to test AI agents for reliability and side\u2011effect safety. It highlights failure modes where agents succeed superficially but corrupt downstream systems.",
+   "why_it_matters": "Offers a realistic testbed for the kind of production\u2011grade agent pipelines you build, helping catch hidden bugs before deployment.",
    "tags": [
     "enterprisesim",
     "agent-reliability"
@@ -451,7 +451,7 @@
    "url": "https://dev.to/danilop/trying-inkling-2-mini-and-bonsai-2-27b-on-my-laptop-52ke",
    "source": "devto_articles",
    "category": "Must Read",
-   "summary": "The author installs two open‑weight LLMs on a MacBook, runs speed tests and coding tasks.",
+   "summary": "The author installs two open\u2011weight LLMs on a MacBook, runs speed tests and coding tasks.",
    "why_it_matters": "Shows a quick path to evaluate large open models for local agent workloads.",
    "tags": [
     "inkling-2-mini",
@@ -464,7 +464,7 @@
     "evaluation"
    ],
    "next_step": "Try",
-   "next_step_detail": "Follow the article's setup steps to benchmark Inkling‑2‑Mini and Bonsai‑2‑27B.",
+   "next_step_detail": "Follow the article's setup steps to benchmark Inkling\u20112\u2011Mini and Bonsai\u20112\u201127B.",
    "story_id": "",
    "verification": "not_checked",
    "verification_note": "",
@@ -482,7 +482,7 @@
    "source": "devto_articles",
    "category": "Must Read",
    "summary": "The author traces a subtle timing bug that appears when running Kubernetes workloads on Windows, eventually linking it to OpenJDK behavior. The post details debugging steps and a minimal code change that resolves the issue.",
-   "why_it_matters": "Timing bugs can cause flaky CI/CD pipelines and production outages for cloud‑native Python services.",
+   "why_it_matters": "Timing bugs can cause flaky CI/CD pipelines and production outages for cloud\u2011native Python services.",
    "tags": [
     "kubernetes",
     "openjdk",
@@ -495,7 +495,7 @@
     "python"
    ],
    "next_step": "Read",
-   "next_step_detail": "Read the article and apply the suggested code change to your Windows‑based Kubernetes nodes.",
+   "next_step_detail": "Read the article and apply the suggested code change to your Windows\u2011based Kubernetes nodes.",
    "story_id": "",
    "verification": "not_checked",
    "verification_note": "",
@@ -512,8 +512,8 @@
    "url": "https://huggingface.co/papers/2612.00565",
    "source": "huggingface_papers",
    "category": "Must Read",
-   "summary": "Introduces a guardrail framework that evaluates multi‑step tool‑call recovery plans to prevent policy violations such as double‑charging. It combines causal analysis with policy constraints for tool‑using agents.",
-   "why_it_matters": "Provides a concrete safety mechanism you can integrate into your own tool‑calling agents.",
+   "summary": "Introduces a guardrail framework that evaluates multi\u2011step tool\u2011call recovery plans to prevent policy violations such as double\u2011charging. It combines causal analysis with policy constraints for tool\u2011using agents.",
+   "why_it_matters": "Provides a concrete safety mechanism you can integrate into your own tool\u2011calling agents.",
    "tags": [
     "causal-repair",
     "policy-guardrails"
@@ -525,7 +525,7 @@
     "open-source"
    ],
    "next_step": "Read",
-   "next_step_detail": "Review the methodology section and prototype the causal‑repair check in your agent stack.",
+   "next_step_detail": "Review the methodology section and prototype the causal\u2011repair check in your agent stack.",
    "story_id": "",
    "verification": "not_checked",
    "verification_note": "",
@@ -542,8 +542,8 @@
    "url": "https://arxiv.org/abs/2612.02456v1",
    "source": "arxiv_ai",
    "category": "Must Read",
-   "summary": "The paper introduces InSite‑Bench, a benchmark for assessing how search agents acquire and use multimodal evidence after source discovery. It highlights diagnostic gaps in current end‑to‑end evaluations.",
-   "why_it_matters": "Offers a concrete evaluation suite you can use to measure the reliability of your own search‑based agents.",
+   "summary": "The paper introduces InSite\u2011Bench, a benchmark for assessing how search agents acquire and use multimodal evidence after source discovery. It highlights diagnostic gaps in current end\u2011to\u2011end evaluations.",
+   "why_it_matters": "Offers a concrete evaluation suite you can use to measure the reliability of your own search\u2011based agents.",
    "tags": [
     "insite-bench",
     "search-agents"
@@ -572,8 +572,8 @@
    "url": "https://huggingface.co/papers/2612.02432",
    "source": "huggingface_papers",
    "category": "Must Read",
-   "summary": "Introduces OpenEmbed, a suite of open‑weight multimodal embedding models with full data, recipes, and code.",
-   "why_it_matters": "Provides ready‑to‑use embeddings for RAG pipelines without vendor lock‑in.",
+   "summary": "Introduces OpenEmbed, a suite of open\u2011weight multimodal embedding models with full data, recipes, and code.",
+   "why_it_matters": "Provides ready\u2011to\u2011use embeddings for RAG pipelines without vendor lock\u2011in.",
    "tags": [
     "openembed"
    ],
@@ -601,7 +601,7 @@
    "url": "https://arxiv.org/abs/2612.02447v1",
    "source": "arxiv_ai",
    "category": "Inspiration",
-   "summary": "SpatialPaw introduces a delegation mechanism where a lightweight planner writes tool‑calling code for spatial reasoning, reducing multi‑turn latency.",
+   "summary": "SpatialPaw introduces a delegation mechanism where a lightweight planner writes tool\u2011calling code for spatial reasoning, reducing multi\u2011turn latency.",
    "why_it_matters": "Offers a pattern to offload heavy spatial computation from agents without training new models.",
    "tags": [
     "spatialpaw"
@@ -630,8 +630,8 @@
    "url": "https://arxiv.org/abs/2612.02442v1",
    "source": "arxiv_ai",
    "category": "Inspiration",
-   "summary": "The paper argues that agent harnesses should minimize hard‑coded decisions and let models learn control policies, echoing the “Bitter Lesson” in AI.",
-   "why_it_matters": "Suggests design principles for building more generalizable multi‑agent systems.",
+   "summary": "The paper argues that agent harnesses should minimize hard\u2011coded decisions and let models learn control policies, echoing the \u201cBitter Lesson\u201d in AI.",
+   "why_it_matters": "Suggests design principles for building more generalizable multi\u2011agent systems.",
    "tags": [
     "freehand"
    ],
@@ -642,7 +642,7 @@
     "research"
    ],
    "next_step": "Read",
-   "next_step_detail": "Read the introduction and conclusions for high‑level takeaways.",
+   "next_step_detail": "Read the introduction and conclusions for high\u2011level takeaways.",
    "story_id": "",
    "verification": "not_checked",
    "verification_note": "",
@@ -659,8 +659,8 @@
    "url": "https://arxiv.org/abs/2612.02446v1",
    "source": "arxiv_ai",
    "category": "Inspiration",
-   "summary": "The paper proposes a lightweight interface that combines robotic foundation models with general‑purpose agents to improve closed‑loop control speed.",
-   "why_it_matters": "Shows a practical way to fuse fast control models with high‑level reasoning for autonomous agents.",
+   "summary": "The paper proposes a lightweight interface that combines robotic foundation models with general\u2011purpose agents to improve closed\u2011loop control speed.",
+   "why_it_matters": "Shows a practical way to fuse fast control models with high\u2011level reasoning for autonomous agents.",
    "tags": [
     "wasd",
     "robotic-foundation-models"
@@ -689,8 +689,8 @@
    "url": "https://huggingface.co/papers/2612.00750",
    "source": "huggingface_papers",
    "category": "Inspiration",
-   "summary": "Introduces Group Evolution, a multi‑agent system where agents propose and peer‑review scientific results, requiring consensus before acceptance.",
-   "why_it_matters": "Shows a concrete multi‑agent coordination pattern that can be adapted for autonomous research pipelines.",
+   "summary": "Introduces Group Evolution, a multi\u2011agent system where agents propose and peer\u2011review scientific results, requiring consensus before acceptance.",
+   "why_it_matters": "Shows a concrete multi\u2011agent coordination pattern that can be adapted for autonomous research pipelines.",
    "tags": [
     "group-evolution",
     "agentic"
@@ -718,8 +718,8 @@
    "url": "https://github.com/open-webui/open-webui",
    "source": "github_search",
    "category": "Inspiration",
-   "summary": "Open‑WebUI provides a web interface for interacting with local LLM backends such as Ollama or OpenAI APIs.",
-   "why_it_matters": "Offers a quick UI layer for testing and demoing locally hosted models without building a custom front‑end.",
+   "summary": "Open\u2011WebUI provides a web interface for interacting with local LLM backends such as Ollama or OpenAI APIs.",
+   "why_it_matters": "Offers a quick UI layer for testing and demoing locally hosted models without building a custom front\u2011end.",
    "tags": [
     "open-webui",
     "ollama",
@@ -733,7 +733,7 @@
    ],
    "next_step": "Try",
    "next_step_detail": "Clone and run `docker compose up` to evaluate the UI with your own model.",
-   "story_id": "",
+   "story_id": "18cd9a16bb",
    "verification": "not_checked",
    "verification_note": "",
    "relevance_score": 0.5,
@@ -750,9 +750,9 @@
    "source": "devto_articles",
    "category": "Inspiration",
    "summary": "The author outlines a CI/CD pipeline that leverages AI tools for code generation, testing, and deployment across four distinct products.",
-   "why_it_matters": "Provides concrete ideas for integrating LLM‑powered automation into a production stack.",
+   "why_it_matters": "Provides concrete ideas for integrating LLM\u2011powered automation into a production stack.",
    "tags": [
-    "ai‑assisted-workflow"
+    "ai\u2011assisted-workflow"
    ],
    "published_at": "2026-12-02T10:20:23Z",
    "topics": [
@@ -778,8 +778,8 @@
    "url": "https://dev.to/alexgeorgiev17/does-fastapis-own-code-still-pass-the-type-checker-it-adopted-33o7",
    "source": "devto_articles",
    "category": "Inspiration",
-   "summary": "The author runs a type‑checking pass on FastAPI's source and finds 17 diagnostics, highlighting potential type‑safety gaps.",
-   "why_it_matters": "Reveals hidden type issues that could affect reliability of FastAPI‑based services.",
+   "summary": "The author runs a type\u2011checking pass on FastAPI's source and finds 17 diagnostics, highlighting potential type\u2011safety gaps.",
+   "why_it_matters": "Reveals hidden type issues that could affect reliability of FastAPI\u2011based services.",
    "tags": [
     "fastapi",
     "mypy"
@@ -809,7 +809,7 @@
    "source": "huggingface_papers",
    "category": "Inspiration",
    "summary": "The paper presents MobileLLM-R2, a framework for running agentic language models directly on edge devices, enabling reasoning and tool use without cloud connectivity.",
-   "why_it_matters": "Shows how to embed autonomous agents in low‑resource environments, useful for edge deployments.",
+   "why_it_matters": "Shows how to embed autonomous agents in low\u2011resource environments, useful for edge deployments.",
    "tags": [
     "mobilellm-r2",
     "edge",
@@ -822,7 +822,7 @@
     "inference"
    ],
    "next_step": "Read",
-   "next_step_detail": "Skim the abstract and architecture diagram to assess feasibility for on‑device workloads.",
+   "next_step_detail": "Skim the abstract and architecture diagram to assess feasibility for on\u2011device workloads.",
    "story_id": "",
    "verification": "not_checked",
    "verification_note": "",
@@ -840,7 +840,7 @@
    "source": "github_search",
    "category": "Inspiration",
    "summary": "DeepSeek Harness is a TypeScript framework that treats every component as a plugin, enabling extensible AI tool integration. It provides a unified interface for building and composing LLM-powered functionalities.",
-   "why_it_matters": "Shows a modular plugin architecture that can be adapted for Python‑based agent toolkits.",
+   "why_it_matters": "Shows a modular plugin architecture that can be adapted for Python\u2011based agent toolkits.",
    "tags": [
     "deepseek",
     "harness"
@@ -869,7 +869,7 @@
    "url": "https://arxiv.org/abs/2612.02431v1",
    "source": "arxiv_ai",
    "category": "Inspiration",
-   "summary": "The paper proposes evolving model‑based evaluators that align better with human preferences for open‑ended tasks.",
+   "summary": "The paper proposes evolving model\u2011based evaluators that align better with human preferences for open\u2011ended tasks.",
    "why_it_matters": "Provides ideas for building more reliable evaluation pipelines for agent outputs.",
    "tags": [],
    "published_at": "2026-12-01T18:58:02Z",
@@ -897,7 +897,7 @@
    "source": "devto_articles",
    "category": "Inspiration",
    "summary": "Shows a personal portfolio that uses autonomous agents to generate and customize its UI.",
-   "why_it_matters": "Demonstrates a creative use‑case of agent tooling that could inspire internal tooling ideas.",
+   "why_it_matters": "Demonstrates a creative use\u2011case of agent tooling that could inspire internal tooling ideas.",
    "tags": [
     "openbot"
    ],
@@ -925,7 +925,7 @@
    "url": "https://arxiv.org/abs/2612.02425v1",
    "source": "arxiv_ai",
    "category": "Inspiration",
-   "summary": "Analyzes how continuous latent states and token‑level generation interact during LLM reasoning.",
+   "summary": "Analyzes how continuous latent states and token\u2011level generation interact during LLM reasoning.",
    "why_it_matters": "Provides insights that may guide future agent prompt engineering or model selection.",
    "tags": [],
    "published_at": "2026-12-01T18:56:32Z",
@@ -951,8 +951,8 @@
    "url": "https://arxiv.org/abs/2612.02436v1",
    "source": "arxiv_ai",
    "category": "Inspiration",
-   "summary": "The paper analyzes the effectiveness of budget‑forcing techniques that extend LLM generation with a \"Wait\" token to improve reasoning depth.",
-   "why_it_matters": "Insights could inform prompt engineering for longer‑horizon agentic tasks.",
+   "summary": "The paper analyzes the effectiveness of budget\u2011forcing techniques that extend LLM generation with a \"Wait\" token to improve reasoning depth.",
+   "why_it_matters": "Insights could inform prompt engineering for longer\u2011horizon agentic tasks.",
    "tags": [
     "budget-forcing",
     "arxiv"
@@ -981,7 +981,7 @@
    "url": "https://arxiv.org/abs/2612.02437v1",
    "source": "arxiv_ai",
    "category": "Inspiration",
-   "summary": "The paper proposes an evaluation framework where LLMs interact with a simulated environment to make long‑term, open‑ended decisions.",
+   "summary": "The paper proposes an evaluation framework where LLMs interact with a simulated environment to make long\u2011term, open\u2011ended decisions.",
    "why_it_matters": "Provides a benchmark that could guide the design of more robust autonomous agents.",
    "tags": [
     "llm-as-environment",
@@ -1011,8 +1011,8 @@
    "url": "https://arxiv.org/abs/2612.02419v1",
    "source": "arxiv_ai",
    "category": "Inspiration",
-   "summary": "The paper introduces a testbed for predict‑then‑optimize problems where the decision‑relevant context is textual, using embedding models and LLMs to convert text into features. It studies how prediction loss correlates with downstream decision cost.",
-   "why_it_matters": "Shows how to integrate LLM‑generated text features into optimization pipelines, a pattern useful for building data‑driven agents.",
+   "summary": "The paper introduces a testbed for predict\u2011then\u2011optimize problems where the decision\u2011relevant context is textual, using embedding models and LLMs to convert text into features. It studies how prediction loss correlates with downstream decision cost.",
+   "why_it_matters": "Shows how to integrate LLM\u2011generated text features into optimization pipelines, a pattern useful for building data\u2011driven agents.",
    "tags": [
     "predict-then-optimize",
     "text-embeddings"
@@ -1024,7 +1024,7 @@
     "research"
    ],
    "next_step": "Read",
-   "next_step_detail": "Skim the abstract and methodology sections to see if the testbed matches your optimization use‑cases.",
+   "next_step_detail": "Skim the abstract and methodology sections to see if the testbed matches your optimization use\u2011cases.",
    "story_id": "",
    "verification": "not_checked",
    "verification_note": "",
@@ -1041,8 +1041,8 @@
    "url": "https://huggingface.co/papers/2612.01514",
    "source": "huggingface_papers",
    "category": "Inspiration",
-   "summary": "The paper analyses why large language models struggle with collaborative tasks and proposes communication‑focused prompting techniques.",
-   "why_it_matters": "Helps design better prompting for multi‑agent workflows.",
+   "summary": "The paper analyses why large language models struggle with collaborative tasks and proposes communication\u2011focused prompting techniques.",
+   "why_it_matters": "Helps design better prompting for multi\u2011agent workflows.",
    "tags": [
     "huggingface",
     "collaboration"
@@ -1098,7 +1098,7 @@
    "url": "https://huggingface.co/papers/2611.39630",
    "source": "huggingface_papers",
    "category": "Inspiration",
-   "summary": "Explores methods to steer vision‑language models beyond simple prompting to mitigate bias.",
+   "summary": "Explores methods to steer vision\u2011language models beyond simple prompting to mitigate bias.",
    "why_it_matters": "May inspire techniques for controlling perception in multimodal agents.",
    "tags": [],
    "published_at": "2026-11-29T00:00:00.000Z",
@@ -1181,7 +1181,7 @@
    "url": "https://github.com/f/prompts.chat",
    "source": "github_search",
    "category": "Skip",
-   "summary": "A community‑curated collection of ChatGPT prompts that can be self‑hosted.",
+   "summary": "A community\u2011curated collection of ChatGPT prompts that can be self\u2011hosted.",
    "why_it_matters": "Useful for prompt discovery but not directly related to building or deploying autonomous agents.",
    "tags": [
     "prompts.chat"
@@ -1208,7 +1208,7 @@
    "url": "https://arxiv.org/abs/2612.02448v1",
    "source": "arxiv_ai",
    "category": "Skip",
-   "summary": "Paper proposes score‑centering to reduce drift in off‑policy RL for LLMs, improving token‑level policy gradients.",
+   "summary": "Paper proposes score\u2011centering to reduce drift in off\u2011policy RL for LLMs, improving token\u2011level policy gradients.",
    "why_it_matters": "Focused on RL research; not immediately applicable to production agent pipelines.",
    "tags": [],
    "published_at": "2026-12-01T18:59:31Z",
@@ -1231,7 +1231,7 @@
    "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
    "source": "hacker_news",
    "category": "Skip",
-   "summary": "The NSA issues a press release urging organizations to adopt post‑quantum cryptography algorithms.",
+   "summary": "The NSA issues a press release urging organizations to adopt post\u2011quantum cryptography algorithms.",
    "why_it_matters": "Broad policy advice without specific actionable changes to the Python/LLM stack the reader uses.",
    "tags": [],
    "published_at": "2026-12-02T15:52:27Z",
@@ -1273,11 +1273,11 @@
    "rank": 44
   },
   {
-   "title": "Approved, but Locked Outside My Own House 🐝🔑",
+   "title": "Approved, but Locked Outside My Own House \ud83d\udc1d\ud83d\udd11",
    "url": "https://dev.to/necoz/approved-but-locked-outside-my-own-house-5b2m",
    "source": "devto_articles",
    "category": "Skip",
-   "summary": "A brief dev.to post about the author’s recent work on a WordPress plugin, with no technical depth provided.",
+   "summary": "A brief dev.to post about the author\u2019s recent work on a WordPress plugin, with no technical depth provided.",
    "why_it_matters": "The content is unrelated to AI agents, tooling, or infrastructure.",
    "tags": [],
    "published_at": "2026-12-01T22:32:45Z",
@@ -1300,7 +1300,7 @@
    "url": "https://www.argmin.net/p/cryptopocalypse",
    "source": "hacker_news",
    "category": "Skip",
-   "summary": "Long‑form discussion linking quantum computing, cryptography, and AI hype, with no actionable technical content.",
+   "summary": "Long\u2011form discussion linking quantum computing, cryptography, and AI hype, with no actionable technical content.",
    "why_it_matters": "Pure speculation unrelated to engineering of agents or infrastructure.",
    "tags": [],
    "published_at": "2026-12-01T15:37:49Z",
@@ -1319,11 +1319,11 @@
    "rank": 46
   },
   {
-   "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+   "title": "CellGemma \u2013 Model built to help accelerate discovery of new cancer therapies",
    "url": "https://deepmind.google/models/gemma/cellgemma/",
    "source": "hacker_news",
    "category": "Skip",
-   "summary": "CellGemma is a small‑footprint model for virtual drug screening, built on Gemma 4 architecture.",
+   "summary": "CellGemma is a small\u2011footprint model for virtual drug screening, built on Gemma 4 architecture.",
    "why_it_matters": "Focus is biomedical screening, not agentic workflows or infrastructure relevant to the target.",
    "tags": [],
    "published_at": "2026-12-02T08:41:23Z",
@@ -1370,7 +1370,7 @@
    "source": "devto_articles",
    "category": "Skip",
    "summary": "A Python project reconstructs Nasdaq TotalView-ITCH data to evaluate queue imbalance signals.",
-   "why_it_matters": "Financial microstructure analysis is outside the engineer's AI‑agent and infrastructure focus.",
+   "why_it_matters": "Financial microstructure analysis is outside the engineer's AI\u2011agent and infrastructure focus.",
    "tags": [],
    "published_at": "2026-12-02T15:28:20Z",
    "topics": [],
@@ -1392,7 +1392,7 @@
    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
    "source": "hacker_news",
    "category": "Skip",
-   "summary": "Discusses how newer LLMs generate code‑based visual assets that can be edited programmatically.",
+   "summary": "Discusses how newer LLMs generate code\u2011based visual assets that can be edited programmatically.",
    "why_it_matters": "Focuses on visual content creation rather than agent tooling or infrastructure.",
    "tags": [],
    "published_at": "2026-12-02T01:56:11Z",
@@ -1434,7 +1434,7 @@
    "rank": 51
   },
   {
-   "title": "Micromorts – visualizing your chances of dying doing everyday activities",
+   "title": "Micromorts \u2013 visualizing your chances of dying doing everyday activities",
    "url": "https://hugo0.com/micromorts",
    "source": "hacker_news",
    "category": "Skip",
@@ -1507,7 +1507,7 @@
    "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
    "source": "hacker_news",
    "category": "Skip",
-   "summary": "Citizen‑science project using gamers to help AI identify gut bacteria associated with IBD.",
+   "summary": "Citizen\u2011science project using gamers to help AI identify gut bacteria associated with IBD.",
    "why_it_matters": "Biomedical discovery unrelated to AI agent engineering or infrastructure.",
    "tags": [],
    "published_at": "2026-12-01T20:39:45Z",
@@ -1554,7 +1554,7 @@
    "source": "hacker_news",
    "category": "Skip",
    "summary": "Release notes for TinyGo 0.45.0, a Go compiler for microcontrollers and WebAssembly.",
-   "why_it_matters": "Primarily targets embedded Go development, not directly relevant to Python‑centric AI agent infrastructure.",
+   "why_it_matters": "Primarily targets embedded Go development, not directly relevant to Python\u2011centric AI agent infrastructure.",
    "tags": [],
    "published_at": "2026-12-02T03:49:59Z",
    "topics": [],
@@ -1622,11 +1622,11 @@
    "rank": 59
   },
   {
-   "title": "Economist finds locking up students' phones adds 1‑2 weeks of learning a year",
+   "title": "Economist finds locking up students' phones adds 1\u20112 weeks of learning a year",
    "url": "https://cepr.harvard.edu/news/2026/11/strict-cell-phone-bans-seem-plug-about-half-leak-harvard-economist-finds-locking",
    "source": "hacker_news",
    "category": "Skip",
-   "summary": "A study reports that banning phones in schools can increase learning time by 1‑2 weeks per year.",
+   "summary": "A study reports that banning phones in schools can increase learning time by 1\u20112 weeks per year.",
    "why_it_matters": "Educational policy research does not impact AI agent development or infrastructure work.",
    "tags": [],
    "published_at": "2026-12-02T13:30:34Z",
@@ -1674,8 +1674,8 @@
    "url": "https://xetera.dev/article/finding-your-isp-routers-credentials",
    "source": "hacker_news",
    "category": "Skip",
-   "summary": "A tutorial on extracting default credentials from ISP‑provided routers for home‑lab setups.",
-   "why_it_matters": "Security of home routers is peripheral to the cloud‑native AI infrastructure the target engineer manages.",
+   "summary": "A tutorial on extracting default credentials from ISP\u2011provided routers for home\u2011lab setups.",
+   "why_it_matters": "Security of home routers is peripheral to the cloud\u2011native AI infrastructure the target engineer manages.",
    "tags": [],
    "published_at": "2026-12-02T00:08:29Z",
    "topics": [],
@@ -1789,7 +1789,7 @@
    "rank": 66
   },
   {
-   "title": "Microcontrôland: A fictional country simulated by 7 ESP32 microcontrollers",
+   "title": "Microcontr\u00f4land: A fictional country simulated by 7 ESP32 microcontrollers",
    "url": "https://www.microcontroland.org/en/projet.html",
    "source": "hacker_news",
    "category": "Skip",
@@ -1841,8 +1841,8 @@
    "url": "https://arxiv.org/abs/2612.02402v1",
    "source": "arxiv_ai",
    "category": "Skip",
-   "summary": "Analyzes how neural network representations evolve during the 'grokking' phenomenon, separating class‑centroid movement from intra‑class geometry changes.",
-   "why_it_matters": "Pure learning‑theory research without immediate implications for production agents or tooling.",
+   "summary": "Analyzes how neural network representations evolve during the 'grokking' phenomenon, separating class\u2011centroid movement from intra\u2011class geometry changes.",
+   "why_it_matters": "Pure learning\u2011theory research without immediate implications for production agents or tooling.",
    "tags": [],
    "published_at": "2026-12-01T18:45:43Z",
    "topics": [],
@@ -1887,7 +1887,7 @@
    "url": "https://huggingface.co/papers/2611.40556",
    "source": "huggingface_papers",
    "category": "Skip",
-   "summary": "Research on novel‑view synthesis for autonomous‑driving simulation, focusing on 3D geometry‑grounded generation.",
+   "summary": "Research on novel\u2011view synthesis for autonomous\u2011driving simulation, focusing on 3D geometry\u2011grounded generation.",
    "why_it_matters": "The work is unrelated to agent workflows, LLM tooling, or production infrastructure.",
    "tags": [],
    "published_at": "2026-12-01T00:00:00.000Z",
@@ -2006,8 +2006,8 @@
    "url": "https://huggingface.co/papers/2612.00084",
    "source": "huggingface_papers",
    "category": "Skip",
-   "summary": "Describes a multi‑agent system for generating short‑drama video content.",
-   "why_it_matters": "The focus is media production, not software‑engineer tooling or AI agent workflows.",
+   "summary": "Describes a multi\u2011agent system for generating short\u2011drama video content.",
+   "why_it_matters": "The focus is media production, not software\u2011engineer tooling or AI agent workflows.",
    "tags": [],
    "published_at": "2026-11-30T00:00:00.000Z",
    "topics": [],
@@ -2029,7 +2029,7 @@
    "url": "https://huggingface.co/papers/2611.37246",
    "source": "huggingface_papers",
    "category": "Skip",
-   "summary": "Presents a CPU‑based method to reverse‑engineer CAD programs from mesh data.",
+   "summary": "Presents a CPU\u2011based method to reverse\u2011engineer CAD programs from mesh data.",
    "why_it_matters": "CAD reconstruction is unrelated to AI agent pipelines or cloud serving.",
    "tags": [],
    "published_at": "2026-11-27T00:00:00.000Z",
@@ -2052,7 +2052,7 @@
    "url": "https://huggingface.co/papers/2611.36705",
    "source": "huggingface_papers",
    "category": "Skip",
-   "summary": "The paper evaluates diffusion‑based LLMs used as judges for other models, highlighting biases like position and verbosity compared to autoregressive judges.",
+   "summary": "The paper evaluates diffusion\u2011based LLMs used as judges for other models, highlighting biases like position and verbosity compared to autoregressive judges.",
    "why_it_matters": "Focuses on a niche evaluation method without immediate impact on production agent pipelines.",
    "tags": [],
    "published_at": "2026-11-26T00:00:00.000Z",
@@ -2076,7 +2076,7 @@
    "source": "huggingface_papers",
    "category": "Skip",
    "summary": "The paper studies using frozen multimodal LLMs for 3D medical image segmentation.",
-   "why_it_matters": "Focuses on a niche medical use‑case with no immediate impact on agent tooling or infrastructure.",
+   "why_it_matters": "Focuses on a niche medical use\u2011case with no immediate impact on agent tooling or infrastructure.",
    "tags": [
     "radcontour"
    ],

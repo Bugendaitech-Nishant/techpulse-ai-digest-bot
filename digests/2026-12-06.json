@@ -36,7 +36,7 @@
    "url": "https://mistral.ai/products/vibe/",
    "source": "hacker_news",
    "category": "Must Read",
-   "summary": "Mistral Vibe is a coding agent that can operate over large codebases, but a recent red‑team report exposed an SSRF that leaked the EC2 instance’s IAM role credentials. The post outlines the attack chain and mitigation steps.",
+   "summary": "Mistral Vibe is a coding agent that can operate over large codebases, but a recent red\u2011team report exposed an SSRF that leaked the EC2 instance\u2019s IAM role credentials. The post outlines the attack chain and mitigation steps.",
    "why_it_matters": "Highlights a critical security flaw in a service that many agents may call, requiring immediate remediation.",
    "tags": [
     "mistral",
@@ -49,7 +49,7 @@
     "agents"
    ],
    "next_step": "Patch",
-   "next_step_detail": "Audit any Vibe deployments, block outbound URL fetches, and rotate IAM credentials; apply Mistral’s latest security patch.",
+   "next_step_detail": "Audit any Vibe deployments, block outbound URL fetches, and rotate IAM credentials; apply Mistral\u2019s latest security patch.",
    "story_id": "",
    "verification": "verified",
    "verification_note": "",
@@ -66,7 +66,7 @@
    "url": "https://github.com/unslothai/unsloth",
    "source": "github_trending",
    "category": "Must Read",
-   "summary": "Unsloth provides a UI and tooling to run and fine‑tune LLMs and diffusion models locally, supporting formats like GGUF, MLX, and a range of recent model families. It emphasizes speed‑optimized inference on consumer hardware.",
+   "summary": "Unsloth provides a UI and tooling to run and fine\u2011tune LLMs and diffusion models locally, supporting formats like GGUF, MLX, and a range of recent model families. It emphasizes speed\u2011optimized inference on consumer hardware.",
    "why_it_matters": "Enables rapid local model iteration and deployment without cloud costs, directly aligning with the engineer's workflow needs.",
    "tags": [
     "unsloth",
@@ -169,7 +169,7 @@
     "open-source"
    ],
    "next_step": "Try",
-   "next_step_detail": "Install with `pip install hermes-agent` and run the quick‑start script.",
+   "next_step_detail": "Install with `pip install hermes-agent` and run the quick\u2011start script.",
    "story_id": "",
    "verification": "corrected",
    "verification_note": "",
@@ -186,7 +186,7 @@
    "url": "https://github.com/firecrawl/firecrawl",
    "source": "github_search",
    "category": "Must Read",
-   "summary": "Firecrawl is a knowledge infrastructure that connects agents to the web and Alexandria, a library of data providers for company filings, court records, and research papers. It offers three deployment options—Local, Cloud, and self-hosted—providing tools to search, scrape, interact with, and autonomously gather data from the web.",
+   "summary": "Firecrawl is a knowledge infrastructure that connects agents to the web and Alexandria, a library of data providers for company filings, court records, and research papers. It offers three deployment options\u2014Local, Cloud, and self-hosted\u2014providing tools to search, scrape, interact with, and autonomously gather data from the web.",
    "why_it_matters": "It allows agents to retrieve clean Markdown or structured data from JavaScript-heavy pages and external data sources, reducing token usage by providing direct answers from the source.",
    "tags": [
     "firecrawl"
@@ -228,7 +228,7 @@
     "inference"
    ],
    "next_step": "Try",
-   "next_step_detail": "Clone the repo and run the quick‑start Docker compose to evaluate its workflow builder.",
+   "next_step_detail": "Clone the repo and run the quick\u2011start Docker compose to evaluate its workflow builder.",
    "story_id": "",
    "verification": "corrected",
    "verification_note": "",
@@ -420,7 +420,7 @@
    "rank": 14
   },
   {
-   "title": "“I know better than you”: Evaluating silent instruction overrides",
+   "title": "\u201cI know better than you\u201d: Evaluating silent instruction overrides",
    "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
    "source": "hacker_news",
    "category": "Must Read",
@@ -453,8 +453,8 @@
    "url": "https://dev.to/alexr/cloudflare-security-audit-skill-a-six-phase-audit-where-a-second-agent-disproves-every-finding-4gk1",
    "source": "devto_articles",
    "category": "Must Read",
-   "summary": "The skill runs a security audit by having a primary coding agent report findings and a secondary agent attempt to disprove each one, producing a machine‑readable report of confirmed bugs. It is MIT‑licensed and widely starred on GitHub.",
-   "why_it_matters": "Demonstrates a practical multi‑agent pattern for automated vulnerability discovery that can be integrated into CI pipelines.",
+   "summary": "The skill runs a security audit by having a primary coding agent report findings and a secondary agent attempt to disprove each one, producing a machine\u2011readable report of confirmed bugs. It is MIT\u2011licensed and widely starred on GitHub.",
+   "why_it_matters": "Demonstrates a practical multi\u2011agent pattern for automated vulnerability discovery that can be integrated into CI pipelines.",
    "tags": [
     "cloudflare",
     "security-audit"
@@ -466,7 +466,7 @@
     "python"
    ],
    "next_step": "Try",
-   "next_step_detail": "Clone the repo and run the audit against a small test repo to evaluate false‑positive handling.",
+   "next_step_detail": "Clone the repo and run the audit against a small test repo to evaluate false\u2011positive handling.",
    "story_id": "",
    "verification": "not_checked",
    "verification_note": "",
@@ -483,8 +483,8 @@
    "url": "https://github.com/garrytan/gstack",
    "source": "github_search",
    "category": "Must Read",
-   "summary": "A TypeScript framework that lets AI coding agents submit code with built‑in review, QA, and destructive‑command guards, producing PRs with evidence.",
-   "why_it_matters": "Enables safe deployment of agent‑generated code in production pipelines, directly addressing trust concerns.",
+   "summary": "A TypeScript framework that lets AI coding agents submit code with built\u2011in review, QA, and destructive\u2011command guards, producing PRs with evidence.",
+   "why_it_matters": "Enables safe deployment of agent\u2011generated code in production pipelines, directly addressing trust concerns.",
    "tags": [
     "claude",
     "gstack"
@@ -513,8 +513,8 @@
    "url": "https://github.com/deepseek-ai/deepseek-harness",
    "source": "github_search",
    "category": "Must Read",
-   "summary": "DeepSeek Harness is a TypeScript framework that treats every LLM capability as a plugin, enabling composable agent actions. It provides a unified interface for building multi‑tool agents.",
-   "why_it_matters": "It lets you prototype plug‑in‑based AI agents quickly without writing custom integration code.",
+   "summary": "DeepSeek Harness is a TypeScript framework that treats every LLM capability as a plugin, enabling composable agent actions. It provides a unified interface for building multi\u2011tool agents.",
+   "why_it_matters": "It lets you prototype plug\u2011in\u2011based AI agents quickly without writing custom integration code.",
    "tags": [
     "deepseek",
     "harness"
@@ -543,8 +543,8 @@
    "url": "https://github.com/karpathy/autoresearch",
    "source": "github_trending",
    "category": "Must Read",
-   "summary": "Autoresearch is a Python framework that launches AI agents to autonomously conduct research and train nano‑chat models on a single GPU. It automates experiment loops and result logging.",
-   "why_it_matters": "Shows a minimal yet functional pattern for self‑driving model training pipelines that can be adapted to internal research workflows.",
+   "summary": "Autoresearch is a Python framework that launches AI agents to autonomously conduct research and train nano\u2011chat models on a single GPU. It automates experiment loops and result logging.",
+   "why_it_matters": "Shows a minimal yet functional pattern for self\u2011driving model training pipelines that can be adapted to internal research workflows.",
    "tags": [
     "karpathy",
     "autoresearch"
@@ -574,7 +574,7 @@
    "source": "github_trending",
    "category": "Must Read",
    "summary": "A collection of thirteen Claude skills that automate Instagram tasks such as reel generation, caption linting, and content humanization.",
-   "why_it_matters": "Provides ready‑to‑run agent skills that can be integrated into autonomous workflows for social‑media automation.",
+   "why_it_matters": "Provides ready\u2011to\u2011run agent skills that can be integrated into autonomous workflows for social\u2011media automation.",
    "tags": [
     "claude",
     "instagram"
@@ -603,8 +603,8 @@
    "url": "https://dev.to/aws-builders/one-research-loop-on-three-native-agent-stacks-google-adk-strands-and-microsoft-agent-framework-1479",
    "source": "devto_articles",
    "category": "Inspiration",
-   "summary": "Compares three native agent stacks—Google ADK, Strands, and Microsoft Agent Framework—by running identical tasks across them using Python.",
-   "why_it_matters": "Helps engineers evaluate which native stack best fits their multi‑agent deployment strategy.",
+   "summary": "Compares three native agent stacks\u2014Google ADK, Strands, and Microsoft Agent Framework\u2014by running identical tasks across them using Python.",
+   "why_it_matters": "Helps engineers evaluate which native stack best fits their multi\u2011agent deployment strategy.",
    "tags": [
     "googleadk",
     "strands",
@@ -634,8 +634,8 @@
    "url": "https://github.com/debpalash/VoiceStudio",
    "source": "github_trending",
    "category": "Inspiration",
-   "summary": "VoiceStudio is a fully‑local, Python‑based alternative to ElevenLabs that offers voice cloning, dubbing, transcription, and audiobook generation for 646 languages. It runs entirely on the user's machine.",
-   "why_it_matters": "Shows how to embed high‑quality speech synthesis into autonomous agents without cloud costs.",
+   "summary": "VoiceStudio is a fully\u2011local, Python\u2011based alternative to ElevenLabs that offers voice cloning, dubbing, transcription, and audiobook generation for 646 languages. It runs entirely on the user's machine.",
+   "why_it_matters": "Shows how to embed high\u2011quality speech synthesis into autonomous agents without cloud costs.",
    "tags": [
     "voicestudio",
     "elevenlabs"
@@ -664,8 +664,8 @@
    "url": "https://dev.to/gde/keep-concurrent-ai-requests-separate-in-nestjs-with-asynclocalstorage-39lj",
    "source": "devto_articles",
    "category": "Inspiration",
-   "summary": "The article demonstrates using Node’s AsyncLocalStorage in a NestJS app to isolate state for parallel AI agent requests, preventing cross‑talk between sessions.",
-   "why_it_matters": "Provides a pattern that can be adapted to Python async frameworks for safe multi‑agent concurrency.",
+   "summary": "The article demonstrates using Node\u2019s AsyncLocalStorage in a NestJS app to isolate state for parallel AI agent requests, preventing cross\u2011talk between sessions.",
+   "why_it_matters": "Provides a pattern that can be adapted to Python async frameworks for safe multi\u2011agent concurrency.",
    "tags": [
     "nestjs",
     "asynclocalstorage"
@@ -695,7 +695,7 @@
    "source": "hacker_news",
    "category": "Inspiration",
    "summary": "A blog post likening agent memory challenges to anterograde amnesia and discussing engineering approaches to persistent context.",
-   "why_it_matters": "Offers perspective on designing durable memory stores for long‑running autonomous agents.",
+   "why_it_matters": "Offers perspective on designing durable memory stores for long\u2011running autonomous agents.",
    "tags": [],
    "published_at": "2026-12-06T00:06:28Z",
    "topics": [
@@ -721,7 +721,7 @@
    "url": "https://dev.to/serjson/every-rule-fired-correctly-my-agent-was-still-confidently-wrong-27mi",
    "source": "devto_articles",
    "category": "Inspiration",
-   "summary": "A developer recounts a debugging case where an AI agent’s rule engine behaved as written yet produced confidently incorrect answers, exploring root‑cause analysis techniques.",
+   "summary": "A developer recounts a debugging case where an AI agent\u2019s rule engine behaved as written yet produced confidently incorrect answers, exploring root\u2011cause analysis techniques.",
    "why_it_matters": "Offers practical insights into validation and observability for autonomous agents.",
    "tags": [
     "dev.to"
@@ -750,8 +750,8 @@
    "url": "https://oleksgorpynich.com/blog/claude-drone",
    "source": "hacker_news",
    "category": "Inspiration",
-   "summary": "A proof‑of‑concept where Claude is used to control a $100 drone autonomously.",
-   "why_it_matters": "Demonstrates practical multi‑modal agent control that could inspire similar autonomous workflows.",
+   "summary": "A proof\u2011of\u2011concept where Claude is used to control a $100 drone autonomously.",
+   "why_it_matters": "Demonstrates practical multi\u2011modal agent control that could inspire similar autonomous workflows.",
    "tags": [
     "claude"
    ],
@@ -779,8 +779,8 @@
    "url": "https://github.com/open-webui/open-webui",
    "source": "github_search",
    "category": "Inspiration",
-   "summary": "Open‑WebUI is a web interface for interacting with LLM backends such as Ollama or OpenAI, providing chat, prompt management, and model selection. It is built with Svelte and focuses on user experience.",
-   "why_it_matters": "Shows a lightweight front‑end pattern for self‑hosted LLM services that can be repurposed for internal tools.",
+   "summary": "Open\u2011WebUI is a web interface for interacting with LLM backends such as Ollama or OpenAI, providing chat, prompt management, and model selection. It is built with Svelte and focuses on user experience.",
+   "why_it_matters": "Shows a lightweight front\u2011end pattern for self\u2011hosted LLM services that can be repurposed for internal tools.",
    "tags": [
     "open-webui",
     "ollama"
@@ -793,7 +793,7 @@
    ],
    "next_step": "Read",
    "next_step_detail": "Browse the README to understand its deployment options.",
-   "story_id": "",
+   "story_id": "18cd9a16bb",
    "verification": "not_checked",
    "verification_note": "",
    "relevance_score": 0.5,
@@ -805,12 +805,12 @@
    "rank": 27
   },
   {
-   "title": "gc.collect() after every task held the GIL 61–81% of the time.",
+   "title": "gc.collect() after every task held the GIL 61\u201381% of the time.",
    "url": "https://dev.to/harishteens/gccollect-after-every-task-held-the-gil-61-81-of-the-time-5g1e",
    "source": "devto_articles",
    "category": "Inspiration",
    "summary": "The article presents measurements showing that invoking `gc.collect()` after each task can dominate CPU time due to GIL contention, impacting latency in Python services. It discusses mitigation strategies.",
-   "why_it_matters": "Highlights a performance pitfall that can affect high‑throughput AI service backends.",
+   "why_it_matters": "Highlights a performance pitfall that can affect high\u2011throughput AI service backends.",
    "tags": [
     "gc.collect",
     "gil"
@@ -867,7 +867,7 @@
    "url": "https://github.com/ayghri/i-have-adhd",
    "source": "github_trending",
    "category": "Inspiration",
-   "summary": "A small Python skill that formats agent output to be ADHD‑friendly, preventing long, buried answers by truncating and highlighting key points.",
+   "summary": "A small Python skill that formats agent output to be ADHD\u2011friendly, preventing long, buried answers by truncating and highlighting key points.",
    "why_it_matters": "Shows a lightweight pattern for improving agent response usability in production UIs.",
    "tags": [
     "i-have-adhd"
@@ -926,7 +926,7 @@
    "source": "devto_articles",
    "category": "Inspiration",
    "summary": "Release notes for Logtide 1.8.0 describing metric revisions and a new MCP feature for AI agents.",
-   "why_it_matters": "Shows emerging support for AI‑agent monitoring that could inform your own observability stack.",
+   "why_it_matters": "Shows emerging support for AI\u2011agent monitoring that could inform your own observability stack.",
    "tags": [
     "logtide"
    ],
@@ -985,7 +985,7 @@
    "source": "github_trending",
    "category": "Inspiration",
    "summary": "A Chinese tutorial repository introducing the fundamentals of building intelligent agents from scratch.",
-   "why_it_matters": "Provides beginner‑level examples that could inspire simple prototype designs.",
+   "why_it_matters": "Provides beginner\u2011level examples that could inspire simple prototype designs.",
    "tags": [
     "datawhalechina"
    ],
@@ -1012,8 +1012,8 @@
    "url": "https://trifectatech.org/blog/implementing-128-bit-atomics-in-cranelift/",
    "source": "hacker_news",
    "category": "Inspiration",
-   "summary": "Blog post describing patches to add 128‑bit atomic support to the Cranelift code‑gen backend used by rustc.",
-   "why_it_matters": "Shows emerging low‑level compiler capabilities that could affect future Rust‑based AI infrastructure builds.",
+   "summary": "Blog post describing patches to add 128\u2011bit atomic support to the Cranelift code\u2011gen backend used by rustc.",
+   "why_it_matters": "Shows emerging low\u2011level compiler capabilities that could affect future Rust\u2011based AI infrastructure builds.",
    "tags": [
     "cranelift",
     "rustc"
@@ -1042,8 +1042,8 @@
    "url": "https://tornikeo.com/your-attention-costs-100k/",
    "source": "hacker_news",
    "category": "Skip",
-   "summary": "A discussion about agency pricing for AI‑driven hype campaigns, citing large spend on viral launches.",
-   "why_it_matters": "It’s a business‑oriented story with no technical takeaways for building agents or infrastructure.",
+   "summary": "A discussion about agency pricing for AI\u2011driven hype campaigns, citing large spend on viral launches.",
+   "why_it_matters": "It\u2019s a business\u2011oriented story with no technical takeaways for building agents or infrastructure.",
    "tags": [],
    "published_at": "2026-12-05T10:41:53Z",
    "topics": [],
@@ -1066,7 +1066,7 @@
    "source": "hacker_news",
    "category": "Skip",
    "summary": "Anthropic and OpenAI discuss discovered weaknesses in cryptographic primitives used on the internet.",
-   "why_it_matters": "While security‑related, it does not affect any specific libraries or runtimes the reader currently uses.",
+   "why_it_matters": "While security\u2011related, it does not affect any specific libraries or runtimes the reader currently uses.",
    "tags": [
     "anthropic",
     "openai"
@@ -1117,8 +1117,8 @@
    "url": "https://dev.to/necoz/i-wanted-to-build-something-using-ai-so-i-made-a-ninja-game-that-learns-from-you-2dpn",
    "source": "devto_articles",
    "category": "Skip",
-   "summary": "A dev.to post describing a personal AI‑powered ninja game prototype.",
-   "why_it_matters": "Entertainment‑focused project with no relevance to production agent workflows or infrastructure.",
+   "summary": "A dev.to post describing a personal AI\u2011powered ninja game prototype.",
+   "why_it_matters": "Entertainment\u2011focused project with no relevance to production agent workflows or infrastructure.",
    "tags": [],
    "published_at": "2026-12-05T12:22:36Z",
    "topics": [],
@@ -1140,7 +1140,7 @@
    "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
    "source": "hacker_news",
    "category": "Skip",
-   "summary": "The article discusses potential weaknesses in the P‑256 elliptic curve and related cryptographic primitives, citing community speculation without concrete proofs.",
+   "summary": "The article discusses potential weaknesses in the P\u2011256 elliptic curve and related cryptographic primitives, citing community speculation without concrete proofs.",
    "why_it_matters": "Cryptography curve analysis is outside the engineer's focus on AI agents and infrastructure.",
    "tags": [],
    "published_at": "2026-12-05T17:37:21Z",
@@ -1162,11 +1162,11 @@
    "rank": 40
   },
   {
-   "title": "I Built a Programming Language with Inline Assembly in 5 Hours (On a $150 Phone). Here’s How H-Code Works.",
+   "title": "I Built a Programming Language with Inline Assembly in 5 Hours (On a $150 Phone). Here\u2019s How H-Code Works.",
    "url": "https://dev.to/hynaweb/i-built-a-programming-language-with-inline-assembly-in-5-hours-on-a-150-phone-heres-how-h-code-54i8",
    "source": "devto_articles",
    "category": "Skip",
-   "summary": "A dev.to article describing a hobbyist effort to create a tiny programming language on a low‑end phone.",
+   "summary": "A dev.to article describing a hobbyist effort to create a tiny programming language on a low\u2011end phone.",
    "why_it_matters": "Creative but unrelated to AI agents, LLM serving, or cloud infrastructure.",
    "tags": [],
    "published_at": "2026-12-05T09:04:17Z",
@@ -1189,7 +1189,7 @@
    "url": "https://www.openbridge.no",
    "source": "hacker_news",
    "category": "Skip",
-   "summary": "OpenBridge offers an open‑source design system and guidelines for building maritime and industrial user interfaces.",
+   "summary": "OpenBridge offers an open\u2011source design system and guidelines for building maritime and industrial user interfaces.",
    "why_it_matters": "Industrial UI design system is unrelated to AI agent workflows or cloud infrastructure.",
    "tags": [],
    "published_at": "2026-12-05T21:31:51Z",
@@ -1215,7 +1215,7 @@
    "source": "hacker_news",
    "category": "Skip",
    "summary": "A discussion on whether the JavaScript linter ESLint should be reimplemented in Rust for performance gains.",
-   "why_it_matters": "Interesting language‑performance debate but unrelated to AI agents or infrastructure.",
+   "why_it_matters": "Interesting language\u2011performance debate but unrelated to AI agents or infrastructure.",
    "tags": [],
    "published_at": "2026-12-05T13:19:55Z",
    "topics": [],
@@ -1262,7 +1262,7 @@
    "url": "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/",
    "source": "hacker_news",
    "category": "Skip",
-   "summary": "An essay about the universal appeal of certain science‑fiction works.",
+   "summary": "An essay about the universal appeal of certain science\u2011fiction works.",
    "why_it_matters": "No technical content related to AI agents, tooling, or infrastructure.",
    "tags": [],
    "published_at": "2026-12-05T21:10:19Z",
@@ -1338,7 +1338,7 @@
    "source": "hacker_news",
    "category": "Skip",
    "summary": "A developer announces the deprecation of GTK bindings for the Crystal language.",
-   "why_it_matters": "Irrelevant to Python‑based AI agent development or cloud infrastructure.",
+   "why_it_matters": "Irrelevant to Python\u2011based AI agent development or cloud infrastructure.",
    "tags": [
     "crystal"
    ],
@@ -1389,7 +1389,7 @@
    "url": "https://dev.to/sameerqaiser17/3-python-f-string-tricks-that-will-make-your-code-look-pro-15hl",
    "source": "devto_articles",
    "category": "Skip",
-   "summary": "A short tutorial on advanced Python f‑string usage for cleaner string interpolation.",
+   "summary": "A short tutorial on advanced Python f\u2011string usage for cleaner string interpolation.",
    "why_it_matters": "Stylistic tip with no impact on agent development or infrastructure.",
    "tags": [],
    "published_at": "2026-12-05T08:37:50Z",
@@ -1412,7 +1412,7 @@
    "url": "https://github.com/f/prompts.chat",
    "source": "github_search",
    "category": "Skip",
-   "summary": "A community‑curated list of ChatGPT prompts that can be self‑hosted for privacy.",
+   "summary": "A community\u2011curated list of ChatGPT prompts that can be self\u2011hosted for privacy.",
    "why_it_matters": "Useful for prompt discovery but not directly relevant to building or securing agent pipelines.",
    "tags": [],
    "published_at": "2026-12-05T07:14:18Z",
@@ -1462,7 +1462,7 @@
    "url": "https://viva.pressbooks.pub/openmusictheory/",
    "source": "hacker_news",
    "category": "Skip",
-   "summary": "An open‑educational online textbook for undergraduate music theory.",
+   "summary": "An open\u2011educational online textbook for undergraduate music theory.",
    "why_it_matters": "The content is unrelated to AI agents, LLMs, or engineering tooling.",
    "tags": [],
    "published_at": "2026-12-06T02:03:12Z",
@@ -1485,7 +1485,7 @@
    "url": "https://arxiv.org/abs/1907.01470",
    "source": "hacker_news",
    "category": "Skip",
-   "summary": "A research paper proposing an All‑Attention Transformer architecture.",
+   "summary": "A research paper proposing an All\u2011Attention Transformer architecture.",
    "why_it_matters": "It is a pure academic model paper with no immediate tooling or agent relevance.",
    "tags": [],
    "published_at": "2026-12-05T20:52:00Z",
@@ -1533,7 +1533,7 @@
    "url": "https://owlsintowels.org/",
    "source": "hacker_news",
    "category": "Skip",
-   "summary": "A light‑hearted site showcasing photos of wildlife rehabilitators wrapping owls in fabric for handling.",
+   "summary": "A light\u2011hearted site showcasing photos of wildlife rehabilitators wrapping owls in fabric for handling.",
    "why_it_matters": "Pure entertainment content with no relevance to AI engineering or infrastructure.",
    "tags": [],
    "published_at": "2026-12-04T14:55:21Z",
@@ -1558,7 +1558,7 @@
    "url": "https://dev.to/soumayaerradi/the-ai-was-right-but-the-ui-made-it-look-wrong-4901",
    "source": "devto_articles",
    "category": "Skip",
-   "summary": "A developer recounts lessons from building a real‑time Angular dashboard, focusing on UI pitfalls rather than AI core logic.",
+   "summary": "A developer recounts lessons from building a real\u2011time Angular dashboard, focusing on UI pitfalls rather than AI core logic.",
    "why_it_matters": "Focuses on UI design rather than agent or infrastructure work the reader needs.",
    "tags": [],
    "published_at": "2026-12-05T12:05:44Z",
@@ -1608,7 +1608,7 @@
    "url": "https://dev.to/arjankc/resort-reels-factory-gemini-analyzes-the-b-roll-you-keep-the-edit-2d5d",
    "source": "devto_articles",
    "category": "Skip",
-   "summary": "A short dev.to post describing a local‑first video studio built for a buildathon, using Gemini to analyze B‑roll.",
+   "summary": "A short dev.to post describing a local\u2011first video studio built for a buildathon, using Gemini to analyze B\u2011roll.",
    "why_it_matters": "Video editing tool with no direct relevance to autonomous agents or production AI infrastructure.",
    "tags": [],
    "published_at": "2026-12-05T14:19:07Z",
@@ -1633,7 +1633,7 @@
    "url": "https://github.com/ArnasDon/wacrm",
    "source": "github_trending",
    "category": "Skip",
-   "summary": "Wacrm is a self‑hosted CRM template for WhatsApp with inbox, pipelines, and no‑code automations, built in TypeScript.",
+   "summary": "Wacrm is a self\u2011hosted CRM template for WhatsApp with inbox, pipelines, and no\u2011code automations, built in TypeScript.",
    "why_it_matters": "Focuses on WhatsApp CRM, not on AI agents or infrastructure relevant to the engineer.",
    "tags": [],
    "published_at": "2026-12-04T13:25:11Z",
@@ -1659,7 +1659,7 @@
    "url": "https://github.com/harry0703/MoneyPrinterTurbo",
    "source": "github_search",
    "category": "Skip",
-   "summary": "A Python project that uses large language models to generate high‑definition short videos from a topic or keyword.",
+   "summary": "A Python project that uses large language models to generate high\u2011definition short videos from a topic or keyword.",
    "why_it_matters": "The repo focuses on video creation rather than agent workflows or infrastructure the target engineer needs.",
    "tags": [],
    "published_at": "2026-12-03T23:10:06Z",
@@ -1684,7 +1684,7 @@
    "url": "https://willcrichton.net/notes/verus-lean-bitset/",
    "source": "hacker_news",
    "category": "Skip",
-   "summary": "Comparison of proof‑oriented programming languages Verus and Lean.",
+   "summary": "Comparison of proof\u2011oriented programming languages Verus and Lean.",
    "why_it_matters": "Formal verification is peripheral to the core focus on agents and production AI infrastructure.",
    "tags": [
     "verus",

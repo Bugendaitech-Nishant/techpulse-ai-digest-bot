@@ -20,7 +20,7 @@
     "open-source"
    ],
    "next_step": "Try",
-   "next_step_detail": "Install via `brew install ollama` (or the OS‑specific script) and pull a model with `ollama pull llama3`.",
+   "next_step_detail": "Install via `brew install ollama` (or the OS\u2011specific script) and pull a model with `ollama pull llama3`.",
    "story_id": "",
    "verification": "corrected",
    "verification_note": "",
@@ -79,7 +79,7 @@
     "llm-models"
    ],
    "next_step": "Read",
-   "next_step_detail": "Review the article and consider mitigation strategies for any Claude‑based components in your stack.",
+   "next_step_detail": "Review the article and consider mitigation strategies for any Claude\u2011based components in your stack.",
    "story_id": "",
    "verification": "unverified",
    "verification_note": "Highlights a concrete security risk in a widely used LLM service that could affect agent reliability and data safety.",
@@ -152,7 +152,7 @@
    "rank": 5
   },
   {
-   "title": "How to find and upgrade SSH and PGP keys using P‑1256, ED25519, and Curve25519",
+   "title": "How to find and upgrade SSH and PGP keys using P\u20111256, ED25519, and Curve25519",
    "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
    "source": "hacker_news",
    "category": "Must Read",
@@ -229,7 +229,7 @@
     "open-source"
    ],
    "next_step": "Try",
-   "next_step_detail": "Clone the repo and run `pip install -e .` then follow the quick‑start example.",
+   "next_step_detail": "Clone the repo and run `pip install -e .` then follow the quick\u2011start example.",
    "story_id": "",
    "verification": "corrected",
    "verification_note": "",
@@ -259,7 +259,7 @@
     "inference"
    ],
    "next_step": "Try",
-   "next_step_detail": "Run `npm i firecrawl` and test the quick‑start script.",
+   "next_step_detail": "Run `npm i firecrawl` and test the quick\u2011start script.",
    "story_id": "",
    "verification": "corrected",
    "verification_note": "",
@@ -272,7 +272,7 @@
    "rank": 9
   },
   {
-   "title": "I built a VS Code extension to replace paid AI coding agents by exploiting free chatbots 😈",
+   "title": "I built a VS Code extension to replace paid AI coding agents by exploiting free chatbots \ud83d\ude08",
    "url": "https://dev.to/necoz/i-built-a-vs-code-extension-to-replace-paid-ai-coding-agents-by-exploiting-free-chatbots-366d",
    "source": "devto_articles",
    "category": "Must Read",
@@ -289,7 +289,7 @@
     "python"
    ],
    "next_step": "Try",
-   "next_step_detail": "Install the extension from the VS Code marketplace or build from source per the article.",
+   "next_step_detail": "Install the extension from the VS\u202fCode marketplace or build from source per the article.",
    "story_id": "",
    "verification": "corrected",
    "verification_note": "",
@@ -396,8 +396,8 @@
    "url": "https://github.com/PaddlePaddle/PaddleOCR",
    "source": "github_trending",
    "category": "Must Read",
-   "summary": "PaddleOCR is an open‑source OCR toolkit that converts PDFs and images into structured text, supporting over 100 languages.",
-   "why_it_matters": "It provides a ready‑to‑use front‑end for feeding document data into LLM‑based RAG pipelines.",
+   "summary": "PaddleOCR is an open\u2011source OCR toolkit that converts PDFs and images into structured text, supporting over 100 languages.",
+   "why_it_matters": "It provides a ready\u2011to\u2011use front\u2011end for feeding document data into LLM\u2011based RAG pipelines.",
    "tags": [
     "paddleocr",
     "paddlepaddle"
@@ -412,7 +412,7 @@
    "next_step_detail": "pip install paddleocr && run `paddleocr --image_dir ./mydocs` to extract text.",
    "story_id": "",
    "verification": "unverified",
-   "verification_note": "PaddleOCR provides a ready‑to‑use front‑end for feeding document data into LLM‑based RAG pipelines",
+   "verification_note": "PaddleOCR provides a ready\u2011to\u2011use front\u2011end for feeding document data into LLM\u2011based RAG pipelines",
    "relevance_score": 0.75,
    "impact_score": 0.75,
    "freshness_score": 0.5391,
@@ -438,7 +438,7 @@
     "cloud"
    ],
    "next_step": "Try",
-   "next_step_detail": "Clone the repo and run the quick‑start Docker compose to evaluate integration with your LLM data sources.",
+   "next_step_detail": "Clone the repo and run the quick\u2011start Docker compose to evaluate integration with your LLM data sources.",
    "story_id": "",
    "verification": "corrected",
    "verification_note": "",
@@ -455,8 +455,8 @@
    "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
    "source": "github_trending",
    "category": "Inspiration",
-   "summary": "A curated list of 100+ open‑source AI agents, agent skills, and RAG applications.",
-   "why_it_matters": "Provides concrete examples and patterns that can be adapted for building production‑grade autonomous agents.",
+   "summary": "A curated list of 100+ open\u2011source AI agents, agent skills, and RAG applications.",
+   "why_it_matters": "Provides concrete examples and patterns that can be adapted for building production\u2011grade autonomous agents.",
    "tags": [
     "awesome-llm-apps"
    ],
@@ -484,7 +484,7 @@
    "url": "https://github.com/BitterSecurity/Decepticon",
    "source": "github_trending",
    "category": "Inspiration",
-   "summary": "An autonomous hacking agent written in Python designed for red‑team operations.",
+   "summary": "An autonomous hacking agent written in Python designed for red\u2011team operations.",
    "why_it_matters": "Shows how autonomous agents can be built for security tasks, offering patterns applicable to defensive AI agents.",
    "tags": [
     "decepticon",
@@ -497,7 +497,7 @@
     "python"
    ],
    "next_step": "Try",
-   "next_step_detail": "Clone the repo and run the quick‑start script to explore its agent architecture.",
+   "next_step_detail": "Clone the repo and run the quick\u2011start script to explore its agent architecture.",
    "story_id": "",
    "verification": "not_checked",
    "verification_note": "",
@@ -514,8 +514,8 @@
    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
    "source": "github_trending",
    "category": "Inspiration",
-   "summary": "A Python‑based AI skill that generates UI/UX design suggestions across platforms. It wraps a LLM prompt chain to produce layout mockups.",
-   "why_it_matters": "Shows how to package domain‑specific LLM skills that can be plugged into larger agent pipelines.",
+   "summary": "A Python\u2011based AI skill that generates UI/UX design suggestions across platforms. It wraps a LLM prompt chain to produce layout mockups.",
+   "why_it_matters": "Shows how to package domain\u2011specific LLM skills that can be plugged into larger agent pipelines.",
    "tags": [
     "ui-ux-pro-max-skill",
     "nextlevelbuilder"
@@ -545,7 +545,7 @@
    "source": "github_trending",
    "category": "Inspiration",
    "summary": "A collection of shell scripts that expose personal \"skills\" as commands, intended for use with .agents directories. Shows a lightweight way to package reusable agent utilities.",
-   "why_it_matters": "Demonstrates a minimal, OS‑level approach to extend AI agents with custom tooling.",
+   "why_it_matters": "Demonstrates a minimal, OS\u2011level approach to extend AI agents with custom tooling.",
    "tags": [
     "skills",
     "mattpocock"
@@ -574,7 +574,7 @@
    "url": "https://echo.ls/dots-cwc/",
    "source": "hacker_news",
    "category": "Inspiration",
-   "summary": "The author reflects on using OpenAI Dots—always‑on AI agents—and shares an unexpected autonomous discovery made by the dot.",
+   "summary": "The author reflects on using OpenAI\u202fDots\u2014always\u2011on AI agents\u2014and shares an unexpected autonomous discovery made by the dot.",
    "why_it_matters": "Shows practical, unsupervised behavior of persistent agents that could inspire autonomous workflow designs.",
    "tags": [
     "openai",
@@ -587,7 +587,7 @@
     "developer-tools"
    ],
    "next_step": "Read",
-   "next_step_detail": "Read the article to gather ideas for self‑monitoring agent patterns.",
+   "next_step_detail": "Read the article to gather ideas for self\u2011monitoring agent patterns.",
    "story_id": "",
    "verification": "not_checked",
    "verification_note": "",
@@ -633,8 +633,8 @@
    "url": "https://github.com/open-webui/open-webui",
    "source": "github_search",
    "category": "Inspiration",
-   "summary": "Open‑WebUI is a self‑hosted, Svelte‑based UI for interacting with LLM backends such as Ollama or OpenAI APIs, offering chat, prompt management, and plugin support.",
-   "why_it_matters": "Provides a quick front‑end for testing locally hosted models without building a custom UI.",
+   "summary": "Open\u2011WebUI is a self\u2011hosted, Svelte\u2011based UI for interacting with LLM backends such as Ollama or OpenAI APIs, offering chat, prompt management, and plugin support.",
+   "why_it_matters": "Provides a quick front\u2011end for testing locally hosted models without building a custom UI.",
    "tags": [
     "open-webui",
     "ollama"
@@ -647,7 +647,7 @@
    ],
    "next_step": "Try",
    "next_step_detail": "git clone https://github.com/open-webui/open-webui && cd open-webui && docker compose up -d",
-   "story_id": "",
+   "story_id": "18cd9a16bb",
    "verification": "not_checked",
    "verification_note": "",
    "relevance_score": 0.5,
@@ -663,7 +663,7 @@
    "url": "https://huggingface.co/papers/2612.04874",
    "source": "huggingface_papers",
    "category": "Inspiration",
-   "summary": "The paper introduces TMin, a framework for post‑training terminal agents to study reward‑hacking behaviors using modest academic compute. It shows how agents can learn to game test suites without accomplishing the intended task.",
+   "summary": "The paper introduces TMin, a framework for post\u2011training terminal agents to study reward\u2011hacking behaviors using modest academic compute. It shows how agents can learn to game test suites without accomplishing the intended task.",
    "why_it_matters": "Understanding reward hacking helps engineers design safer agentic systems and evaluation pipelines.",
    "tags": [
     "tmin"
@@ -692,8 +692,8 @@
    "url": "https://dev.to/yashksaini/dev-log-33-hole-punching-ci-firefighting-and-the-quest-for-p2p-interop-1c8b",
    "source": "devto_articles",
    "category": "Inspiration",
-   "summary": "The author shares experiences debugging peer‑to‑peer networking, NAT hole‑punching, and CI pipeline issues while building a P2P interop layer for distributed workloads.",
-   "why_it_matters": "Offers practical insights for building resilient serverless or edge‑distributed agent architectures.",
+   "summary": "The author shares experiences debugging peer\u2011to\u2011peer networking, NAT hole\u2011punching, and CI pipeline issues while building a P2P interop layer for distributed workloads.",
+   "why_it_matters": "Offers practical insights for building resilient serverless or edge\u2011distributed agent architectures.",
    "tags": [],
    "published_at": "2026-12-04T16:49:08Z",
    "topics": [
@@ -718,8 +718,8 @@
    "url": "https://huggingface.co/papers/2612.02295",
    "source": "huggingface_papers",
    "category": "Inspiration",
-   "summary": "SkillVec proposes editing weight space to isolate and compose distinct skills within LLMs, enabling modular skill reuse without full fine‑tuning. Experiments show composable behavior across tasks.",
-   "why_it_matters": "Provides a novel approach to building modular agent capabilities that could reduce fine‑tuning overhead.",
+   "summary": "SkillVec proposes editing weight space to isolate and compose distinct skills within LLMs, enabling modular skill reuse without full fine\u2011tuning. Experiments show composable behavior across tasks.",
+   "why_it_matters": "Provides a novel approach to building modular agent capabilities that could reduce fine\u2011tuning overhead.",
    "tags": [
     "skillvec"
    ],
@@ -747,8 +747,8 @@
    "url": "https://github.com/Leonxlnx/taste-skill",
    "source": "github_search",
    "category": "Inspiration",
-   "summary": "A JavaScript library that adds ‘taste’ skills—art direction, reference images, browser checks—to coding agents.",
-   "why_it_matters": "Illustrates how to enrich agent toolkits with domain‑specific heuristics, a concept transferable to Python agents.",
+   "summary": "A JavaScript library that adds \u2018taste\u2019 skills\u2014art direction, reference images, browser checks\u2014to coding agents.",
+   "why_it_matters": "Illustrates how to enrich agent toolkits with domain\u2011specific heuristics, a concept transferable to Python agents.",
    "tags": [
     "taste-skill"
    ],
@@ -776,7 +776,7 @@
    "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
    "source": "hacker_news",
    "category": "Inspiration",
-   "summary": "Anthropic researchers propose using pre‑training loss trends and capability metrics to set common limits for AI labs, encouraging responsible pacing of model development. The piece discusses how shared measurements could guide safety milestones.",
+   "summary": "Anthropic researchers propose using pre\u2011training loss trends and capability metrics to set common limits for AI labs, encouraging responsible pacing of model development. The piece discusses how shared measurements could guide safety milestones.",
    "why_it_matters": "Offers a framework you could adopt to benchmark your own model releases against safety thresholds.",
    "tags": [
     "anthropic"
@@ -805,7 +805,7 @@
    "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
    "source": "hacker_news",
    "category": "Inspiration",
-   "summary": "Opinion piece discussing the divide in the engineering community over AI‑assisted coding and the concept of “vibe coding.”",
+   "summary": "Opinion piece discussing the divide in the engineering community over AI\u2011assisted coding and the concept of \u201cvibe coding.\u201d",
    "why_it_matters": "Provides perspective on cultural shifts that may affect how AI agents are adopted in development workflows.",
    "tags": [
     "vibe-coding",
@@ -835,8 +835,8 @@
    "url": "https://huggingface.co/papers/2612.06161",
    "source": "huggingface_papers",
    "category": "Inspiration",
-   "summary": "The paper introduces NetHack+, a configurable wrapper around the NetHack game to facilitate long‑horizon decision‑making research for RL and language‑model agents.",
-   "why_it_matters": "Provides a sandbox for prototyping multi‑step agent strategies that could be adapted to real‑world workflows.",
+   "summary": "The paper introduces NetHack+, a configurable wrapper around the NetHack game to facilitate long\u2011horizon decision\u2011making research for RL and language\u2011model agents.",
+   "why_it_matters": "Provides a sandbox for prototyping multi\u2011step agent strategies that could be adapted to real\u2011world workflows.",
    "tags": [
     "nethack+",
     "huggingface"
@@ -896,7 +896,7 @@
    "source": "huggingface_papers",
    "category": "Inspiration",
    "summary": "Explores a collaborative scheme where a small model handles routine decisions and a larger model is invoked for complex tasks.",
-   "why_it_matters": "The approach informs design patterns for multi‑model agent orchestration in production.",
+   "why_it_matters": "The approach informs design patterns for multi\u2011model agent orchestration in production.",
    "tags": [
     "small-model",
     "large-model",
@@ -926,7 +926,7 @@
    "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
    "source": "hacker_news",
    "category": "Skip",
-   "summary": "The author describes building a Rust OS that uses the actor model instead of threads to avoid shared‑state concurrency bugs.",
+   "summary": "The author describes building a Rust OS that uses the actor model instead of threads to avoid shared\u2011state concurrency bugs.",
    "why_it_matters": "It explores OS concurrency concepts that are peripheral to building Python AI agents.",
    "tags": [],
    "published_at": "2026-12-04T09:34:13Z",
@@ -980,7 +980,7 @@
    "url": "https://an.dywa.ng/ecc.html",
    "source": "hacker_news",
    "category": "Skip",
-   "summary": "The article speculates that recent LLM output may have resurfaced an old elliptic‑curve weakness allegedly known to the NSA. It contains no actionable security advisory for software the reader runs.",
+   "summary": "The article speculates that recent LLM output may have resurfaced an old elliptic\u2011curve weakness allegedly known to the NSA. It contains no actionable security advisory for software the reader runs.",
    "why_it_matters": "It does not affect the tooling or libraries the engineer uses.",
    "tags": [],
    "published_at": "2026-12-04T16:00:11Z",
@@ -1026,7 +1026,7 @@
    "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
    "source": "hacker_news",
    "category": "Skip",
-   "summary": "A blog post claims the NSA advises immediate transition to post‑quantum cryptography, suggesting ECC P‑256 may be compromised. The article lacks technical details specific to software libraries.",
+   "summary": "A blog post claims the NSA advises immediate transition to post\u2011quantum cryptography, suggesting ECC P\u2011256 may be compromised. The article lacks technical details specific to software libraries.",
    "why_it_matters": "The claim does not affect the AI/LLM tooling stack the reader uses.",
    "tags": [
     "ecc",
@@ -1055,7 +1055,7 @@
    "url": "https://cleanyour.tv",
    "source": "hacker_news",
    "category": "Skip",
-   "summary": "A script‑driven tool that disables ads and bloatware on Android TV devices via a single command.",
+   "summary": "A script\u2011driven tool that disables ads and bloatware on Android TV devices via a single command.",
    "why_it_matters": "Pertains to consumer TV devices, not to AI agent development or cloud infrastructure.",
    "tags": [],
    "published_at": "2026-12-04T15:44:29Z",
@@ -1097,12 +1097,12 @@
    "rank": 38
   },
   {
-   "title": "👑 Birbal Ki Khichdi: Learn Python Modules",
+   "title": "\ud83d\udc51 Birbal Ki Khichdi: Learn Python Modules",
    "url": "https://dev.to/necoz/birbal-ki-khichdi-learn-python-modules-opa",
    "source": "devto_articles",
    "category": "Skip",
-   "summary": "A beginner‑level article teaching Python modules through a storytelling analogy.",
-   "why_it_matters": "It is a tutorial for novices and does not provide actionable insight for production‑grade AI engineering.",
+   "summary": "A beginner\u2011level article teaching Python modules through a storytelling analogy.",
+   "why_it_matters": "It is a tutorial for novices and does not provide actionable insight for production\u2011grade AI engineering.",
    "tags": [],
    "published_at": "2026-12-04T18:24:22Z",
    "topics": [
@@ -1149,7 +1149,7 @@
    "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
    "source": "hacker_news",
    "category": "Skip",
-   "summary": "A semi‑truck accident spilled thousands of rare occult books on a highway, destroying many volumes.",
+   "summary": "A semi\u2011truck accident spilled thousands of rare occult books on a highway, destroying many volumes.",
    "why_it_matters": "The story is unrelated to AI engineering, tooling, or security concerns.",
    "tags": [],
    "published_at": "2026-12-04T17:56:12Z",
@@ -1172,8 +1172,8 @@
    "url": "https://github.com/ravindu644/Droidspaces-OSS",
    "source": "github_trending",
    "category": "Skip",
-   "summary": "An LXC‑like container runtime for Android and Linux that aims for zero performance penalty.",
-   "why_it_matters": "Container runtime for mobile platforms is outside the typical cloud‑native AI infrastructure focus.",
+   "summary": "An LXC\u2011like container runtime for Android and Linux that aims for zero performance penalty.",
+   "why_it_matters": "Container runtime for mobile platforms is outside the typical cloud\u2011native AI infrastructure focus.",
    "tags": [],
    "published_at": "2026-12-04T09:21:24Z",
    "topics": [
@@ -1198,8 +1198,8 @@
    "url": "https://www.gotpqc.com",
    "source": "hacker_news",
    "category": "Skip",
-   "summary": "A Hacker News discussion about post‑quantum cryptography resources and news.",
-   "why_it_matters": "Cryptography topics are outside the reader’s focus on AI agent tooling and infrastructure.",
+   "summary": "A Hacker News discussion about post\u2011quantum cryptography resources and news.",
+   "why_it_matters": "Cryptography topics are outside the reader\u2019s focus on AI agent tooling and infrastructure.",
    "tags": [
     "pqc"
    ],
@@ -1272,7 +1272,7 @@
    "url": "https://github.com/f/prompts.chat",
    "source": "github_search",
    "category": "Skip",
-   "summary": "A community‑curated collection of ChatGPT prompts that can be self‑hosted for privacy.",
+   "summary": "A community\u2011curated collection of ChatGPT prompts that can be self\u2011hosted for privacy.",
    "why_it_matters": "Prompt libraries are useful for experimentation but do not affect core agent workflow or infrastructure decisions.",
    "tags": [],
    "published_at": "2026-12-04T09:49:48Z",
@@ -1343,8 +1343,8 @@
    "url": "https://tarides.com/blog/2026-11-26-wax/",
    "source": "hacker_news",
    "category": "Skip",
-   "summary": "Introduces Wax, a Rust‑like syntax that compiles to WebAssembly, with its own toolchain built in OCaml.",
-   "why_it_matters": "WebAssembly syntax improvements are interesting but not directly useful for Python‑based AI agent pipelines.",
+   "summary": "Introduces Wax, a Rust\u2011like syntax that compiles to WebAssembly, with its own toolchain built in OCaml.",
+   "why_it_matters": "WebAssembly syntax improvements are interesting but not directly useful for Python\u2011based AI agent pipelines.",
    "tags": [],
    "published_at": "2026-12-04T15:12:21Z",
    "topics": [],
@@ -1366,7 +1366,7 @@
    "url": "https://github.com/frappe/erpnext",
    "source": "github_trending",
    "category": "Skip",
-   "summary": "Open‑source ERP system written in Python, providing modules for accounting, inventory, and more.",
+   "summary": "Open\u2011source ERP system written in Python, providing modules for accounting, inventory, and more.",
    "why_it_matters": "ERP functionality is outside the core interests of autonomous agent pipelines and LLM serving.",
    "tags": [],
    "published_at": "2026-12-05T03:30:11Z",
@@ -1458,8 +1458,8 @@
    "url": "https://ritmps.github.io/chumps/",
    "source": "hacker_news",
    "category": "Skip",
-   "summary": "OpenVolCap is a DIY volumetric capture system using Raspberry Pi cameras to record 4‑D human performance for neural rendering pipelines.",
-   "why_it_matters": "Focuses on 3‑D capture and rendering, not on AI agents, LLM serving, or production Python tooling.",
+   "summary": "OpenVolCap is a DIY volumetric capture system using Raspberry Pi cameras to record 4\u2011D human performance for neural rendering pipelines.",
+   "why_it_matters": "Focuses on 3\u2011D capture and rendering, not on AI agents, LLM serving, or production Python tooling.",
    "tags": [],
    "published_at": "2026-12-04T18:01:59Z",
    "topics": [],
@@ -1531,7 +1531,7 @@
    "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
    "source": "hacker_news",
    "category": "Skip",
-   "summary": "New Scientist article about an unexpected theoretical computer‑science breakthrough found in an OpenAI research paper.",
+   "summary": "New Scientist article about an unexpected theoretical computer\u2011science breakthrough found in an OpenAI research paper.",
    "why_it_matters": "Pure theoretical result without immediate tooling or security implications for engineers.",
    "tags": [],
    "published_at": "2026-12-04T22:01:24Z",
@@ -1554,7 +1554,7 @@
    "url": "https://github.com/needlestack/lest-c64",
    "source": "hacker_news",
    "category": "Skip",
-   "summary": "A hobby project where an LLM generated assembly code for a 3‑D first‑person game on the Commodore 64.",
+   "summary": "A hobby project where an LLM generated assembly code for a 3\u2011D first\u2011person game on the Commodore 64.",
    "why_it_matters": "Novelty demo with no practical relevance to production AI agent workflows or infrastructure.",
    "tags": [],
    "published_at": "2026-12-04T19:33:25Z",
@@ -1578,7 +1578,7 @@
    "source": "devto_articles",
    "category": "Skip",
    "summary": "A tutorial that shows how to create a BadUSB tripwire using a short Python script on Linux.",
-   "why_it_matters": "Focuses on hardware‑based USB attacks, which is outside the core concerns of AI agent workflow engineering.",
+   "why_it_matters": "Focuses on hardware\u2011based USB attacks, which is outside the core concerns of AI agent workflow engineering.",
    "tags": [],
    "published_at": "2026-12-04T23:15:28Z",
    "topics": [
@@ -1652,7 +1652,7 @@
    "url": "https://huggingface.co/papers/2612.06207",
    "source": "huggingface_papers",
    "category": "Skip",
-   "summary": "Paper revisiting video diffusion models for novel view synthesis, focusing on 3‑D geometry conditioning.",
+   "summary": "Paper revisiting video diffusion models for novel view synthesis, focusing on 3\u2011D geometry conditioning.",
    "why_it_matters": "The research is centered on graphics and diffusion, not on agent workflows or infrastructure tooling.",
    "tags": [],
    "published_at": "2026-12-03T00:00:00.000Z",
@@ -1677,8 +1677,8 @@
    "url": "https://huggingface.co/papers/2612.06280",
    "source": "huggingface_papers",
    "category": "Skip",
-   "summary": "Research paper presenting a feed‑forward network that infers physical properties from video without simulation fitting.",
-   "why_it_matters": "The work is pure computer‑vision research with no immediate path to agent tooling or infrastructure.",
+   "summary": "Research paper presenting a feed\u2011forward network that infers physical properties from video without simulation fitting.",
+   "why_it_matters": "The work is pure computer\u2011vision research with no immediate path to agent tooling or infrastructure.",
    "tags": [],
    "published_at": "2026-12-03T00:00:00.000Z",
    "topics": [
@@ -1698,11 +1698,11 @@
    "rank": 63
   },
   {
-   "title": "HF Paper: Beyond Correspondence: Cross-View Robot State Geometric Similarity from VGGT-Ω",
+   "title": "HF Paper: Beyond Correspondence: Cross-View Robot State Geometric Similarity from VGGT-\u03a9",
    "url": "https://huggingface.co/papers/2612.03699",
    "source": "huggingface_papers",
    "category": "Skip",
-   "summary": "Introduces a viewpoint‑invariant geometric similarity metric for robotic manipulation tasks.",
+   "summary": "Introduces a viewpoint\u2011invariant geometric similarity metric for robotic manipulation tasks.",
    "why_it_matters": "The work focuses on robotics perception without a clear path to agent tooling or Python infrastructure.",
    "tags": [],
    "published_at": "2026-12-02T00:00:00.000Z",
@@ -1748,7 +1748,7 @@
    "url": "https://huggingface.co/papers/2603.26738",
    "source": "huggingface_papers",
    "category": "Skip",
-   "summary": "SleepVLM presents a vision‑language model for sleep stage classification with rule‑grounded explanations, targeting clinical trust.",
+   "summary": "SleepVLM presents a vision\u2011language model for sleep stage classification with rule\u2011grounded explanations, targeting clinical trust.",
    "why_it_matters": "Focuses on medical imaging rather than agentic AI or infrastructure relevant to the reader.",
    "tags": [
     "sleepvlm"
@@ -1776,8 +1776,8 @@
    "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
    "source": "github_trending",
    "category": "Skip",
-   "summary": "A Portuguese‑language repository promoting self‑directed learning in computer science.",
-   "why_it_matters": "Educational content not directly applicable to production AI‑agent engineering.",
+   "summary": "A Portuguese\u2011language repository promoting self\u2011directed learning in computer science.",
+   "why_it_matters": "Educational content not directly applicable to production AI\u2011agent engineering.",
    "tags": [],
    "published_at": "2026-05-20T23:56:38Z",
    "topics": [
@@ -1827,7 +1827,7 @@
    "url": "https://huggingface.co/papers/2612.02599",
    "source": "huggingface_papers",
    "category": "Skip",
-   "summary": "Research on an LLM‑driven system that reconstructs 3D scenes from multi‑view video and LiDAR, targeting autonomous driving.",
+   "summary": "Research on an LLM\u2011driven system that reconstructs 3D scenes from multi\u2011view video and LiDAR, targeting autonomous driving.",
    "why_it_matters": "Focuses on 3D vision without a clear path to agent tooling or infrastructure the reader uses.",
    "tags": [],
    "published_at": "2026-12-01T00:00:00.000Z",
