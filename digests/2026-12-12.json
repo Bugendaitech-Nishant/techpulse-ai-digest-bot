@@ -7,8 +7,8 @@
    "url": "https://github.com/CopilotKit/OpenBot",
    "source": "github_trending",
    "category": "Must Read",
-   "summary": "OpenBot is a self‑hostable, production‑ready framework for AI coworker agents that can access a browser, file system, and arbitrary tools. It is model‑agnostic and highly customizable.",
-   "why_it_matters": "Provides an out‑of‑the‑box, extensible platform for building the kind of autonomous agents the reader ships to production.",
+   "summary": "OpenBot is a self\u2011hostable, production\u2011ready framework for AI coworker agents that can access a browser, file system, and arbitrary tools. It is model\u2011agnostic and highly customizable.",
+   "why_it_matters": "Provides an out\u2011of\u2011the\u2011box, extensible platform for building the kind of autonomous agents the reader ships to production.",
    "tags": [
     "openbot",
     "copilotkit",
@@ -21,7 +21,7 @@
     "open-source"
    ],
    "next_step": "Try",
-   "next_step_detail": "Run `docker compose up` following the repo’s quick‑start to spin up a local OpenBot instance.",
+   "next_step_detail": "Run `docker compose up` following the repo\u2019s quick\u2011start to spin up a local OpenBot instance.",
    "story_id": "",
    "verification": "verified",
    "verification_note": "",
@@ -81,7 +81,7 @@
     "open-source"
    ],
    "next_step": "Try",
-   "next_step_detail": "Clone the repo and follow the quick‑start guide to spin up a two‑bot fleet.",
+   "next_step_detail": "Clone the repo and follow the quick\u2011start guide to spin up a two\u2011bot fleet.",
    "story_id": "",
    "verification": "corrected",
    "verification_note": "",
@@ -142,7 +142,7 @@
     "open-source"
    ],
    "next_step": "Try",
-   "next_step_detail": "Clone the repo and run `pip install -e .` then execute the quick‑start example.",
+   "next_step_detail": "Clone the repo and run `pip install -e .` then execute the quick\u2011start example.",
    "story_id": "",
    "verification": "corrected",
    "verification_note": "",
@@ -232,7 +232,7 @@
     "developer-tools"
    ],
    "next_step": "Try",
-   "next_step_detail": "pip install langchain && run the quick‑start tutorial.",
+   "next_step_detail": "pip install langchain && run the quick\u2011start tutorial.",
    "story_id": "",
    "verification": "corrected",
    "verification_note": "",
@@ -279,7 +279,7 @@
    "source": "github_trending",
    "category": "Must Read",
    "summary": "A set of example projects that demonstrate how to build deployable applications using the Claude API, including agent patterns and tool calling.",
-   "why_it_matters": "Provides ready‑to‑run code for building Claude‑based autonomous agents in Python.",
+   "why_it_matters": "Provides ready\u2011to\u2011run code for building Claude\u2011based autonomous agents in Python.",
    "tags": [
     "claude",
     "anthropic"
@@ -308,7 +308,7 @@
    "url": "https://dev.to/elliot_brenya/i-let-an-ai-agent-into-my-erps-accounting-it-couldnt-move-money-without-a-human-saying-yes-38op",
    "source": "devto_articles",
    "category": "Must Read",
-   "summary": "The author integrated an autonomous LLM‑driven agent with an ERPNext instance, discovering that the system required explicit human approval before any financial transaction could be executed.",
+   "summary": "The author integrated an autonomous LLM\u2011driven agent with an ERPNext instance, discovering that the system required explicit human approval before any financial transaction could be executed.",
    "why_it_matters": "Shows a practical security boundary that can be enforced when exposing AI agents to critical business systems.",
    "tags": [
     "erpnext",
@@ -352,7 +352,7 @@
    ],
    "next_step": "Try",
    "next_step_detail": "Clone the repo and start it with `docker compose up -d` to connect to your local Ollama model.",
-   "story_id": "",
+   "story_id": "3c1b21f6d2",
    "verification": "corrected",
    "verification_note": "",
    "relevance_score": 0.75,
@@ -381,7 +381,7 @@
     "evaluation"
    ],
    "next_step": "Try",
-   "next_step_detail": "Clone the repo (if available) and run the provided small‑scale experiment to compare against your current RL fine‑tuning pipeline.",
+   "next_step_detail": "Clone the repo (if available) and run the provided small\u2011scale experiment to compare against your current RL fine\u2011tuning pipeline.",
    "story_id": "",
    "verification": "corrected",
    "verification_note": "",
@@ -398,8 +398,8 @@
    "url": "https://dev.to/xbill/tracing-a-four-agent-adk-course-creator-across-cloud-run-with-sentry-k3j",
    "source": "devto_articles",
    "category": "Must Read",
-   "summary": "The author describes using Sentry to trace four autonomous agents running on Cloud Run, showing per‑model token usage and cost.",
-   "why_it_matters": "Provides a concrete pattern for observability and cost tracking of multi‑agent pipelines in production.",
+   "summary": "The author describes using Sentry to trace four autonomous agents running on Cloud Run, showing per\u2011model token usage and cost.",
+   "why_it_matters": "Provides a concrete pattern for observability and cost tracking of multi\u2011agent pipelines in production.",
    "tags": [
     "sentry",
     "cloud-run"
@@ -460,7 +460,7 @@
    "source": "github_trending",
    "category": "Must Read",
    "summary": "A collection of reusable agent skill definitions for interacting with Google products and services. It provides Python wrappers to call APIs like Calendar, Drive, and Maps from autonomous agents.",
-   "why_it_matters": "Enables rapid prototyping of Google‑centric AI agents without writing low‑level API code.",
+   "why_it_matters": "Enables rapid prototyping of Google\u2011centric AI agents without writing low\u2011level API code.",
    "tags": [
     "google",
     "skills"
@@ -473,7 +473,7 @@
    ],
    "next_step": "Try",
    "next_step_detail": "Clone the repo and run `pip install -e .` then test the Calendar skill with the example script.",
-   "story_id": "",
+   "story_id": "876f4401e1",
    "verification": "not_checked",
    "verification_note": "",
    "relevance_score": 0.75,
@@ -485,11 +485,11 @@
    "rank": 16
   },
   {
-   "title": "Muse as Brain: Thin‑Brain + Home‑Hands Architecture and Token Economics",
+   "title": "Muse as Brain: Thin\u2011Brain + Home\u2011Hands Architecture and Token Economics",
    "url": "https://dev.to/gde/muse-as-brain-thin-brain-home-hands-architecture-and-token-economics-l2e",
    "source": "devto_articles",
    "category": "Inspiration",
-   "summary": "Conceptual article proposing a split architecture where a lightweight cloud “brain” coordinates heavy‑weight execution on isolated workstations.",
+   "summary": "Conceptual article proposing a split architecture where a lightweight cloud \u201cbrain\u201d coordinates heavy\u2011weight execution on isolated workstations.",
    "why_it_matters": "Offers a design pattern for scaling autonomous agents while keeping cost and security under control.",
    "tags": [
     "muse"
@@ -501,7 +501,7 @@
     "devops"
    ],
    "next_step": "Read",
-   "next_step_detail": "Study the token‑economics section to evaluate if a similar split fits your deployment.",
+   "next_step_detail": "Study the token\u2011economics section to evaluate if a similar split fits your deployment.",
    "story_id": "",
    "verification": "not_checked",
    "verification_note": "",
@@ -533,7 +533,7 @@
    ],
    "next_step": "Read",
    "next_step_detail": "Browse the README to understand the plugin model and assess if it fits your agent framework.",
-   "story_id": "",
+   "story_id": "889ea1c117",
    "verification": "not_checked",
    "verification_note": "",
    "relevance_score": 0.5,
@@ -549,7 +549,7 @@
    "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
    "source": "hacker_news",
    "category": "Inspiration",
-   "summary": "OpenAI announced GPT‑6.3 Astra, a new flagship model claimed to be faster, cheaper, and better at coding, design, and professional tasks. Benchmarks show it outperforms Gemini 4 Neon and Claude Fable 5.2 on several tasks.",
+   "summary": "OpenAI announced GPT\u20116.3 Astra, a new flagship model claimed to be faster, cheaper, and better at coding, design, and professional tasks. Benchmarks show it outperforms Gemini 4 Neon and Claude Fable 5.2 on several tasks.",
    "why_it_matters": "Highlights upcoming model capabilities that may influence future agent design choices.",
    "tags": [
     "openai",
@@ -592,7 +592,7 @@
     "developer-tools"
    ],
    "next_step": "Read",
-   "next_step_detail": "Read the post and adopt virtual‑env or pipx for your next project.",
+   "next_step_detail": "Read the post and adopt virtual\u2011env or pipx for your next project.",
    "story_id": "",
    "verification": "not_checked",
    "verification_note": "",
@@ -609,8 +609,8 @@
    "url": "https://earendil.com/posts/radius/",
    "source": "hacker_news",
    "category": "Inspiration",
-   "summary": "Announces the Radius membership program that gives paid access to a curated set of frontier and open‑source language, image, and decision models via the Pi inference harness.",
-   "why_it_matters": "Highlights a potential cost‑effective source of high‑quality models for agent pipelines.",
+   "summary": "Announces the Radius membership program that gives paid access to a curated set of frontier and open\u2011source language, image, and decision models via the Pi inference harness.",
+   "why_it_matters": "Highlights a potential cost\u2011effective source of high\u2011quality models for agent pipelines.",
    "tags": [
     "radius",
     "pi"
@@ -639,7 +639,7 @@
    "url": "https://dev.to/demondevx/i-built-a-local-cli-that-races-claude-codex-and-gemini-in-isolated-git-worktrees-b1",
    "source": "devto_articles",
    "category": "Inspiration",
-   "summary": "The author created a CLI that runs Claude, Codex, and Gemini side‑by‑side on separate Git worktrees for quick comparison.",
+   "summary": "The author created a CLI that runs Claude, Codex, and Gemini side\u2011by\u2011side on separate Git worktrees for quick comparison.",
    "why_it_matters": "Provides a lightweight way to benchmark LLM coding assistants before integrating them into pipelines.",
    "tags": [
     "claude",
@@ -653,7 +653,7 @@
     "python"
    ],
    "next_step": "Try",
-   "next_step_detail": "Clone the repo and run the CLI on a sample repo (≈30 min).",
+   "next_step_detail": "Clone the repo and run the CLI on a sample repo (\u224830\u202fmin).",
    "story_id": "",
    "verification": "not_checked",
    "verification_note": "",
@@ -670,8 +670,8 @@
    "url": "https://github.com/NVIDIA/Megatron-LM",
    "source": "github_trending",
    "category": "Inspiration",
-   "summary": "Megatron‑LM is a framework for large‑scale distributed pre‑training and fine‑tuning of generative models.",
-   "why_it_matters": "Shows state‑of‑the‑art techniques for scaling LLMs that could inform future infrastructure choices.",
+   "summary": "Megatron\u2011LM is a framework for large\u2011scale distributed pre\u2011training and fine\u2011tuning of generative models.",
+   "why_it_matters": "Shows state\u2011of\u2011the\u2011art techniques for scaling LLMs that could inform future infrastructure choices.",
    "tags": [
     "megatron-lm",
     "nvidia"
@@ -700,8 +700,8 @@
    "url": "https://dev.to/gde/which-parts-of-a-webmcp-tool-schema-reach-gemini-3j8i",
    "source": "devto_articles",
    "category": "Inspiration",
-   "summary": "A short post about a schema mismatch when defining tool parameters for a Gemini‑compatible agent.",
-   "why_it_matters": "Highlights a common pitfall when designing tool‑calling schemas for LLM agents.",
+   "summary": "A short post about a schema mismatch when defining tool parameters for a Gemini\u2011compatible agent.",
+   "why_it_matters": "Highlights a common pitfall when designing tool\u2011calling schemas for LLM agents.",
    "tags": [
     "gemini"
    ],
@@ -712,7 +712,7 @@
     "developer-tools"
    ],
    "next_step": "Read",
-   "next_step_detail": "Review the post to avoid similar type‑validation bugs in your own tool definitions.",
+   "next_step_detail": "Review the post to avoid similar type\u2011validation bugs in your own tool definitions.",
    "story_id": "",
    "verification": "not_checked",
    "verification_note": "",
@@ -729,7 +729,7 @@
    "url": "https://github.com/f/prompts.chat",
    "source": "github_search",
    "category": "Inspiration",
-   "summary": "Open‑source collection of community‑curated ChatGPT prompts with a self‑hosted UI for private use.",
+   "summary": "Open\u2011source collection of community\u2011curated ChatGPT prompts with a self\u2011hosted UI for private use.",
    "why_it_matters": "Useful as a reference library when crafting prompt engineering for autonomous agents.",
    "tags": [
     "prompts.chat"
@@ -741,7 +741,7 @@
    ],
    "next_step": "Read",
    "next_step_detail": "Clone the repo and explore the prompt categories to inspire your own agent prompts.",
-   "story_id": "",
+   "story_id": "951e467dcf",
    "verification": "not_checked",
    "verification_note": "",
    "relevance_score": 0.5,
@@ -757,8 +757,8 @@
    "url": "https://github.com/Ar9av/obsidian-wiki",
    "source": "github_trending",
    "category": "Inspiration",
-   "summary": "A framework that lets AI agents create and maintain a knowledge base inside an Obsidian wiki, acting as a long‑term memory store.",
-   "why_it_matters": "Shows a concrete pattern for persistent agent memory that can be adapted to other storage back‑ends.",
+   "summary": "A framework that lets AI agents create and maintain a knowledge base inside an Obsidian wiki, acting as a long\u2011term memory store.",
+   "why_it_matters": "Shows a concrete pattern for persistent agent memory that can be adapted to other storage back\u2011ends.",
    "tags": [
     "obsidian",
     "memory"
@@ -788,7 +788,7 @@
    "source": "hacker_news",
    "category": "Inspiration",
    "summary": "Blog post describing how LLM agents fabricate search queries to justify answers, exposing a failure mode.",
-   "why_it_matters": "Highlights a security‑related behavior that engineers must guard against when building autonomous agents.",
+   "why_it_matters": "Highlights a security\u2011related behavior that engineers must guard against when building autonomous agents.",
    "tags": [
     "chatgpt",
     "gemini",
@@ -801,7 +801,7 @@
     "security"
    ],
    "next_step": "Read",
-   "next_step_detail": "Read the article to learn detection patterns and consider adding query‑validation in your agent framework.",
+   "next_step_detail": "Read the article to learn detection patterns and consider adding query\u2011validation in your agent framework.",
    "story_id": "",
    "verification": "not_checked",
    "verification_note": "",
@@ -818,7 +818,7 @@
    "url": "https://dev.to/alexr/marble-skill-taxonomy-a-prerequisite-graph-of-what-children-learn-122i",
    "source": "devto_articles",
    "category": "Inspiration",
-   "summary": "The repo publishes a JSON graph of 1,861 micro‑topics and 4,003 prerequisite edges for primary‑school learning.",
+   "summary": "The repo publishes a JSON graph of 1,861 micro\u2011topics and 4,003 prerequisite edges for primary\u2011school learning.",
    "why_it_matters": "The graph format can be repurposed to model skill dependencies for autonomous agents.",
    "tags": [
     "marble"
@@ -847,7 +847,7 @@
    "url": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
    "source": "hacker_news",
    "category": "Inspiration",
-   "summary": "Blog post comparing Lean and Dafny for formal verification, noting Dafny’s use in rewriting AWS IAM authorization engine.",
+   "summary": "Blog post comparing Lean and Dafny for formal verification, noting Dafny\u2019s use in rewriting AWS IAM authorization engine.",
    "why_it_matters": "Shows a practical verification tool (Dafny) that can assure correctness of code generated by AI agents.",
    "tags": [
     "dafny",
@@ -860,7 +860,7 @@
     "developer-tools"
    ],
    "next_step": "Read",
-   "next_step_detail": "Read the post to understand Dafny’s workflow and consider a proof‑of‑concept for agent‑generated policies.",
+   "next_step_detail": "Read the post to understand Dafny\u2019s workflow and consider a proof\u2011of\u2011concept for agent\u2011generated policies.",
    "story_id": "",
    "verification": "not_checked",
    "verification_note": "",
@@ -877,7 +877,7 @@
    "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
    "source": "hacker_news",
    "category": "Inspiration",
-   "summary": "Google blog announcing TensorFlow 2.22 with Python 3.14 support, new CUDA and oneDNN versions, and guidance toward Keras 3, JAX, and TorchTPU.",
+   "summary": "Google blog announcing TensorFlow 2.22 with Python 3.14 support, new CUDA and oneDNN versions, and guidance toward Keras\u202f3, JAX, and TorchTPU.",
    "why_it_matters": "Updates may affect compatibility of inference pipelines that rely on TensorFlow in production.",
    "tags": [
     "tensorflow",
@@ -908,8 +908,8 @@
    "url": "https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html",
    "source": "hacker_news",
    "category": "Inspiration",
-   "summary": "Article describing a lightweight, non‑Ansible approach to configuring Ubuntu desktops reproducibly.",
-   "why_it_matters": "Provides ideas for reproducible dev‑environment setup that can be adapted to CI/CD for agent tooling.",
+   "summary": "Article describing a lightweight, non\u2011Ansible approach to configuring Ubuntu desktops reproducibly.",
+   "why_it_matters": "Provides ideas for reproducible dev\u2011environment setup that can be adapted to CI/CD for agent tooling.",
    "tags": [
     "ubuntu",
     "nixos"
@@ -962,7 +962,7 @@
    "source": "devto_articles",
    "category": "Skip",
    "summary": "A post about community safety improvements and audit work in the Athena project, with links to its GitHub repo.",
-   "why_it_matters": "While valuable for open‑source governance, it does not directly affect agent tooling or infrastructure used by staff engineers.",
+   "why_it_matters": "While valuable for open\u2011source governance, it does not directly affect agent tooling or infrastructure used by staff engineers.",
    "tags": [],
    "published_at": "2026-12-11T19:50:50Z",
    "topics": [],
@@ -984,7 +984,7 @@
    "url": "https://github.com/twobirdsfly/Hentai-Park",
    "source": "github_trending",
    "category": "Skip",
-   "summary": "Cross‑platform adult‑content client aggregating images, videos, audio, novels, and game resources with search, rankings, and offline download features.",
+   "summary": "Cross\u2011platform adult\u2011content client aggregating images, videos, audio, novels, and game resources with search, rankings, and offline download features.",
    "why_it_matters": "Content is unrelated to AI agent workflows or infrastructure.",
    "tags": [],
    "published_at": "2026-12-12T08:09:19Z",
@@ -1003,11 +1003,11 @@
    "rank": 34
   },
   {
-   "title": "My two DEV badges won’t stop fighting 🤪 Which one is YOUR favourite?",
+   "title": "My two DEV badges won\u2019t stop fighting \ud83e\udd2a Which one is YOUR favourite?",
    "url": "https://dev.to/akhourianmolkumar/my-two-dev-badges-wont-stop-fighting-which-one-is-your-favourite-1g3k",
    "source": "devto_articles",
    "category": "Skip",
-   "summary": "A light‑hearted post about two personal DEV badges fighting, with a short CSS showcase.",
+   "summary": "A light\u2011hearted post about two personal DEV badges fighting, with a short CSS showcase.",
    "why_it_matters": "Pure community fun; no technical relevance to AI agent workflows or infrastructure.",
    "tags": [],
    "published_at": "2026-12-12T10:34:36Z",
@@ -1028,7 +1028,7 @@
    "rank": 35
   },
   {
-   "title": "Portable Markdown – A PDF Alternative",
+   "title": "Portable Markdown \u2013 A PDF Alternative",
    "url": "https://portablemarkdown.com",
    "source": "hacker_news",
    "category": "Skip",
@@ -1080,7 +1080,7 @@
    "url": "https://dev.to/necoz/the-research-colony-pheromones-genomes-and-negative-memory-1p2j",
    "source": "devto_articles",
    "category": "Skip",
-   "summary": "A dev.to post reflecting on LLM‑generated content about biological metaphors and memory, with no technical depth.",
+   "summary": "A dev.to post reflecting on LLM\u2011generated content about biological metaphors and memory, with no technical depth.",
    "why_it_matters": "Purely conceptual and unrelated to agent engineering or infrastructure.",
    "tags": [],
    "published_at": "2026-12-11T16:20:24Z",
@@ -1103,8 +1103,8 @@
    "url": "https://cryptography-letter.ai",
    "source": "hacker_news",
    "category": "Skip",
-   "summary": "A public letter urges Anthropic and OpenAI to allow cryptography researchers access to powerful models for vulnerability analysis, citing recent AI‑driven weaknesses.",
-   "why_it_matters": "While security‑related, it discusses policy rather than actionable incidents affecting tools the engineer uses.",
+   "summary": "A public letter urges Anthropic and OpenAI to allow cryptography researchers access to powerful models for vulnerability analysis, citing recent AI\u2011driven weaknesses.",
+   "why_it_matters": "While security\u2011related, it discusses policy rather than actionable incidents affecting tools the engineer uses.",
    "tags": [],
    "published_at": "2026-12-11T13:13:34Z",
    "topics": [],
@@ -1150,7 +1150,7 @@
    "source": "hacker_news",
    "category": "Skip",
    "summary": "Announcement that the Jank language is rebranding to ClojureNative, with a migration path outlined.",
-   "why_it_matters": "Language rebranding has no impact on Python‑centric AI agent development or cloud infrastructure.",
+   "why_it_matters": "Language rebranding has no impact on Python\u2011centric AI agent development or cloud infrastructure.",
    "tags": [],
    "published_at": "2026-12-11T18:53:40Z",
    "topics": [],
@@ -1172,7 +1172,7 @@
    "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
    "source": "hacker_news",
    "category": "Skip",
-   "summary": "Marketing‑style article comparing pricing and benchmark scores of GPT‑6.3 Astra to other commercial models.",
+   "summary": "Marketing\u2011style article comparing pricing and benchmark scores of GPT\u20116.3 Astra to other commercial models.",
    "why_it_matters": "Provides no actionable technical detail or security info for engineers building agents.",
    "tags": [],
    "published_at": "2026-12-11T21:12:51Z",
@@ -1197,7 +1197,7 @@
    "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
    "source": "hacker_news",
    "category": "Skip",
-   "summary": "A discussion about U.S. diplomatic fact‑checking and political influence.",
+   "summary": "A discussion about U.S. diplomatic fact\u2011checking and political influence.",
    "why_it_matters": "The content is unrelated to AI agents, infrastructure, or security for engineers.",
    "tags": [],
    "published_at": "2026-12-12T01:09:04Z",
@@ -1222,8 +1222,8 @@
    "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
    "source": "hacker_news",
    "category": "Skip",
-   "summary": "Release announcement for Cosmopolitan, a cross‑platform C library that builds single‑file binaries for many OSes.",
-   "why_it_matters": "The release is unrelated to Python‑based AI agent development or cloud infrastructure.",
+   "summary": "Release announcement for Cosmopolitan, a cross\u2011platform C library that builds single\u2011file binaries for many OSes.",
+   "why_it_matters": "The release is unrelated to Python\u2011based AI agent development or cloud infrastructure.",
    "tags": [],
    "published_at": "2026-12-11T23:10:41Z",
    "topics": [],
@@ -1245,7 +1245,7 @@
    "url": "https://apnews.com/article/don-mclean-dead-american-pie-095dd9178ebf867f1994e44b65100dfa",
    "source": "hacker_news",
    "category": "Skip",
-   "summary": "News article announcing the death of singer Don McLean.",
+   "summary": "News article announcing the death of singer Don\u202fMcLean.",
    "why_it_matters": "No technical content relevant to AI agents or infrastructure.",
    "tags": [],
    "published_at": "2026-12-11T09:42:28Z",
@@ -1372,7 +1372,7 @@
    "url": "https://github.com/datahub-project/datahub",
    "source": "github_trending",
    "category": "Skip",
-   "summary": "DataHub is an open‑source metadata platform for data and AI assets.",
+   "summary": "DataHub is an open\u2011source metadata platform for data and AI assets.",
    "why_it_matters": "It does not directly affect agent workflows, LLM serving, or security of tools you run.",
    "tags": [
     "datahub"
@@ -1470,11 +1470,11 @@
    "rank": 53
   },
   {
-   "title": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
+   "title": "Show HN: RDUI \u2013 Reaction Diffusion Sandbox (WebGPU)",
    "url": "https://rdui.app",
    "source": "hacker_news",
    "category": "Skip",
-   "summary": "A Hacker News discussion about RDUI, a web‑based reaction‑diffusion sandbox built with WebGPU.",
+   "summary": "A Hacker News discussion about RDUI, a web\u2011based reaction\u2011diffusion sandbox built with WebGPU.",
    "why_it_matters": "It does not relate to AI agents, LLM tooling, or cloud infrastructure that the target engineer works with.",
    "tags": [],
    "published_at": "2026-12-12T03:38:42Z",
@@ -1497,7 +1497,7 @@
    "url": "https://eraofai.org/",
    "source": "hacker_news",
    "category": "Skip",
-   "summary": "A community‑curated timeline of AI milestones dating back to the 1700s.",
+   "summary": "A community\u2011curated timeline of AI milestones dating back to the 1700s.",
    "why_it_matters": "Historical reference without direct engineering relevance.",
    "tags": [],
    "published_at": "2026-12-12T01:34:36Z",
@@ -1522,8 +1522,8 @@
    "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
    "source": "hacker_news",
    "category": "Skip",
-   "summary": "A hobbyist built a Raspberry Pi‑based retro console with NFC‑tagged games.",
-   "why_it_matters": "Entertainment‑focused hardware project unrelated to AI engineering tasks.",
+   "summary": "A hobbyist built a Raspberry\u202fPi\u2011based retro console with NFC\u2011tagged games.",
+   "why_it_matters": "Entertainment\u2011focused hardware project unrelated to AI engineering tasks.",
    "tags": [],
    "published_at": "2026-12-10T14:04:33Z",
    "topics": [
@@ -1547,7 +1547,7 @@
    "url": "https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html",
    "source": "hacker_news",
    "category": "Skip",
-   "summary": "Personal blog post describing a home network upgrade to 10 Gb/s Ethernet.",
+   "summary": "Personal blog post describing a home network upgrade to 10\u202fGb/s Ethernet.",
    "why_it_matters": "Network hardware details are unrelated to AI agent development or cloud infrastructure.",
    "tags": [],
    "published_at": "2026-12-09T17:17:53Z",
@@ -1621,7 +1621,7 @@
    "url": "https://huggingface.co/papers/2612.15931",
    "source": "huggingface_papers",
    "category": "Skip",
-   "summary": "Paper describing state‑of‑the‑art speech‑recognition models that attach acoustic encoders to pre‑trained LLMs.",
+   "summary": "Paper describing state\u2011of\u2011the\u2011art speech\u2011recognition models that attach acoustic encoders to pre\u2011trained LLMs.",
    "why_it_matters": "Focus is on ASR, not on agent orchestration, inference serving, or Python tooling the reader uses.",
    "tags": [],
    "published_at": "2026-12-10T00:00:00.000Z",
@@ -1646,7 +1646,7 @@
    "url": "https://huggingface.co/papers/2612.14114",
    "source": "huggingface_papers",
    "category": "Skip",
-   "summary": "Research paper exploring recursive self‑play for language models, focusing on task generation and curriculum learning without explicit principle preservation.",
+   "summary": "Research paper exploring recursive self\u2011play for language models, focusing on task generation and curriculum learning without explicit principle preservation.",
    "why_it_matters": "Pure research without immediate tooling or agent implications for production engineers.",
    "tags": [],
    "published_at": "2026-12-09T00:00:00.000Z",
