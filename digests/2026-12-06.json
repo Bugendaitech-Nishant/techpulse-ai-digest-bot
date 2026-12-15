@@ -199,7 +199,7 @@
    ],
    "next_step": "Try",
    "next_step_detail": "Run `docker compose up` and call the `/crawl` endpoint from your Python agent.",
-   "story_id": "",
+   "story_id": "db11269944",
    "verification": "corrected",
    "verification_note": "",
    "relevance_score": 1.0,

@@ -349,7 +349,7 @@
    ],
    "next_step": "Try",
    "next_step_detail": "Clone the repo and run `npm install && npm run start` to test the API locally.",
-   "story_id": "",
+   "story_id": "db11269944",
    "verification": "verified",
    "verification_note": "",
    "relevance_score": 0.75,

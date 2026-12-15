@@ -261,7 +261,7 @@
    ],
    "next_step": "Try",
    "next_step_detail": "Clone the repo and run `npm install && npm run start` to connect your Python agent via the HTTP API.",
-   "story_id": "",
+   "story_id": "db11269944",
    "verification": "not_checked",
    "verification_note": "",
    "relevance_score": 0.75,

@@ -346,7 +346,7 @@
    ],
    "next_step": "Try",
    "next_step_detail": "Clone the repo and run `docker compose up` to test the API with a sample query.",
-   "story_id": "",
+   "story_id": "db11269944",
    "verification": "verified",
    "verification_note": "",
    "relevance_score": 0.75,

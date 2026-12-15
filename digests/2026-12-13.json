@@ -7,8 +7,8 @@
    "url": "https://github.com/CopilotKit/OpenBot",
    "source": "github_trending",
    "category": "Must Read",
-   "summary": "OpenBot is an open‑source, self‑hostable framework that creates AI coworker agents with browser, filesystem, and tool access. It is model‑agnostic and integrates with any stack.",
-   "why_it_matters": "Provides a production‑ready foundation for building autonomous agents that can be deployed in your own cloud.",
+   "summary": "OpenBot is an open\u2011source, self\u2011hostable framework that creates AI coworker agents with browser, filesystem, and tool access. It is model\u2011agnostic and integrates with any stack.",
+   "why_it_matters": "Provides a production\u2011ready foundation for building autonomous agents that can be deployed in your own cloud.",
    "tags": [
     "openbot",
     "copilotkit"
@@ -20,7 +20,7 @@
     "open-source"
    ],
    "next_step": "Try",
-   "next_step_detail": "git clone https://github.com/CopilotKit/OpenBot && follow the quick‑start guide to spin up a sample agent.",
+   "next_step_detail": "git clone https://github.com/CopilotKit/OpenBot && follow the quick\u2011start guide to spin up a sample agent.",
    "story_id": "",
    "verification": "verified",
    "verification_note": "",
@@ -50,7 +50,7 @@
    ],
    "next_step": "Try",
    "next_step_detail": "docker pull firecrawl/firecrawl && run the container to expose the API, then point your agent at it.",
-   "story_id": "",
+   "story_id": "db11269944",
    "verification": "corrected",
    "verification_note": "",
    "relevance_score": 1.0,
@@ -79,7 +79,7 @@
     "open-source"
    ],
    "next_step": "Try",
-   "next_step_detail": "pip install hermes-agent && run the provided demo script to see a self‑improving agent in action.",
+   "next_step_detail": "pip install hermes-agent && run the provided demo script to see a self\u2011improving agent in action.",
    "story_id": "",
    "verification": "corrected",
    "verification_note": "",
@@ -230,7 +230,7 @@
     "open-source"
    ],
    "next_step": "Try",
-   "next_step_detail": "pip install langchain && explore the quick‑start notebooks.",
+   "next_step_detail": "pip install langchain && explore the quick\u2011start notebooks.",
    "story_id": "",
    "verification": "corrected",
    "verification_note": "",
@@ -262,7 +262,7 @@
    ],
    "next_step": "Patch",
    "next_step_detail": "Update Home Assistant via UI or run `pip install --upgrade orjson` in your environment.",
-   "story_id": "984b97d61b",
+   "story_id": "ecfcf8a89c",
    "verification": "corrected",
    "verification_note": "",
    "relevance_score": 0.75,
@@ -289,7 +289,7 @@
     "devops"
    ],
    "next_step": "Try",
-   "next_step_detail": "Install Python 3.14 with `./configure --enable-optimizations && make && make install` and run a multi‑threaded script.",
+   "next_step_detail": "Install Python 3.14 with `./configure --enable-optimizations && make && make install` and run a multi\u2011threaded script.",
    "story_id": "f00037fd04",
    "verification": "corrected",
    "verification_note": "",
@@ -337,7 +337,7 @@
    "source": "github_trending",
    "category": "Must Read",
    "summary": "A collection of Python starter projects that demonstrate how to build deployable applications with the Claude API. Includes examples for chat, tool use, and webhooks.",
-   "why_it_matters": "Provides ready‑to‑run patterns for building Claude‑powered autonomous agents.",
+   "why_it_matters": "Provides ready\u2011to\u2011run patterns for building Claude\u2011powered autonomous agents.",
    "tags": [
     "anthropic",
     "claude"
@@ -366,7 +366,7 @@
    "url": "https://github.com/microsoft/TokenEconomizer",
    "source": "github_trending",
    "category": "Must Read",
-   "summary": "TokenEconomizer is a Python library that provides black‑box cost control for coding agents by dynamically adjusting token usage based on experience. It includes heuristics for budgeting LLM calls.",
+   "summary": "TokenEconomizer is a Python library that provides black\u2011box cost control for coding agents by dynamically adjusting token usage based on experience. It includes heuristics for budgeting LLM calls.",
    "why_it_matters": "Helps keep production LLM costs predictable when running autonomous coding agents at scale.",
    "tags": [
     "tokeneconomizer",
@@ -396,7 +396,7 @@
    "url": "https://dev.to/aassabhiba/documind-a-pdf-qa-app-with-verifiable-citations-fastapi-langchain-gemini-ragas-react-and-48m0",
    "source": "devto_articles",
    "category": "Inspiration",
-   "summary": "A tutorial building a PDF‑question answering service using FastAPI, LangChain, Gemini, and RAGAS for citation scoring.",
+   "summary": "A tutorial building a PDF\u2011question answering service using FastAPI, LangChain, Gemini, and RAGAS for citation scoring.",
    "why_it_matters": "Shows a practical RAG pipeline that can be adapted for agent knowledge bases.",
    "tags": [
     "langchain",
@@ -439,7 +439,7 @@
     "agents"
    ],
    "next_step": "Read",
-   "next_step_detail": "Skim the list and bookmark any papers directly related to multi‑agent coordination or LLM optimization.",
+   "next_step_detail": "Skim the list and bookmark any papers directly related to multi\u2011agent coordination or LLM optimization.",
    "story_id": "3ac8d52f96",
    "verification": "not_checked",
    "verification_note": "",
@@ -456,8 +456,8 @@
    "url": "https://dev.to/p0rt/my-guard-flagged-52-of-72-honest-requests-it-didnt-know-who-was-asking-1pmj",
    "source": "devto_articles",
    "category": "Inspiration",
-   "summary": "A developer describes building a four‑agent assistant for the Sentry Agent Tracing Challenge, focusing on request authentication and guard logic.",
-   "why_it_matters": "Shows practical patterns for multi‑agent security checks that can inspire production guardrails.",
+   "summary": "A developer describes building a four\u2011agent assistant for the Sentry Agent Tracing Challenge, focusing on request authentication and guard logic.",
+   "why_it_matters": "Shows practical patterns for multi\u2011agent security checks that can inspire production guardrails.",
    "tags": [
     "sentry",
     "agent-tracing",
@@ -470,7 +470,7 @@
     "security"
    ],
    "next_step": "Read",
-   "next_step_detail": "Read the full dev.to post to extract guard‑logic ideas.",
+   "next_step_detail": "Read the full dev.to post to extract guard\u2011logic ideas.",
    "story_id": "a87e115864",
    "verification": "not_checked",
    "verification_note": "",
@@ -488,7 +488,7 @@
    "source": "github_search",
    "category": "Inspiration",
    "summary": "DeepSeek Harness is a TypeScript framework that treats every LLM capability as a plugin, enabling modular composition of tools and models. It provides a unified interface for plugging in arbitrary agents, tools, and runtimes.",
-   "why_it_matters": "Shows a flexible plugin architecture that can be reused for building self‑hosted multi‑agent systems.",
+   "why_it_matters": "Shows a flexible plugin architecture that can be reused for building self\u2011hosted multi\u2011agent systems.",
    "tags": [
     "deepseek",
     "typescript"
@@ -517,7 +517,7 @@
    "url": "https://github.com/open-webui/open-webui",
    "source": "github_search",
    "category": "Inspiration",
-   "summary": "Open WebUI is a user‑friendly front‑end for LLMs that supports back‑ends like Ollama and OpenAI APIs.",
+   "summary": "Open WebUI is a user\u2011friendly front\u2011end for LLMs that supports back\u2011ends like Ollama and OpenAI APIs.",
    "why_it_matters": "It offers a quick way to prototype UI for local LLM deployments.",
    "tags": [
     "open-webui",
@@ -548,7 +548,7 @@
    "url": "https://github.com/f/prompts.chat",
    "source": "github_search",
    "category": "Inspiration",
-   "summary": "A community‑curated, self‑hosted repository of ChatGPT prompts with a web UI for discovery and sharing.",
+   "summary": "A community\u2011curated, self\u2011hosted repository of ChatGPT prompts with a web UI for discovery and sharing.",
    "why_it_matters": "Can inspire prompt engineering for your own agent workflows.",
    "tags": [
     "prompts.chat"
@@ -587,7 +587,7 @@
     "open-source"
    ],
    "next_step": "Read",
-   "next_step_detail": "Read the blog post to understand the clock‑control technique.",
+   "next_step_detail": "Read the blog post to understand the clock\u2011control technique.",
    "story_id": "de18c07367",
    "verification": "not_checked",
    "verification_note": "",
@@ -604,7 +604,7 @@
    "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
    "source": "hacker_news",
    "category": "Skip",
-   "summary": "Security advisory detailing multiple vulnerabilities in MediaTek Wi‑Fi driver code.",
+   "summary": "Security advisory detailing multiple vulnerabilities in MediaTek Wi\u2011Fi driver code.",
    "why_it_matters": "Unless you ship MediaTek drivers in your stack, the issue has no bearing on AI development workflows.",
    "tags": [
     "mediatek"
@@ -678,7 +678,7 @@
    "url": "https://science.caseyhandmer.com/alzheimers/",
    "source": "hacker_news",
    "category": "Skip",
-   "summary": "A blog post describing image reuse detection in Alzheimer's research papers using cheap token‑based analysis.",
+   "summary": "A blog post describing image reuse detection in Alzheimer's research papers using cheap token\u2011based analysis.",
    "why_it_matters": "Investigates scientific misconduct; no direct link to AI agent tooling or infrastructure.",
    "tags": [],
    "published_at": "2026-12-12T21:44:48Z",
@@ -770,7 +770,7 @@
    "url": "https://pet-the-cat.pages.dev/",
    "source": "hacker_news",
    "category": "Skip",
-   "summary": "A discussion about a browser‑based cat‑petting game.",
+   "summary": "A discussion about a browser\u2011based cat\u2011petting game.",
    "why_it_matters": "It does not relate to AI agents, tooling, or security for engineers.",
    "tags": [],
    "published_at": "2026-12-12T20:19:27Z",
@@ -840,7 +840,7 @@
    "source": "hacker_news",
    "category": "Skip",
    "summary": "Project promoting a subset of C/C++ that can be statically verified for memory safety.",
-   "why_it_matters": "While valuable for systems programming, it does not intersect with Python‑centric AI agent development.",
+   "why_it_matters": "While valuable for systems programming, it does not intersect with Python\u2011centric AI agent development.",
    "tags": [],
    "published_at": "2026-12-13T05:21:47Z",
    "topics": [],
@@ -910,7 +910,7 @@
    "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
    "source": "hacker_news",
    "category": "Skip",
-   "summary": "A repository detailing a fault‑injection method to dump firmware from Bosch smart‑home devices.",
+   "summary": "A repository detailing a fault\u2011injection method to dump firmware from Bosch smart\u2011home devices.",
    "why_it_matters": "Security research on IoT firmware is outside the engineer's focus on AI tooling and cloud services.",
    "tags": [],
    "published_at": "2026-12-13T04:34:55Z",
@@ -932,11 +932,11 @@
    "rank": 34
   },
   {
-   "title": "BMDS – Bare Metal Do Stuff",
+   "title": "BMDS \u2013 Bare Metal Do Stuff",
    "url": "https://github.com/jthwho/bmds",
    "source": "hacker_news",
    "category": "Skip",
-   "summary": "A GitHub repository referenced in an HN discussion, presumably a collection of low‑level scripts or tools.",
+   "summary": "A GitHub repository referenced in an HN discussion, presumably a collection of low\u2011level scripts or tools.",
    "why_it_matters": "Without clear AI or cloud relevance, it offers no actionable value for the target profile.",
    "tags": [],
    "published_at": "2026-12-12T22:17:45Z",
@@ -986,8 +986,8 @@
    "url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
    "source": "hacker_news",
    "category": "Skip",
-   "summary": "Report on high yield of graphene‑based superconducting transistors for cryogenic quantum control.",
-   "why_it_matters": "Cryogenic hardware advances are not actionable for a software‑focused AI engineer.",
+   "summary": "Report on high yield of graphene\u2011based superconducting transistors for cryogenic quantum control.",
+   "why_it_matters": "Cryogenic hardware advances are not actionable for a software\u2011focused AI engineer.",
    "tags": [],
    "published_at": "2026-12-13T01:03:29Z",
    "topics": [
@@ -1011,7 +1011,7 @@
    "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
    "source": "hacker_news",
    "category": "Skip",
-   "summary": "News article reporting the death of Acorn Computers co‑founder Chris Curry.",
+   "summary": "News article reporting the death of Acorn Computers co\u2011founder Chris Curry.",
    "why_it_matters": "Historical obituary with no technical relevance to current AI engineering work.",
    "tags": [],
    "published_at": "2026-12-12T01:44:48Z",
@@ -1053,12 +1053,12 @@
    "rank": 39
   },
   {
-   "title": "OriDomi – fold the DOM like paper",
+   "title": "OriDomi \u2013 fold the DOM like paper",
    "url": "https://oridomi.dmotz.net/",
    "source": "hacker_news",
    "category": "Skip",
    "summary": "A JavaScript library demo that folds DOM elements using custom panel sizes.",
-   "why_it_matters": "Front‑end visual effects are unrelated to backend AI infrastructure or agent tooling.",
+   "why_it_matters": "Front\u2011end visual effects are unrelated to backend AI infrastructure or agent tooling.",
    "tags": [
     "oridomi"
    ],
@@ -1127,11 +1127,11 @@
    "rank": 42
   },
   {
-   "title": "An Agreement with André, and What's Next",
+   "title": "An Agreement with Andr\u00e9, and What's Next",
    "url": "https://rubycentral.org/news/an-agreement-and-whats-next/",
    "source": "hacker_news",
    "category": "Skip",
-   "summary": "The article announces a mutual release agreement between André and Ruby Central, ending a dispute.",
+   "summary": "The article announces a mutual release agreement between Andr\u00e9 and Ruby Central, ending a dispute.",
    "why_it_matters": "It does not relate to AI agents, LLM tooling, security, or cloud infrastructure relevant to the target profile.",
    "tags": [],
    "published_at": "2026-12-13T04:10:39Z",
@@ -1155,7 +1155,7 @@
    "source": "devto_articles",
    "category": "Skip",
    "summary": "An article describing a prototype that extracts information from Arabic contracts.",
-   "why_it_matters": "The piece is a niche use‑case without relevance to agent workflows or infrastructure.",
+   "why_it_matters": "The piece is a niche use\u2011case without relevance to agent workflows or infrastructure.",
    "tags": [],
    "published_at": "2026-12-12T13:28:35Z",
    "topics": [],
@@ -1242,11 +1242,11 @@
    "rank": 47
   },
   {
-   "title": "Building a 3″ 1S Toothpick FPV Drone",
+   "title": "Building a 3\u2033 1S Toothpick FPV Drone",
    "url": "https://www.jakobmaier.at/posts/3-inch-toothpick-drone/",
    "source": "hacker_news",
    "category": "Skip",
-   "summary": "A tutorial on constructing a tiny FPV drone with 3‑inch propellers and a 1S battery.",
+   "summary": "A tutorial on constructing a tiny FPV drone with 3\u2011inch propellers and a 1S battery.",
    "why_it_matters": "Drone building has no relevance to AI agent development or cloud infrastructure.",
    "tags": [],
    "published_at": "2026-12-07T15:44:50Z",
@@ -1272,7 +1272,7 @@
    "source": "hacker_news",
    "category": "Skip",
    "summary": "A playful web page that maps keyboard keys to accordion sounds.",
-   "why_it_matters": "Entertainment‑oriented demo has no relevance to the engineer's work.",
+   "why_it_matters": "Entertainment\u2011oriented demo has no relevance to the engineer's work.",
    "tags": [],
    "published_at": "2026-12-09T19:05:51Z",
    "topics": [
