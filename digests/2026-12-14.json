@@ -21,7 +21,7 @@
    ],
    "next_step": "Try",
    "next_step_detail": "pip install hermes-agent && run the provided demo script to evaluate its tool\u2011calling API.",
-   "story_id": "",
+   "story_id": "3bcf85acc6",
    "verification": "corrected",
    "verification_note": "",
    "relevance_score": 1.0,

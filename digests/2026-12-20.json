@@ -7,8 +7,8 @@
    "url": "https://github.com/firecrawl/firecrawl",
    "source": "github_search",
    "category": "Must Read",
-   "summary": "Firecrawl is a TypeScript service that scrapes web pages, extracts structured data, and exposes it via an API for LLM agents. It also offers a vector‑store library called Alexandria.",
-   "why_it_matters": "Provides essential web‑knowledge ingestion for autonomous agents, reducing the need to build custom crawlers.",
+   "summary": "Firecrawl is a TypeScript service that scrapes web pages, extracts structured data, and exposes it via an API for LLM agents. It also offers a vector\u2011store library called Alexandria.",
+   "why_it_matters": "Provides essential web\u2011knowledge ingestion for autonomous agents, reducing the need to build custom crawlers.",
    "tags": [
     "firecrawl",
     "typescript",
@@ -38,8 +38,8 @@
    "url": "https://github.com/ollama/ollama",
    "source": "github_search",
    "category": "Must Read",
-   "summary": "Ollama provides a Go‑based server for running a wide range of open‑source LLMs locally, including Gemma, Qwen, and DeepSeek, with simple CLI tools for inference.",
-   "why_it_matters": "Enables secure, low‑latency inference of local models, a core building block for production AI agents.",
+   "summary": "Ollama provides a Go\u2011based server for running a wide range of open\u2011source LLMs locally, including Gemma, Qwen, and DeepSeek, with simple CLI tools for inference.",
+   "why_it_matters": "Enables secure, low\u2011latency inference of local models, a core building block for production AI agents.",
    "tags": [
     "ollama"
    ],
@@ -67,8 +67,8 @@
    "url": "https://github.com/NousResearch/hermes-agent",
    "source": "github_search",
    "category": "Must Read",
-   "summary": "Hermes‑Agent is a Python library for building autonomous agents that can persist state, call tools, and self‑improve. It includes a simple CLI and extensible plugin system.",
-   "why_it_matters": "Directly enables building production‑grade autonomous agents with Python, matching the reader's core workflow.",
+   "summary": "Hermes\u2011Agent is a Python library for building autonomous agents that can persist state, call tools, and self\u2011improve. It includes a simple CLI and extensible plugin system.",
+   "why_it_matters": "Directly enables building production\u2011grade autonomous agents with Python, matching the reader's core workflow.",
    "tags": [
     "hermes-agent",
     "nousresearch",
@@ -82,7 +82,7 @@
    ],
    "next_step": "Try",
    "next_step_detail": "pip install hermes-agent && run `hermes-agent --example hello_world`",
-   "story_id": "",
+   "story_id": "3bcf85acc6",
    "verification": "not_checked",
    "verification_note": "",
    "relevance_score": 1.0,
@@ -99,7 +99,7 @@
    "source": "devto_articles",
    "category": "Must Read",
    "summary": "The author details five security/robustness issues discovered in an AI coding assistant guardrail and describes the fixes released in version 1.4.3.",
-   "why_it_matters": "Directly impacts the safety of AI‑driven coding agents you might run in production.",
+   "why_it_matters": "Directly impacts the safety of AI\u2011driven coding agents you might run in production.",
    "tags": [
     "athena",
     "guardrail"
@@ -129,7 +129,7 @@
    "source": "hacker_news",
    "category": "Must Read",
    "summary": "Investigation reveals Signal Desktop keeps deleted contact metadata, posing privacy risks; the authors reproduced the bug and disclosed it.",
-   "why_it_matters": "Highlights a real‑world data‑leak vulnerability in a widely used communication tool that engineers must audit in their own stacks.",
+   "why_it_matters": "Highlights a real\u2011world data\u2011leak vulnerability in a widely used communication tool that engineers must audit in their own stacks.",
    "tags": [
     "signal",
     "privacy"
@@ -141,7 +141,7 @@
     "python"
    ],
    "next_step": "Read",
-   "next_step_detail": "Review the write‑up and verify your Signal Desktop version is patched; upgrade if needed.",
+   "next_step_detail": "Review the write\u2011up and verify your Signal Desktop version is patched; upgrade if needed.",
    "story_id": "",
    "verification": "not_checked",
    "verification_note": "",
@@ -159,7 +159,7 @@
    "source": "devto_articles",
    "category": "Must Read",
    "summary": "The article warns that wrapping OpenAI or Anthropic SDKs with Tenacity can unintentionally multiply retries, causing up to nine requests per failure.",
-   "why_it_matters": "Avoids unnecessary API costs and rate‑limit issues in production LLM integrations.",
+   "why_it_matters": "Avoids unnecessary API costs and rate\u2011limit issues in production LLM integrations.",
    "tags": [
     "tenacity",
     "openai-sdk",
@@ -172,7 +172,7 @@
     "developer-tools"
    ],
    "next_step": "Read",
-   "next_step_detail": "Read the post and adjust your retry logic to respect the SDK's built‑in retries.",
+   "next_step_detail": "Read the post and adjust your retry logic to respect the SDK's built\u2011in retries.",
    "story_id": "",
    "verification": "not_checked",
    "verification_note": "",
@@ -189,8 +189,8 @@
    "url": "https://github.com/langchain-ai/langchain",
    "source": "github_search",
    "category": "Must Read",
-   "summary": "LangChain is a Python library that provides building blocks for creating LLM‑driven agents, tool integration, and workflow orchestration. It is widely adopted for production‑grade autonomous agent pipelines.",
-   "why_it_matters": "It is the de‑facto framework for engineering reliable AI agents that run in Python services.",
+   "summary": "LangChain is a Python library that provides building blocks for creating LLM\u2011driven agents, tool integration, and workflow orchestration. It is widely adopted for production\u2011grade autonomous agent pipelines.",
+   "why_it_matters": "It is the de\u2011facto framework for engineering reliable AI agents that run in Python services.",
    "tags": [
     "langchain"
    ],
@@ -201,7 +201,7 @@
     "open-source"
    ],
    "next_step": "Try",
-   "next_step_detail": "Clone the repo and run the quick‑start tutorial (python -m pip install langchain && python examples/quickstart.py).",
+   "next_step_detail": "Clone the repo and run the quick\u2011start tutorial (python -m pip install langchain && python examples/quickstart.py).",
    "story_id": "",
    "verification": "not_checked",
    "verification_note": "",
@@ -218,8 +218,8 @@
    "url": "https://github.com/langgenius/dify",
    "source": "github_search",
    "category": "Must Read",
-   "summary": "Dify is an open‑source platform for building agentic workflows and RAG pipelines with collaborative UI, supporting deployment on cloud, VPC, or self‑hosted environments.",
-   "why_it_matters": "It lets you prototype and ship production‑grade AI agents without re‑inventing the stack.",
+   "summary": "Dify is an open\u2011source platform for building agentic workflows and RAG pipelines with collaborative UI, supporting deployment on cloud, VPC, or self\u2011hosted environments.",
+   "why_it_matters": "It lets you prototype and ship production\u2011grade AI agents without re\u2011inventing the stack.",
    "tags": [
     "dify",
     "langgenius"
@@ -248,8 +248,8 @@
    "url": "https://github.com/huggingface/transformers",
    "source": "github_search",
    "category": "Must Read",
-   "summary": "Transformers is a Python library that provides model definitions, training, and inference for state‑of‑the‑art text, vision, audio, and multimodal models. It is the de‑facto standard for working with open‑source LLMs and other deep learning models.",
-   "why_it_matters": "It underpins most Python‑based LLM workflows you’ll build or serve in production.",
+   "summary": "Transformers is a Python library that provides model definitions, training, and inference for state\u2011of\u2011the\u2011art text, vision, audio, and multimodal models. It is the de\u2011facto standard for working with open\u2011source LLMs and other deep learning models.",
+   "why_it_matters": "It underpins most Python\u2011based LLM workflows you\u2019ll build or serve in production.",
    "tags": [
     "transformers",
     "huggingface"
@@ -278,12 +278,12 @@
    "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
    "source": "hacker_news",
    "category": "Must Read",
-   "summary": "Chicane is an open‑source decoy service that intercepts AI‑driven web attacks, logs attacker behavior, and prevents malicious requests from reaching the real backend.",
+   "summary": "Chicane is an open\u2011source decoy service that intercepts AI\u2011driven web attacks, logs attacker behavior, and prevents malicious requests from reaching the real backend.",
    "why_it_matters": "Provides a practical defense layer for services exposed to autonomous LLM agents, a growing attack surface for engineers.",
    "tags": [
     "manifold",
     "chicane",
-    "ai‑agents"
+    "ai\u2011agents"
    ],
    "published_at": "2026-12-19T17:41:33Z",
    "topics": [
@@ -292,7 +292,7 @@
     "cloud"
    ],
    "next_step": "Try",
-   "next_step_detail": "Deploy the Docker image following the quick‑start guide and point a test endpoint at it.",
+   "next_step_detail": "Deploy the Docker image following the quick\u2011start guide and point a test endpoint at it.",
    "story_id": "",
    "verification": "not_checked",
    "verification_note": "",
@@ -310,7 +310,7 @@
    "source": "github_search",
    "category": "Must Read",
    "summary": "Orca is a TypeScript framework that lets you run a fleet of autonomous bots using various LLM backends such as Claude, Grok, and Codex, with support for desktop, mobile, and remote runtimes.",
-   "why_it_matters": "Provides a ready‑to‑use multi‑agent platform that can be integrated into production Python services for AI‑driven automation.",
+   "why_it_matters": "Provides a ready\u2011to\u2011use multi\u2011agent platform that can be integrated into production Python services for AI\u2011driven automation.",
    "tags": [
     "orca",
     "stablyai"
@@ -339,8 +339,8 @@
    "url": "https://github.com/antirez/ds4",
    "source": "github_trending",
    "category": "Must Read",
-   "summary": "ds4 is a local inference engine for DeepSeek‑4 models that runs on Metal, CUDA, and ROCm, enabling fast desktop‑level LLM serving.",
-   "why_it_matters": "Provides a high‑performance path to run large models locally without cloud costs.",
+   "summary": "ds4 is a local inference engine for DeepSeek\u20114 models that runs on Metal, CUDA, and ROCm, enabling fast desktop\u2011level LLM serving.",
+   "why_it_matters": "Provides a high\u2011performance path to run large models locally without cloud costs.",
    "tags": [
     "deepseek",
     "ds4"
@@ -369,8 +369,8 @@
    "url": "https://github.com/FlashML-org/FreeToken",
    "source": "github_trending",
    "category": "Must Read",
-   "summary": "FreeToken enables datacenter‑scale model serving on a personal desktop, offering fast, efficient inference for massive models.",
-   "why_it_matters": "Bridges the gap between cloud‑grade serving performance and local development environments.",
+   "summary": "FreeToken enables datacenter\u2011scale model serving on a personal desktop, offering fast, efficient inference for massive models.",
+   "why_it_matters": "Bridges the gap between cloud\u2011grade serving performance and local development environments.",
    "tags": [
     "freetoken"
    ],
@@ -398,8 +398,8 @@
    "url": "https://github.com/google-gemini/gemini-skills",
    "source": "github_trending",
    "category": "Must Read",
-   "summary": "Gemini‑Skills provides Python utilities to define, register, and invoke custom skills for Google Gemini models and agents. It includes examples for web search, database access, and file I/O.",
-   "why_it_matters": "Offers a ready‑made pattern for extending LLM agents with domain‑specific capabilities in Python.",
+   "summary": "Gemini\u2011Skills provides Python utilities to define, register, and invoke custom skills for Google Gemini models and agents. It includes examples for web search, database access, and file I/O.",
+   "why_it_matters": "Offers a ready\u2011made pattern for extending LLM agents with domain\u2011specific capabilities in Python.",
    "tags": [
     "gemini",
     "google",
@@ -429,8 +429,8 @@
    "url": "https://dev.to/gde/bringing-nvidia-runai-control-plane-ideas-to-docker-compose-node-pools-fair-share-borrowing-51d2",
    "source": "devto_articles",
    "category": "Must Read",
-   "summary": "The article describes how NVIDIA Run:ai's GPU‑fair‑share scheduling concepts were reimplemented for Docker Compose, avoiding a full Kubernetes stack.",
-   "why_it_matters": "Provides a practical path to improve GPU utilization in serverless or container‑based workloads.",
+   "summary": "The article describes how NVIDIA Run:ai's GPU\u2011fair\u2011share scheduling concepts were reimplemented for Docker Compose, avoiding a full Kubernetes stack.",
+   "why_it_matters": "Provides a practical path to improve GPU utilization in serverless or container\u2011based workloads.",
    "tags": [
     "nvidia-run:ai",
     "docker-compose"
@@ -455,12 +455,12 @@
    "rank": 15
   },
   {
-   "title": "SSHush – a policy-aware SSH agent",
+   "title": "SSHush \u2013 a policy-aware SSH agent",
    "url": "https://sshu.sh/",
    "source": "hacker_news",
    "category": "Must Read",
    "summary": "SSHush is an SSH agent that displays the full process chain, code signers, and host key verification before approving a connection.",
-   "why_it_matters": "Adds granular policy enforcement to SSH access, reducing risk of credential misuse in cloud and on‑prem environments.",
+   "why_it_matters": "Adds granular policy enforcement to SSH access, reducing risk of credential misuse in cloud and on\u2011prem environments.",
    "tags": [
     "sshush",
     "policy",
@@ -491,7 +491,7 @@
    "source": "github_trending",
    "category": "Must Read",
    "summary": "knolo-core is a framework for AI agents to exchange verifiable knowledge images without relying on vector databases.",
-   "why_it_matters": "Introduces a novel, deterministic knowledge‑sharing layer useful for multi‑agent systems.",
+   "why_it_matters": "Introduces a novel, deterministic knowledge\u2011sharing layer useful for multi\u2011agent systems.",
    "tags": [
     "knolo-core"
    ],
@@ -519,8 +519,8 @@
    "url": "https://github.com/open-webui/open-webui",
    "source": "github_search",
    "category": "Must Read",
-   "summary": "Open‑WebUI provides a web‑based interface for interacting with LLM backends such as Ollama or OpenAI, supporting chat, prompt management, and model selection.",
-   "why_it_matters": "A lightweight front‑end you can deploy alongside your own inference servers for internal tooling.",
+   "summary": "Open\u2011WebUI provides a web\u2011based interface for interacting with LLM backends such as Ollama or OpenAI, supporting chat, prompt management, and model selection.",
+   "why_it_matters": "A lightweight front\u2011end you can deploy alongside your own inference servers for internal tooling.",
    "tags": [
     "open-webui"
    ],
@@ -548,8 +548,8 @@
    "url": "https://github.com/CloakHQ/CloakBrowser",
    "source": "github_trending",
    "category": "Must Read",
-   "summary": "CloakBrowser is a Python‑based stealth Chromium fork that passes bot‑detection tests, acting as a drop‑in replacement for Playwright with fingerprint patches.",
-   "why_it_matters": "Enables reliable browser automation for AI agents that need to interact with anti‑bot protected sites.",
+   "summary": "CloakBrowser is a Python\u2011based stealth Chromium fork that passes bot\u2011detection tests, acting as a drop\u2011in replacement for Playwright with fingerprint patches.",
+   "why_it_matters": "Enables reliable browser automation for AI agents that need to interact with anti\u2011bot protected sites.",
    "tags": [
     "cloakbrowser",
     "playwright"
@@ -578,8 +578,8 @@
    "url": "https://github.com/Anil-matcha/open-skydive",
    "source": "github_trending",
    "category": "Must Read",
-   "summary": "Open‑skydive is a Python‑based voice‑and‑screen agent for macOS that lets you issue spoken commands to control the system.",
-   "why_it_matters": "Provides a ready‑made agent skeleton you can extend for autonomous macOS tooling.",
+   "summary": "Open\u2011skydive is a Python\u2011based voice\u2011and\u2011screen agent for macOS that lets you issue spoken commands to control the system.",
+   "why_it_matters": "Provides a ready\u2011made agent skeleton you can extend for autonomous macOS tooling.",
    "tags": [
     "open-skydive"
    ],
@@ -590,7 +590,7 @@
     "developer-tools"
    ],
    "next_step": "Try",
-   "next_step_detail": "Clone the repo and run the quick‑start script to test voice commands.",
+   "next_step_detail": "Clone the repo and run the quick\u2011start script to test voice commands.",
    "story_id": "",
    "verification": "not_checked",
    "verification_note": "",
@@ -607,8 +607,8 @@
    "url": "https://dev.to/gabrielanhaia/customers-bring-their-own-openai-key-build-the-llm-adapter-per-request-not-at-startup-54jk",
    "source": "devto_articles",
    "category": "Must Read",
-   "summary": "Shows how to create a per‑request OpenAI client factory in FastAPI, using an LRU cache to avoid cross‑tenant key leakage. Includes tests that guarantee keys never cross between requests.",
-   "why_it_matters": "Enables multi‑tenant SaaS back‑ends to safely share a single service while keeping each customer's API key isolated.",
+   "summary": "Shows how to create a per\u2011request OpenAI client factory in FastAPI, using an LRU cache to avoid cross\u2011tenant key leakage. Includes tests that guarantee keys never cross between requests.",
+   "why_it_matters": "Enables multi\u2011tenant SaaS back\u2011ends to safely share a single service while keeping each customer's API key isolated.",
    "tags": [
     "fastapi",
     "openai",
@@ -638,8 +638,8 @@
    "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
    "source": "hacker_news",
    "category": "Inspiration",
-   "summary": "The article argues that Anthropic's Claude API is overpriced and suggests alternatives or self‑hosted models to avoid high costs.",
-   "why_it_matters": "Helps engineers evaluate cost‑effective LLM alternatives for production workloads.",
+   "summary": "The article argues that Anthropic's Claude API is overpriced and suggests alternatives or self\u2011hosted models to avoid high costs.",
+   "why_it_matters": "Helps engineers evaluate cost\u2011effective LLM alternatives for production workloads.",
    "tags": [
     "claude",
     "anthropic"
@@ -700,7 +700,7 @@
    "source": "devto_articles",
    "category": "Inspiration",
    "summary": "The author implements a custom immutable hashmap in Python that claims better performance than the new native frozendict. Benchmarks and implementation details are shared.",
-   "why_it_matters": "Shows a technique for high‑performance immutable data structures that can speed up agent state storage.",
+   "why_it_matters": "Shows a technique for high\u2011performance immutable data structures that can speed up agent state storage.",
    "tags": [
     "hashmap",
     "frozendict",
@@ -729,7 +729,7 @@
    "url": "https://dev.to/gde/when-does-an-mlflow-span-end-for-a-streamed-response-24ee",
    "source": "devto_articles",
    "category": "Inspiration",
-   "summary": "A developer shares a debugging experience with MLflow tracing for streamed LLM responses, highlighting a span‑ending issue.",
+   "summary": "A developer shares a debugging experience with MLflow tracing for streamed LLM responses, highlighting a span\u2011ending issue.",
    "why_it_matters": "Offers practical insight into observability of streaming LLM pipelines, useful for production debugging.",
    "tags": [
     "mlflow"
@@ -790,7 +790,7 @@
    "source": "devto_articles",
    "category": "Inspiration",
    "summary": "The repo provides an evaluation harness that compares SQL results generated with and without an ontology, without using an LLM judge.",
-   "why_it_matters": "Shows a concrete, reproducible way to quantify ontology impact on text‑to‑SQL pipelines.",
+   "why_it_matters": "Shows a concrete, reproducible way to quantify ontology impact on text\u2011to\u2011SQL pipelines.",
    "tags": [
     "nvidia",
     "auto-ontology"
@@ -819,7 +819,7 @@
    "url": "https://github.com/f/prompts.chat",
    "source": "github_search",
    "category": "Inspiration",
-   "summary": "An open‑source, self‑hosted collection of community‑curated ChatGPT prompts with a searchable UI.",
+   "summary": "An open\u2011source, self\u2011hosted collection of community\u2011curated ChatGPT prompts with a searchable UI.",
    "why_it_matters": "Provides a reusable prompt library that can accelerate prompt engineering for agent workflows.",
    "tags": [
     "prompts.chat"
@@ -848,8 +848,8 @@
    "url": "https://github.com/openbq-org/OpenBB",
    "source": "github_trending",
    "category": "Inspiration",
-   "summary": "OpenBB is an open‑source data platform aimed at analysts, quants, and AI agents, offering financial data, analytics, and integration hooks.",
-   "why_it_matters": "Shows how AI agents can be coupled with domain‑specific data pipelines, useful for prototype ideas.",
+   "summary": "OpenBB is an open\u2011source data platform aimed at analysts, quants, and AI agents, offering financial data, analytics, and integration hooks.",
+   "why_it_matters": "Shows how AI agents can be coupled with domain\u2011specific data pipelines, useful for prototype ideas.",
    "tags": [
     "openbb"
    ],
@@ -925,11 +925,11 @@
    "rank": 31
   },
   {
-   "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+   "title": "Tell HN: Opus 5.5 refuses to work on any \u201cbiology-adjacent\u201d code",
    "url": "https://news.ycombinator.com/item?id=50968353",
    "source": "hacker_news",
    "category": "Skip",
-   "summary": "Discussion about compatibility issues of the Opus 5.5 compiler with biology‑related codebases.",
+   "summary": "Discussion about compatibility issues of the Opus 5.5 compiler with biology\u2011related codebases.",
    "why_it_matters": "No relevance to Python agents, LLM serving, or cloud infrastructure.",
    "tags": [],
    "published_at": "2026-12-19T18:29:30Z",
@@ -975,7 +975,7 @@
    "url": "https://dev.to/startupcafe/can-you-prove-why-your-ai-declined-a-customer-2p00",
    "source": "devto_articles",
    "category": "Skip",
-   "summary": "Opinion piece on documenting decision logic for AI‑driven customer decisions.",
+   "summary": "Opinion piece on documenting decision logic for AI\u2011driven customer decisions.",
    "why_it_matters": "Focuses on policy documentation rather than technical implementation of agents or infrastructure.",
    "tags": [],
    "published_at": "2026-12-19T18:19:54Z",
@@ -1090,7 +1090,7 @@
    "url": "https://github.com/immich-app/immich",
    "source": "github_trending",
    "category": "Skip",
-   "summary": "A high‑performance self‑hosted photo and video management solution written in TypeScript.",
+   "summary": "A high\u2011performance self\u2011hosted photo and video management solution written in TypeScript.",
    "why_it_matters": "Focuses on media management, not on AI agents or model serving.",
    "tags": [],
    "published_at": "2026-12-20T00:08:36Z",
@@ -1113,7 +1113,7 @@
    "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
    "source": "hacker_news",
    "category": "Skip",
-   "summary": "Post‑mortem of a breach at 1Password that caused the company to retire its internal Linux fleet.",
+   "summary": "Post\u2011mortem of a breach at 1Password that caused the company to retire its internal Linux fleet.",
    "why_it_matters": "Security incident unrelated to the LLM libraries or runtimes the reader uses.",
    "tags": [],
    "published_at": "2026-12-19T15:15:45Z",
@@ -1159,7 +1159,7 @@
    "url": "https://quin.fyi/posts/what-code-looks-like.html",
    "source": "hacker_news",
    "category": "Skip",
-   "summary": "A personal essay describing a blind developer’s screen‑reader setup and how code is perceived audibly.",
+   "summary": "A personal essay describing a blind developer\u2019s screen\u2011reader setup and how code is perceived audibly.",
    "why_it_matters": "It offers accessibility insight but no actionable engineering content for AI agent workflows.",
    "tags": [],
    "published_at": "2026-12-19T14:10:05Z",
@@ -1182,8 +1182,8 @@
    "url": "https://dev.to/debashish_ghosal/my-tamper-evident-log-wasnt-release-day-caught-it-109f",
    "source": "devto_articles",
    "category": "Skip",
-   "summary": "A post‑mortem about a tamper‑evident logging system that failed in production.",
-   "why_it_matters": "While security‑focused, it does not address the specific tooling or libraries the reader manages.",
+   "summary": "A post\u2011mortem about a tamper\u2011evident logging system that failed in production.",
+   "why_it_matters": "While security\u2011focused, it does not address the specific tooling or libraries the reader manages.",
    "tags": [],
    "published_at": "2026-12-19T16:00:00Z",
    "topics": [],
@@ -1247,7 +1247,7 @@
    "rank": 45
   },
   {
-   "title": "Brilliant computer chip Diné weaving",
+   "title": "Brilliant computer chip Din\u00e9 weaving",
    "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
    "source": "hacker_news",
    "category": "Skip",
@@ -1274,7 +1274,7 @@
    "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
    "source": "hacker_news",
    "category": "Skip",
-   "summary": "A news article about a medical case of a woman entering a hibernation‑like state each winter.",
+   "summary": "A news article about a medical case of a woman entering a hibernation\u2011like state each winter.",
    "why_it_matters": "Medical story unrelated to software engineering or AI tooling.",
    "tags": [],
    "published_at": "2026-12-19T03:48:35Z",
@@ -1297,7 +1297,7 @@
    "url": "https://dev.to/polliog/show-me-your-open-source-project-second-edition-4209",
    "source": "devto_articles",
    "category": "Skip",
-   "summary": "A short community post encouraging developers to showcase their open‑source projects.",
+   "summary": "A short community post encouraging developers to showcase their open\u2011source projects.",
    "why_it_matters": "No technical depth or relevance to AI agent infrastructure.",
    "tags": [],
    "published_at": "2026-12-19T14:07:10Z",
@@ -1320,7 +1320,7 @@
    "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
    "source": "hacker_news",
    "category": "Skip",
-   "summary": "Opinion piece proposing community‑run city‑specific wikis as a fun alternative to traditional platforms.",
+   "summary": "Opinion piece proposing community\u2011run city\u2011specific wikis as a fun alternative to traditional platforms.",
    "why_it_matters": "No technical relevance to AI agents, LLMs, or infrastructure.",
    "tags": [],
    "published_at": "2026-12-18T18:47:10Z",
@@ -1339,12 +1339,12 @@
    "rank": 49
   },
   {
-   "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+   "title": "Mateo Fl\u00f3rez, 90-year-old inventor creating paintings with X-ray and a scalpel",
    "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
    "source": "hacker_news",
    "category": "Skip",
-   "summary": "Profile of an elderly artist using X‑ray film and a scalpel to make paintings.",
-   "why_it_matters": "Human‑interest story with no relevance to AI agent development or security.",
+   "summary": "Profile of an elderly artist using X\u2011ray film and a scalpel to make paintings.",
+   "why_it_matters": "Human\u2011interest story with no relevance to AI agent development or security.",
    "tags": [],
    "published_at": "2026-12-19T20:02:01Z",
    "topics": [],
@@ -1366,7 +1366,7 @@
    "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
    "source": "hacker_news",
    "category": "Skip",
-   "summary": "Personal notes from a summit on community‑centered AI held at Cornell University.",
+   "summary": "Personal notes from a summit on community\u2011centered AI held at Cornell University.",
    "why_it_matters": "It is a discussion piece without technical details or actionable tooling.",
    "tags": [],
    "published_at": "2026-12-18T13:52:39Z",
@@ -1389,8 +1389,8 @@
    "url": "https://dev.to/abhisekroy169/offline-sms-buddy-explaining-confusing-sms-to-older-users-100-on-device-15ej",
    "source": "devto_articles",
    "category": "Skip",
-   "summary": "A project submission for a challenge that builds an on‑device AI to clarify SMS messages for older users.",
-   "why_it_matters": "Focused on a niche UI use‑case; not aligned with autonomous agent workflows or infrastructure.",
+   "summary": "A project submission for a challenge that builds an on\u2011device AI to clarify SMS messages for older users.",
+   "why_it_matters": "Focused on a niche UI use\u2011case; not aligned with autonomous agent workflows or infrastructure.",
    "tags": [],
    "published_at": "2026-12-19T16:13:11Z",
    "topics": [],
@@ -1435,7 +1435,7 @@
    "url": "https://mitxela.com/projects/precision_clock_xl",
    "source": "hacker_news",
    "category": "Skip",
-   "summary": "Project showcasing a large‑digit precision clock built with STM32 and MOSFETs.",
+   "summary": "Project showcasing a large\u2011digit precision clock built with STM32 and MOSFETs.",
    "why_it_matters": "Hardware hobby project with no direct impact on Python AI agent workflows or cloud infrastructure.",
    "tags": [],
    "published_at": "2026-12-19T17:15:26Z",
@@ -1500,7 +1500,7 @@
    "rank": 56
   },
   {
-   "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
+   "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over \u211a",
    "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
    "source": "hacker_news",
    "category": "Skip",
@@ -1573,7 +1573,7 @@
    "url": "https://pointersgonewild.com/2026-12-15-fast-software-rendered-3d-graphics-in-an-interpreted-language/",
    "source": "hacker_news",
    "category": "Skip",
-   "summary": "The article describes a teenager's side‑project language called Plush that can render 3D graphics in software, focusing on personal motivation and early development.",
+   "summary": "The article describes a teenager's side\u2011project language called Plush that can render 3D graphics in software, focusing on personal motivation and early development.",
    "why_it_matters": "It does not address AI agents, LLM tooling, security, or cloud infrastructure relevant to the target engineer.",
    "tags": [],
    "published_at": "2026-12-16T17:46:31Z",
@@ -1596,7 +1596,7 @@
    "url": "https://github.com/seemoo-lab/openhaystack",
    "source": "github_trending",
    "category": "Skip",
-   "summary": "OpenHaystack is a Swift framework for building personal Bluetooth trackers that integrate with Apple’s Find My network.",
+   "summary": "OpenHaystack is a Swift framework for building personal Bluetooth trackers that integrate with Apple\u2019s Find My network.",
    "why_it_matters": "Focuses on device tracking, not AI agents or Python infrastructure.",
    "tags": [],
    "published_at": "2026-08-17T12:23:59Z",

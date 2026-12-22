@@ -21,7 +21,7 @@
    ],
    "next_step": "Try",
    "next_step_detail": "pip install hermes-agent && run the provided example script.",
-   "story_id": "",
+   "story_id": "3bcf85acc6",
    "verification": "corrected",
    "verification_note": "",
    "relevance_score": 1.0,
@@ -81,8 +81,8 @@
     "devops"
    ],
    "next_step": "Patch",
-   "next_step_detail": "Re‑import Redis packages using the new signing key (follow Redis security advisory) and audit CI credentials.",
-   "story_id": "",
+   "next_step_detail": "Re\u2011import Redis packages using the new signing key (follow Redis security advisory) and audit CI credentials.",
+   "story_id": "c226ed6d15",
    "verification": "corrected",
    "verification_note": "",
    "relevance_score": 1.0,
@@ -141,7 +141,7 @@
     "devops"
    ],
    "next_step": "Try",
-   "next_step_detail": "Clone the repo and run ./scripts/setup.sh to launch a local instance for a quick end‑to‑end test.",
+   "next_step_detail": "Clone the repo and run ./scripts/setup.sh to launch a local instance for a quick end\u2011to\u2011end test.",
    "story_id": "",
    "verification": "corrected",
    "verification_note": "",
@@ -158,7 +158,7 @@
    "url": "https://github.com/firecrawl/firecrawl",
    "source": "github_search",
    "category": "Must Read",
-   "summary": "Firecrawl provides a web‑crawling service that turns arbitrary webpages into structured knowledge for AI agents. It offers APIs to fetch, parse, and index content, enabling agents to browse the internet autonomously.",
+   "summary": "Firecrawl provides a web\u2011crawling service that turns arbitrary webpages into structured knowledge for AI agents. It offers APIs to fetch, parse, and index content, enabling agents to browse the internet autonomously.",
    "why_it_matters": "It lets you plug live web data into your autonomous agents without building a crawler from scratch.",
    "tags": [
     "firecrawl"
@@ -187,8 +187,8 @@
    "url": "https://dev.meta.ai/models/muse-glimmer",
    "source": "hacker_news",
    "category": "Must Read",
-   "summary": "Muse Glimmer 1.5 is a 30B open‑source local model optimized for agentic and coding tasks, with tool‑calling, persistent state, and self‑managed memory for long sessions. Weights are Apache‑2.0 and can be fine‑tuned, quantized, and deployed on GPUs or Apple silicon.",
-   "why_it_matters": "Provides a high‑performing, self‑hosted LLM that can power autonomous agents without cloud costs.",
+   "summary": "Muse Glimmer 1.5 is a 30B open\u2011source local model optimized for agentic and coding tasks, with tool\u2011calling, persistent state, and self\u2011managed memory for long sessions. Weights are Apache\u20112.0 and can be fine\u2011tuned, quantized, and deployed on GPUs or Apple silicon.",
+   "why_it_matters": "Provides a high\u2011performing, self\u2011hosted LLM that can power autonomous agents without cloud costs.",
    "tags": [
     "muse-glimmer",
     "meta"
@@ -200,7 +200,7 @@
     "inference"
    ],
    "next_step": "Try",
-   "next_step_detail": "Download the weights and run the provided Docker image to benchmark tool‑calling latency.",
+   "next_step_detail": "Download the weights and run the provided Docker image to benchmark tool\u2011calling latency.",
    "story_id": "",
    "verification": "verified",
    "verification_note": "",
@@ -258,7 +258,7 @@
     "python"
    ],
    "next_step": "Try",
-   "next_step_detail": "Run `pip install langchain` and follow the quick‑start notebook.",
+   "next_step_detail": "Run `pip install langchain` and follow the quick\u2011start notebook.",
    "story_id": "",
    "verification": "corrected",
    "verification_note": "",
@@ -276,7 +276,7 @@
    "source": "github_trending",
    "category": "Must Read",
    "summary": "HexStrike AI provides an MCP server that lets LLMs (Claude, GPT, Copilot) control 150+ cybersecurity tools for automated pentesting and vulnerability discovery.",
-   "why_it_matters": "Directly integrates LLM agents with real‑world security tooling, a high‑impact capability for autonomous security workflows.",
+   "why_it_matters": "Directly integrates LLM agents with real\u2011world security tooling, a high\u2011impact capability for autonomous security workflows.",
    "tags": [
     "hexstrike-ai",
     "mcp"
@@ -288,7 +288,7 @@
     "python"
    ],
    "next_step": "Try",
-   "next_step_detail": "Run `docker compose up` and follow the quick‑start guide to connect a Claude API key.",
+   "next_step_detail": "Run `docker compose up` and follow the quick\u2011start guide to connect a Claude API key.",
    "story_id": "",
    "verification": "verified",
    "verification_note": "",
@@ -301,7 +301,7 @@
    "rank": 10
   },
   {
-   "title": "AI Agent Guardrails: The Café's New Barista Did Exactly What It Was Told",
+   "title": "AI Agent Guardrails: The Caf\u00e9's New Barista Did Exactly What It Was Told",
    "url": "https://dev.to/thethirdcup/ai-agent-guardrails-the-cafes-new-barista-did-exactly-what-it-was-told-430",
    "source": "devto_articles",
    "category": "Must Read",
@@ -336,7 +336,7 @@
    "source": "github_trending",
    "category": "Must Read",
    "summary": "A Python SDK that defines reusable \"skills\" for interacting with the Gemini API, enabling agents to call model functions and handle tool use.",
-   "why_it_matters": "Accelerates building Gemini‑based agents with a clean, extensible skill system.",
+   "why_it_matters": "Accelerates building Gemini\u2011based agents with a clean, extensible skill system.",
    "tags": [
     "google-gemini",
     "gemini-skills"
@@ -395,8 +395,8 @@
    "url": "https://dev.to/encore/how-to-test-a-fastapi-background-job-from-the-http-request-to-the-receipt-472b",
    "source": "devto_articles",
    "category": "Must Read",
-   "summary": "The article walks through end‑to‑end testing of FastAPI endpoints that trigger background jobs, covering request simulation and result verification.",
-   "why_it_matters": "Provides a concrete testing pattern for the async workflows common in agent‑backed services.",
+   "summary": "The article walks through end\u2011to\u2011end testing of FastAPI endpoints that trigger background jobs, covering request simulation and result verification.",
+   "why_it_matters": "Provides a concrete testing pattern for the async workflows common in agent\u2011backed services.",
    "tags": [
     "fastapi",
     "pytest"
@@ -425,8 +425,8 @@
    "url": "https://github.com/fastrepl/anarlog",
    "source": "github_trending",
    "category": "Must Read",
-   "summary": "A local‑first, Rust‑based AI notepad that stores notes in SQLite and runs models on‑device without external services.",
-   "why_it_matters": "Provides a privacy‑preserving, low‑latency alternative for building agent‑driven note‑taking or meeting‑summary tools.",
+   "summary": "A local\u2011first, Rust\u2011based AI notepad that stores notes in SQLite and runs models on\u2011device without external services.",
+   "why_it_matters": "Provides a privacy\u2011preserving, low\u2011latency alternative for building agent\u2011driven note\u2011taking or meeting\u2011summary tools.",
    "tags": [
     "fastrepl",
     "anarlog"
@@ -455,8 +455,8 @@
    "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
    "source": "hacker_news",
    "category": "Must Read",
-   "summary": "Google AI Edge’s LiteRT runtime now supports faster GPU and NPU back‑ends, delivering up to 1.6× speed‑ups for Gemma 4 on Windows, macOS, and Linux desktops. It remains open‑source and integrates with XNNPACK and ML Drift.",
-   "why_it_matters": "Enables low‑latency, offline LLM inference for desktop‑based autonomous agents without cloud dependence.",
+   "summary": "Google AI Edge\u2019s LiteRT runtime now supports faster GPU and NPU back\u2011ends, delivering up to 1.6\u00d7 speed\u2011ups for Gemma\u202f4 on Windows, macOS, and Linux desktops. It remains open\u2011source and integrates with XNNPACK and ML\u202fDrift.",
+   "why_it_matters": "Enables low\u2011latency, offline LLM inference for desktop\u2011based autonomous agents without cloud dependence.",
    "tags": [
     "litert",
     "gemma-4",
@@ -469,7 +469,7 @@
     "devops"
    ],
    "next_step": "Try",
-   "next_step_detail": "Install LiteRT via pip and benchmark Gemma 4 on your machine’s GPU or NPU.",
+   "next_step_detail": "Install LiteRT via pip and benchmark Gemma\u202f4 on your machine\u2019s GPU or NPU.",
    "story_id": "",
    "verification": "not_checked",
    "verification_note": "",
@@ -486,7 +486,7 @@
    "url": "https://arxiv.org/abs/2612.28930",
    "source": "hacker_news",
    "category": "Must Read",
-   "summary": "A research paper presenting techniques to achieve sub‑millisecond next‑token prediction on a single CPU core.",
+   "summary": "A research paper presenting techniques to achieve sub\u2011millisecond next\u2011token prediction on a single CPU core.",
    "why_it_matters": "Shows practical optimizations for local LLM inference that can speed up autonomous agent runtimes.",
    "tags": [
     "arxiv",
@@ -517,7 +517,7 @@
    "source": "devto_articles",
    "category": "Must Read",
    "summary": "The article breaks down Mistral 5 Nano (95B/7B) and Flash (422B/24B) models, covering hardware specs, observed coding performance gaps, integration with vLLM, and licensing considerations. It highlights efficiency claims and practical deployment nuances.",
-   "why_it_matters": "These models are potential drop‑in replacements for current LLM back‑ends, affecting inference cost and performance for agent workflows.",
+   "why_it_matters": "These models are potential drop\u2011in replacements for current LLM back\u2011ends, affecting inference cost and performance for agent workflows.",
    "tags": [
     "mistral",
     "vllm",
@@ -548,8 +548,8 @@
    "url": "https://github.com/V3sr/chonk.cpp",
    "source": "hacker_news",
    "category": "Must Read",
-   "summary": "The repository demonstrates a C++ inference engine achieving 107.9 tokens per second on a single RTX 3090 for the 95B Mistral 5 Nano model. It showcases low‑level optimizations for high‑throughput local LLM serving.",
-   "why_it_matters": "Shows how to squeeze maximum throughput from a consumer GPU for large open‑source models, useful for building fast on‑device agents.",
+   "summary": "The repository demonstrates a C++ inference engine achieving 107.9 tokens per second on a single RTX 3090 for the 95B Mistral 5 Nano model. It showcases low\u2011level optimizations for high\u2011throughput local LLM serving.",
+   "why_it_matters": "Shows how to squeeze maximum throughput from a consumer GPU for large open\u2011source models, useful for building fast on\u2011device agents.",
    "tags": [
     "chonk.cpp",
     "mistral-5-nano",
@@ -579,8 +579,8 @@
    "url": "https://github.com/huggingface/transformers",
    "source": "github_search",
    "category": "Must Read",
-   "summary": "Transformers is a Python library that provides model definitions, training, and inference for state‑of‑the‑art text, vision, audio, and multimodal models. It is widely used to build and serve LLMs and agentic pipelines.",
-   "why_it_matters": "It underpins most open‑source LLM workflows you’ll deploy in production.",
+   "summary": "Transformers is a Python library that provides model definitions, training, and inference for state\u2011of\u2011the\u2011art text, vision, audio, and multimodal models. It is widely used to build and serve LLMs and agentic pipelines.",
+   "why_it_matters": "It underpins most open\u2011source LLM workflows you\u2019ll deploy in production.",
    "tags": [
     "transformers",
     "huggingface"
@@ -609,7 +609,7 @@
    "url": "https://github.com/open-webui/open-webui",
    "source": "github_search",
    "category": "Must Read",
-   "summary": "Open-WebUI provides a web front‑end for interacting with LLM back‑ends such as Ollama and OpenAI API. It bundles chat history, prompt templates, and tool integration in a single UI.",
+   "summary": "Open-WebUI provides a web front\u2011end for interacting with LLM back\u2011ends such as Ollama and OpenAI API. It bundles chat history, prompt templates, and tool integration in a single UI.",
    "why_it_matters": "It lets engineers prototype and debug agent workflows locally without building a custom UI.",
    "tags": [
     "open-webui",
@@ -640,7 +640,7 @@
    "source": "devto_articles",
    "category": "Must Read",
    "summary": "The author shares a case where an AI coding agent generated a pull request that passed all CI checks, yet a human reviewer discovered a subtle bug.",
-   "why_it_matters": "It highlights limits of current test suites for agent‑generated code, prompting engineers to improve validation pipelines.",
+   "why_it_matters": "It highlights limits of current test suites for agent\u2011generated code, prompting engineers to improve validation pipelines.",
    "tags": [
     "coding-agent"
    ],
@@ -668,7 +668,7 @@
    "url": "https://github.com/digitalsamba/agent-video-toolkit",
    "source": "github_trending",
    "category": "Must Read",
-   "summary": "A Python library that lets an AI coding agent generate videos by stitching scripts, AI‑generated voiceovers, music, and stock clips using cheap open‑source models. It automates end‑to‑end video creation.",
+   "summary": "A Python library that lets an AI coding agent generate videos by stitching scripts, AI\u2011generated voiceovers, music, and stock clips using cheap open\u2011source models. It automates end\u2011to\u2011end video creation.",
    "why_it_matters": "Enables agents to produce multimedia output without external services, expanding the scope of autonomous workflows.",
    "tags": [
     "agent-video-toolkit",
@@ -699,7 +699,7 @@
    "url": "https://dev.to/remojansen/code-review-in-the-age-of-coding-agents-reviewing-code-without-looking-at-a-single-line-of-code-368b",
    "source": "devto_articles",
    "category": "Must Read",
-   "summary": "The article explores how AI agents can automate code review tasks, proposing a workflow that relies on high‑level summaries rather than line‑by‑line diff inspection.",
+   "summary": "The article explores how AI agents can automate code review tasks, proposing a workflow that relies on high\u2011level summaries rather than line\u2011by\u2011line diff inspection.",
    "why_it_matters": "It offers concrete patterns to integrate coding agents into CI pipelines, improving review efficiency.",
    "tags": [
     "coding-agent"
@@ -728,8 +728,8 @@
    "url": "https://dev.to/robinamirbahar/part-2-adding-a-hard-token-cap-droppedcount-guardrail-to-agent-tool-wrappers-verified-in-live-36kj",
    "source": "devto_articles",
    "category": "Must Read",
-   "summary": "Describes how to enforce token caps and dropped‑count guardrails in Python agent tool wrappers, with Sentry tracing validation.",
-   "why_it_matters": "Directly improves reliability and cost‑control of production LLM agents you may be running.",
+   "summary": "Describes how to enforce token caps and dropped\u2011count guardrails in Python agent tool wrappers, with Sentry tracing validation.",
+   "why_it_matters": "Directly improves reliability and cost\u2011control of production LLM agents you may be running.",
    "tags": [
     "sentry"
    ],
@@ -758,7 +758,7 @@
    "source": "github_search",
    "category": "Inspiration",
    "summary": "DeepSeek Harness is a TypeScript framework that treats every component as a plugin, enabling modular LLM integrations. It provides a unified interface for chaining tools and models.",
-   "why_it_matters": "Shows a flexible plugin architecture that can be adapted for Python‑based agent toolkits.",
+   "why_it_matters": "Shows a flexible plugin architecture that can be adapted for Python\u2011based agent toolkits.",
    "tags": [
     "deepseek-ai",
     "deepseek-harness"
@@ -787,8 +787,8 @@
    "url": "https://dev.to/amananandrai/perplexity-rebuilt-its-agent-harness-like-a-cpu-heres-the-architecture-3h8d",
    "source": "devto_articles",
    "category": "Inspiration",
-   "summary": "An explainer breaking down Perplexity’s new agent harness architecture, likening it to CPU design with modular execution units for tool use and reasoning.",
-   "why_it_matters": "Provides concrete design ideas that can be adapted for building scalable multi‑agent systems.",
+   "summary": "An explainer breaking down Perplexity\u2019s new agent harness architecture, likening it to CPU design with modular execution units for tool use and reasoning.",
+   "why_it_matters": "Provides concrete design ideas that can be adapted for building scalable multi\u2011agent systems.",
    "tags": [
     "perplexity"
    ],
@@ -815,8 +815,8 @@
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
    "source": "hacker_news",
    "category": "Inspiration",
-   "summary": "Google announces Gemini Helium, a new model optimized for speed, efficiency, and high‑volume tasks such as coding and multi‑step workflows. It promises lower latency and cost compared to prior Gemini models.",
-   "why_it_matters": "Potentially offers a cheaper, faster LLM for large‑scale agent pipelines.",
+   "summary": "Google announces Gemini Helium, a new model optimized for speed, efficiency, and high\u2011volume tasks such as coding and multi\u2011step workflows. It promises lower latency and cost compared to prior Gemini models.",
+   "why_it_matters": "Potentially offers a cheaper, faster LLM for large\u2011scale agent pipelines.",
    "tags": [
     "google",
     "gemini-helium"
@@ -845,8 +845,8 @@
    "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
    "source": "hacker_news",
    "category": "Inspiration",
-   "summary": "The author discovered three syntax bugs in Rattle, a Rust‑like language from Anthropic whose parser is formally verified, highlighting verification limits.",
-   "why_it_matters": "Shows that even formally verified parsers can have security‑relevant bugs, a caution for toolchain trust.",
+   "summary": "The author discovered three syntax bugs in Rattle, a Rust\u2011like language from Anthropic whose parser is formally verified, highlighting verification limits.",
+   "why_it_matters": "Shows that even formally verified parsers can have security\u2011relevant bugs, a caution for toolchain trust.",
    "tags": [
     "rattle",
     "anthropic"
@@ -858,7 +858,7 @@
     "rust"
    ],
    "next_step": "Read",
-   "next_step_detail": "Read the blog post and consider monitoring Anthropic’s repo for patches if you use Rattle.",
+   "next_step_detail": "Read the blog post and consider monitoring Anthropic\u2019s repo for patches if you use Rattle.",
    "story_id": "",
    "verification": "not_checked",
    "verification_note": "",
@@ -876,7 +876,7 @@
    "source": "hacker_news",
    "category": "Inspiration",
    "summary": "A critical essay examining how public AI benchmarks influence model selection and spending, exposing methodological flaws and weighting tricks.",
-   "why_it_matters": "Helps engineers question benchmark‑driven decisions when choosing models for production agents.",
+   "why_it_matters": "Helps engineers question benchmark\u2011driven decisions when choosing models for production agents.",
    "tags": [
     "benchmarks"
    ],
@@ -900,11 +900,11 @@
    "rank": 30
   },
   {
-   "title": "GPT‑Live‑1.2 with full-duplex video",
+   "title": "GPT\u2011Live\u20111.2 with full-duplex video",
    "url": "https://openai.com/index/introducing-gpt-live-1-2/",
    "source": "hacker_news",
    "category": "Inspiration",
-   "summary": "OpenAI announced GPT‑Live‑1.2, a voice model that can listen, speak, and process video simultaneously, enabling real‑time multimodal interactions. The feature is showcased for step‑by‑step guidance and live translation.",
+   "summary": "OpenAI announced GPT\u2011Live\u20111.2, a voice model that can listen, speak, and process video simultaneously, enabling real\u2011time multimodal interactions. The feature is showcased for step\u2011by\u2011step guidance and live translation.",
    "why_it_matters": "Shows the direction of multimodal agents that could be integrated into future autonomous workflows.",
    "tags": [
     "openai"
@@ -933,8 +933,8 @@
    "url": "https://huggingface.co/papers/2612.28290",
    "source": "huggingface_papers",
    "category": "Inspiration",
-   "summary": "Paper describes a method for training search agents that iteratively synthesize tasks and improve via policy guidance, aiming for self‑improvement over long searches.",
-   "why_it_matters": "Introduces concepts that could shape next‑generation autonomous search agents you might prototype.",
+   "summary": "Paper describes a method for training search agents that iteratively synthesize tasks and improve via policy guidance, aiming for self\u2011improvement over long searches.",
+   "why_it_matters": "Introduces concepts that could shape next\u2011generation autonomous search agents you might prototype.",
    "tags": [
     "search-agent",
     "policy-guided"
@@ -992,8 +992,8 @@
    "url": "https://github.com/anthropics/rattle",
    "source": "hacker_news",
    "category": "Inspiration",
-   "summary": "Rattle is a domain‑specific language introduced by Anthropic for prompting and orchestrating LLM behavior, discussed on Hacker News.",
-   "why_it_matters": "Shows a new way to structure prompts that could simplify multi‑step agent logic.",
+   "summary": "Rattle is a domain\u2011specific language introduced by Anthropic for prompting and orchestrating LLM behavior, discussed on Hacker News.",
+   "why_it_matters": "Shows a new way to structure prompts that could simplify multi\u2011step agent logic.",
    "tags": [
     "anthropic",
     "rattle"
@@ -1022,7 +1022,7 @@
    "url": "https://github.com/f/prompts.chat",
    "source": "github_search",
    "category": "Inspiration",
-   "summary": "A community‑curated collection of ChatGPT prompts, hosted as an open‑source MDX site that can be self‑hosted for privacy. Includes search and categorization features.",
+   "summary": "A community\u2011curated collection of ChatGPT prompts, hosted as an open\u2011source MDX site that can be self\u2011hosted for privacy. Includes search and categorization features.",
    "why_it_matters": "Can serve as a prompt library for building more capable agent prompts without external dependencies.",
    "tags": [
     "prompts.chat"
@@ -1051,7 +1051,7 @@
    "url": "https://arxiv.org/abs/2612.29424v1",
    "source": "arxiv_ai",
    "category": "Inspiration",
-   "summary": "Introduces FrontierCutBench, a benchmark that evaluates AI agents on end‑to‑end video editing tasks, requiring multimodal understanding, planning, tool invocation, and rendering.",
+   "summary": "Introduces FrontierCutBench, a benchmark that evaluates AI agents on end\u2011to\u2011end video editing tasks, requiring multimodal understanding, planning, tool invocation, and rendering.",
    "why_it_matters": "Shows emerging evaluation criteria for agents that could inform future autonomous workflow design.",
    "tags": [
     "frontiercutbench"
@@ -1109,8 +1109,8 @@
    "url": "https://arxiv.org/abs/2612.29398v1",
    "source": "arxiv_ai",
    "category": "Inspiration",
-   "summary": "Analyzes 106 experiments on human‑AI collaboration, finding that teams often outperform humans alone but fall short of the best individual member. It discusses co‑adaptation dynamics.",
-   "why_it_matters": "Provides empirical insights that can guide the design of multi‑agent systems interacting with humans.",
+   "summary": "Analyzes 106 experiments on human\u2011AI collaboration, finding that teams often outperform humans alone but fall short of the best individual member. It discusses co\u2011adaptation dynamics.",
+   "why_it_matters": "Provides empirical insights that can guide the design of multi\u2011agent systems interacting with humans.",
    "tags": [
     "human-ai-teaming"
    ],
@@ -1137,8 +1137,8 @@
    "url": "https://arxiv.org/abs/2612.29415v1",
    "source": "arxiv_ai",
    "category": "Inspiration",
-   "summary": "The paper analyses how key‑value cache growth in full‑duplex speech models can be managed by learning eviction policies.",
-   "why_it_matters": "Cache‑efficient speech agents could reduce memory footprints for long‑running voice assistants.",
+   "summary": "The paper analyses how key\u2011value cache growth in full\u2011duplex speech models can be managed by learning eviction policies.",
+   "why_it_matters": "Cache\u2011efficient speech agents could reduce memory footprints for long\u2011running voice assistants.",
    "tags": [
     "duplexkv"
    ],
@@ -1166,8 +1166,8 @@
    "url": "https://arxiv.org/abs/2612.29410v1",
    "source": "arxiv_ai",
    "category": "Inspiration",
-   "summary": "Proposes a bidirectional cross‑encoder method to score the faithfulness of LLM‑generated answers against cited evidence.",
-   "why_it_matters": "Provides a new evaluation technique that could improve the reliability checks of agent‑generated outputs.",
+   "summary": "Proposes a bidirectional cross\u2011encoder method to score the faithfulness of LLM\u2011generated answers against cited evidence.",
+   "why_it_matters": "Provides a new evaluation technique that could improve the reliability checks of agent\u2011generated outputs.",
    "tags": [],
    "published_at": "2026-12-17T18:55:38Z",
    "topics": [
@@ -1193,8 +1193,8 @@
    "url": "https://huggingface.co/papers/2612.25628",
    "source": "huggingface_papers",
    "category": "Inspiration",
-   "summary": "FEAL proposes a benchmark to assess AI agents’ ability to autonomously decide when and how to perform measurements in a lab setting.",
-   "why_it_matters": "Provides a framework for measuring agent autonomy that could be adapted to production AI‑agent pipelines.",
+   "summary": "FEAL proposes a benchmark to assess AI agents\u2019 ability to autonomously decide when and how to perform measurements in a lab setting.",
+   "why_it_matters": "Provides a framework for measuring agent autonomy that could be adapted to production AI\u2011agent pipelines.",
    "tags": [
     "feal"
    ],
@@ -1222,7 +1222,7 @@
    "url": "https://arxiv.org/abs/2612.29399v1",
    "source": "arxiv_ai",
    "category": "Inspiration",
-   "summary": "Introduces CRISP, a framework for measuring how faithfully a model’s chain‑of‑thought reasoning reflects its final answer by intervening on intermediate steps. It provides new metrics for reasoning evaluation.",
+   "summary": "Introduces CRISP, a framework for measuring how faithfully a model\u2019s chain\u2011of\u2011thought reasoning reflects its final answer by intervening on intermediate steps. It provides new metrics for reasoning evaluation.",
    "why_it_matters": "Offers ideas for building more trustworthy reasoning checks into autonomous agents.",
    "tags": [
     "crisp",
@@ -1251,7 +1251,7 @@
    "url": "https://arxiv.org/abs/2612.29403v1",
    "source": "arxiv_ai",
    "category": "Inspiration",
-   "summary": "The paper critiques common reward‑model evaluation metrics that can be gamed by simple counting strategies, proposing alternative assessments for reasoning ability. It highlights pitfalls in current benchmark designs.",
+   "summary": "The paper critiques common reward\u2011model evaluation metrics that can be gamed by simple counting strategies, proposing alternative assessments for reasoning ability. It highlights pitfalls in current benchmark designs.",
    "why_it_matters": "Helps engineers understand evaluation blind spots when measuring agent reasoning performance.",
    "tags": [
     "arxiv",
@@ -1280,7 +1280,7 @@
    "url": "https://huggingface.co/papers/2612.28814",
    "source": "huggingface_papers",
    "category": "Inspiration",
-   "summary": "Introduces a benchmark for measuring how faithfully LLM‑generated user profiles reflect underlying interaction histories.",
+   "summary": "Introduces a benchmark for measuring how faithfully LLM\u2011generated user profiles reflect underlying interaction histories.",
    "why_it_matters": "Helps assess whether your agents produce trustworthy user representations for downstream recommendation tasks.",
    "tags": [],
    "published_at": "2026-12-17T14:40:18.000Z",
@@ -1307,8 +1307,8 @@
    "url": "https://huggingface.co/papers/2612.23707",
    "source": "huggingface_papers",
    "category": "Inspiration",
-   "summary": "The paper studies how language models can be coaxed into unsafe behavior through multi‑turn adversarial interactions, showing that static safety datasets become off‑policy when defenders adapt. It proposes adversarial self‑play as a way to generate more realistic safety challenges.",
-   "why_it_matters": "Understanding multi‑turn attack patterns helps engineers design more robust guardrails for autonomous agents.",
+   "summary": "The paper studies how language models can be coaxed into unsafe behavior through multi\u2011turn adversarial interactions, showing that static safety datasets become off\u2011policy when defenders adapt. It proposes adversarial self\u2011play as a way to generate more realistic safety challenges.",
+   "why_it_matters": "Understanding multi\u2011turn attack patterns helps engineers design more robust guardrails for autonomous agents.",
    "tags": [
     "huggingface",
     "adversarial-self-play"
@@ -1333,11 +1333,11 @@
    "rank": 45
   },
   {
-   "title": "Same AES, Different Universe: Browser Crypto vs Application Crypto 🔐",
+   "title": "Same AES, Different Universe: Browser Crypto vs Application Crypto \ud83d\udd10",
    "url": "https://dev.to/akhourianmolkumar/same-aes-different-universe-browser-crypto-vs-application-crypto-1534",
    "source": "devto_articles",
    "category": "Skip",
-   "summary": "The article compares AES‑256‑GCM implementations in browsers versus desktop applications, highlighting subtle security differences.",
+   "summary": "The article compares AES\u2011256\u2011GCM implementations in browsers versus desktop applications, highlighting subtle security differences.",
    "why_it_matters": "While informative, it does not address security of the Python/LLM stack the target engineer uses.",
    "tags": [],
    "published_at": "2026-12-18T11:05:47Z",
@@ -1360,7 +1360,7 @@
    "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
    "source": "hacker_news",
    "category": "Skip",
-   "summary": "Cockroach Labs explains its shift from open‑source to a Business Source License and a new proprietary license for future releases.",
+   "summary": "Cockroach Labs explains its shift from open\u2011source to a Business Source License and a new proprietary license for future releases.",
    "why_it_matters": "Licensing change is a business decision, not a security incident or technical shift the engineer needs to act on now.",
    "tags": [
     "cockroachdb"
@@ -1411,7 +1411,7 @@
    "url": "https://dev.to/dannwaneri/execution-is-cheap-now-attention-isnt-5dgl",
    "source": "devto_articles",
    "category": "Skip",
-   "summary": "Opinion piece reflecting on productivity impacts of AI‑augmented workflows and context switching.",
+   "summary": "Opinion piece reflecting on productivity impacts of AI\u2011augmented workflows and context switching.",
    "why_it_matters": "Lacks concrete technical content relevant to building or operating agents.",
    "tags": [],
    "published_at": "2026-12-18T10:45:00Z",
@@ -1434,7 +1434,7 @@
    "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
    "source": "hacker_news",
    "category": "Skip",
-   "summary": "Report on HMRC's failure to patch a 2017 WebLogic CVE, leading to a breach of 8.5 million records.",
+   "summary": "Report on HMRC's failure to patch a 2017 WebLogic CVE, leading to a breach of 8.5\u202fmillion records.",
    "why_it_matters": "Security incident concerns a legacy Oracle server, not tools used by the target engineer.",
    "tags": [],
    "published_at": "2026-12-18T18:20:59Z",
@@ -1457,7 +1457,7 @@
    "url": "https://portwatch-vi.xyz/",
    "source": "hacker_news",
    "category": "Skip",
-   "summary": "A community‑run tracker scores progress on porting a leaked Xbox Series build of GTA VI to Linux.",
+   "summary": "A community\u2011run tracker scores progress on porting a leaked Xbox Series build of GTA\u202fVI to Linux.",
    "why_it_matters": "Gaming porting efforts have no bearing on AI agent development or cloud infrastructure.",
    "tags": [],
    "published_at": "2026-12-18T21:47:17Z",
@@ -1480,8 +1480,8 @@
    "url": "https://github.com/unitycatalog/unitycatalog",
    "source": "github_trending",
    "category": "Skip",
-   "summary": "Unity Catalog is a Java‑based open source multi‑modal catalog for data and AI assets. It focuses on metadata management and governance.",
-   "why_it_matters": "The engineer’s stack is Python‑centric and does not rely on Java catalog services.",
+   "summary": "Unity Catalog is a Java\u2011based open source multi\u2011modal catalog for data and AI assets. It focuses on metadata management and governance.",
+   "why_it_matters": "The engineer\u2019s stack is Python\u2011centric and does not rely on Java catalog services.",
    "tags": [
     "unitycatalog"
    ],
@@ -1530,7 +1530,7 @@
    "url": "https://github.com/HKUDS/Vibe-Trading",
    "source": "github_trending",
    "category": "Skip",
-   "summary": "A Python project describing a personal trading agent named Vibe‑Trading.",
+   "summary": "A Python project describing a personal trading agent named Vibe\u2011Trading.",
    "why_it_matters": "Focuses on finance/trading hype rather than general AI agent infrastructure.",
    "tags": [],
    "published_at": "2026-12-18T20:06:21Z",
@@ -1578,7 +1578,7 @@
    "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
    "source": "hacker_news",
    "category": "Skip",
-   "summary": "A Hacker News discussion about the roadmap for the libjpeg‑turbo image codec.",
+   "summary": "A Hacker News discussion about the roadmap for the libjpeg\u2011turbo image codec.",
    "why_it_matters": "Image compression details are unrelated to AI agent workflows or infrastructure concerns.",
    "tags": [],
    "published_at": "2026-12-18T14:18:32Z",
@@ -1651,7 +1651,7 @@
    "url": "https://dev.to/startupcafe/open-source-the-fourteen-lines-that-changed-my-career-1fco",
    "source": "devto_articles",
    "category": "Skip",
-   "summary": "Personal essay about how a small documentation change in an open‑source project impacted the author’s career.",
+   "summary": "Personal essay about how a small documentation change in an open\u2011source project impacted the author\u2019s career.",
    "why_it_matters": "Inspirational but offers no technical guidance for building agents or infrastructure.",
    "tags": [],
    "published_at": "2026-12-18T08:00:00Z",
@@ -1674,7 +1674,7 @@
    "url": "https://immich.app/blog/v4.0.0-release",
    "source": "hacker_news",
    "category": "Skip",
-   "summary": "Release notes for Immich, a self‑hosted photo management app, adding passkeys and backup features.",
+   "summary": "Release notes for Immich, a self\u2011hosted photo management app, adding passkeys and backup features.",
    "why_it_matters": "Not related to AI agents, LLMs, or infrastructure that the target engineer works with.",
    "tags": [],
    "published_at": "2026-12-18T21:51:46Z",
@@ -1697,7 +1697,7 @@
    "url": "https://github.com/NVIDIA/physicsnemo",
    "source": "github_trending",
    "category": "Skip",
-   "summary": "PhysicsNeMo is an open‑source framework for training and deploying physics‑aware AI models.",
+   "summary": "PhysicsNeMo is an open\u2011source framework for training and deploying physics\u2011aware AI models.",
    "why_it_matters": "The repository targets scientific simulation rather than LLM agents or cloud infra.",
    "tags": [],
    "published_at": "2026-12-19T01:01:53Z",
@@ -1720,8 +1720,8 @@
    "url": "https://dev.meta.ai/models/muse-video",
    "source": "hacker_news",
    "category": "Skip",
-   "summary": "Meta’s Muse Video 2 model generates short video clips from text and reference media.",
-   "why_it_matters": "Video generation is not directly applicable to building AI agents or Python‑centric tooling.",
+   "summary": "Meta\u2019s Muse Video 2 model generates short video clips from text and reference media.",
+   "why_it_matters": "Video generation is not directly applicable to building AI agents or Python\u2011centric tooling.",
    "tags": [
     "muse-video-2",
     "meta"
@@ -1750,7 +1750,7 @@
    "source": "github_trending",
    "category": "Skip",
    "summary": "The official source code of the PHP interpreter written in C.",
-   "why_it_matters": "The engineer's stack is Python‑centric; PHP interpreter changes do not affect their work.",
+   "why_it_matters": "The engineer's stack is Python\u2011centric; PHP interpreter changes do not affect their work.",
    "tags": [],
    "published_at": "2026-12-18T22:36:40Z",
    "topics": [
@@ -1774,7 +1774,7 @@
    "url": "https://github.com/Leonxlnx/cinetic",
    "source": "github_trending",
    "category": "Skip",
-   "summary": "Cinetic generates motion‑design videos from code, marketed as \"directed by your coding agent.\"",
+   "summary": "Cinetic generates motion\u2011design videos from code, marketed as \"directed by your coding agent.\"",
    "why_it_matters": "The project focuses on visual effects rather than AI agent workflows or infrastructure.",
    "tags": [],
    "published_at": "2026-12-16T16:54:37Z",
@@ -1797,7 +1797,7 @@
    "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
    "source": "hacker_news",
    "category": "Skip",
-   "summary": "A performance report on running Cyberpunk 2077 on ARM‑based hardware.",
+   "summary": "A performance report on running Cyberpunk 2077 on ARM\u2011based hardware.",
    "why_it_matters": "Gaming performance tuning is outside the target focus on AI agents and infrastructure.",
    "tags": [],
    "published_at": "2026-12-19T01:31:44Z",
@@ -1872,7 +1872,7 @@
    "url": "https://github.com/harry0703/MoneyPrinterTurbo",
    "source": "github_search",
    "category": "Skip",
-   "summary": "Generates high‑definition short videos from a topic or keyword using an automated AI workflow.",
+   "summary": "Generates high\u2011definition short videos from a topic or keyword using an automated AI workflow.",
    "why_it_matters": "Video generation is unrelated to agent workflows or production AI infrastructure.",
    "tags": [],
    "published_at": "2026-12-19T01:19:19Z",
@@ -1897,7 +1897,7 @@
    "url": "https://rohan.padhye.org/posts/peer-review-is-broken.html",
    "source": "hacker_news",
    "category": "Skip",
-   "summary": "An opinion piece on the strain of peer‑review processes in computer‑science conferences.",
+   "summary": "An opinion piece on the strain of peer\u2011review processes in computer\u2011science conferences.",
    "why_it_matters": "The article discusses academic workflow, not the technical stack used by AI engineers.",
    "tags": [],
    "published_at": "2026-12-18T16:48:29Z",
@@ -1947,7 +1947,7 @@
    "url": "https://arxiv.org/abs/2612.29405v1",
    "source": "arxiv_ai",
    "category": "Skip",
-   "summary": "Presents algorithms for identifying minimal front‑door adjustment sets in causal graphs.",
+   "summary": "Presents algorithms for identifying minimal front\u2011door adjustment sets in causal graphs.",
    "why_it_matters": "Causal inference algorithms are not directly applicable to building or deploying AI agents in the described stack.",
    "tags": [],
    "published_at": "2026-12-17T18:54:10Z",
@@ -1972,8 +1972,8 @@
    "url": "https://arxiv.org/abs/2612.29421v1",
    "source": "arxiv_ai",
    "category": "Skip",
-   "summary": "Research paper proposing adaptive tokenization for 3‑D point‑cloud autoencoders, focusing on geometric token counts.",
-   "why_it_matters": "Focuses on 3‑D vision without a clear path to agentic or production tooling.",
+   "summary": "Research paper proposing adaptive tokenization for 3\u2011D point\u2011cloud autoencoders, focusing on geometric token counts.",
+   "why_it_matters": "Focuses on 3\u2011D vision without a clear path to agentic or production tooling.",
    "tags": [],
    "published_at": "2026-12-17T18:57:40Z",
    "topics": [
@@ -2022,7 +2022,7 @@
    "url": "https://arxiv.org/abs/2612.29447v1",
    "source": "arxiv_ai",
    "category": "Skip",
-   "summary": "Research paper on controlling sparsity in joint‑embedding predictive architectures, noting performance trade‑offs.",
+   "summary": "Research paper on controlling sparsity in joint\u2011embedding predictive architectures, noting performance trade\u2011offs.",
    "why_it_matters": "Pure research without clear path to agent tooling or infrastructure.",
    "tags": [],
    "published_at": "2026-12-17T18:59:58Z",
@@ -2068,7 +2068,7 @@
    "url": "https://arxiv.org/abs/2612.29444v1",
    "source": "arxiv_ai",
    "category": "Skip",
-   "summary": "Paper proposing a method to reduce compute for video world models by adaptive caching and re‑anchoring.",
+   "summary": "Paper proposing a method to reduce compute for video world models by adaptive caching and re\u2011anchoring.",
    "why_it_matters": "Focuses on video modeling at the edge, not on agent or LLM infrastructure.",
    "tags": [],
    "published_at": "2026-12-17T18:59:57Z",
@@ -2091,7 +2091,7 @@
    "url": "https://huggingface.co/papers/2612.29437",
    "source": "huggingface_papers",
    "category": "Skip",
-   "summary": "The paper introduces joint discrete diffusion models that aim to improve token‑level parallel generation quality, but remains theoretical with no immediate tooling.",
+   "summary": "The paper introduces joint discrete diffusion models that aim to improve token\u2011level parallel generation quality, but remains theoretical with no immediate tooling.",
    "why_it_matters": "No practical impact for building agents or infrastructure right now.",
    "tags": [],
    "published_at": "2026-12-17T18:59:35.000Z",
@@ -2114,7 +2114,7 @@
    "url": "https://arxiv.org/abs/2612.29429v1",
    "source": "arxiv_ai",
    "category": "Skip",
-   "summary": "Research paper on differentiable physics simulators using GPU‑batched auto‑differentiation.",
+   "summary": "Research paper on differentiable physics simulators using GPU\u2011batched auto\u2011differentiation.",
    "why_it_matters": "Focuses on simulation research without a clear path to agent tooling or production infra.",
    "tags": [],
    "published_at": "2026-12-17T18:58:36Z",
@@ -2137,8 +2137,8 @@
    "url": "https://huggingface.co/papers/2612.29393",
    "source": "huggingface_papers",
    "category": "Skip",
-   "summary": "Introduces Flint, a benchmark of 283 3‑D puzzles to evaluate embodied fluid intelligence.",
-   "why_it_matters": "Pure 3‑D benchmark with no immediate relevance to Python‑based agent workflows.",
+   "summary": "Introduces Flint, a benchmark of 283 3\u2011D puzzles to evaluate embodied fluid intelligence.",
+   "why_it_matters": "Pure 3\u2011D benchmark with no immediate relevance to Python\u2011based agent workflows.",
    "tags": [],
    "published_at": "2026-12-17T18:51:00.000Z",
    "topics": [],
@@ -2160,7 +2160,7 @@
    "url": "https://huggingface.co/papers/2612.28870",
    "source": "huggingface_papers",
    "category": "Skip",
-   "summary": "Presents a world‑model that predicts 3D physics from RGB video, focusing on simulation rather than agent tooling.",
+   "summary": "Presents a world\u2011model that predicts 3D physics from RGB video, focusing on simulation rather than agent tooling.",
    "why_it_matters": "No clear path to building production AI agents or infrastructure from this work.",
    "tags": [],
    "published_at": "2026-12-17T15:03:22.000Z",
@@ -2183,7 +2183,7 @@
    "url": "https://huggingface.co/papers/2612.28817",
    "source": "huggingface_papers",
    "category": "Skip",
-   "summary": "Introduces a physics‑based benchmark for agents executing abstract goals in 3D simulated environments.",
+   "summary": "Introduces a physics\u2011based benchmark for agents executing abstract goals in 3D simulated environments.",
    "why_it_matters": "The benchmark focuses on visual 3D interaction, which is outside the engineer's current focus on production cloud AI agents.",
    "tags": [],
    "published_at": "2026-12-17T14:40:56.000Z",
@@ -2209,8 +2209,8 @@
    "url": "https://huggingface.co/papers/2612.28528",
    "source": "huggingface_papers",
    "category": "Skip",
-   "summary": "Research on JEPA world models that learn action dynamics beyond expert trajectories, targeting goal‑conditioned planning.",
-   "why_it_matters": "World‑model research not directly applicable to production AI agent pipelines today.",
+   "summary": "Research on JEPA world models that learn action dynamics beyond expert trajectories, targeting goal\u2011conditioned planning.",
+   "why_it_matters": "World\u2011model research not directly applicable to production AI agent pipelines today.",
    "tags": [],
    "published_at": "2026-12-17T12:24:06.000Z",
    "topics": [
@@ -2280,8 +2280,8 @@
    "url": "https://huggingface.co/papers/2612.28106",
    "source": "huggingface_papers",
    "category": "Skip",
-   "summary": "Introduces a benchmark for evaluating decision‑making in voice call AI systems.",
-   "why_it_matters": "The focus is on call‑center metrics, not on agent frameworks or infrastructure the reader uses.",
+   "summary": "Introduces a benchmark for evaluating decision\u2011making in voice call AI systems.",
+   "why_it_matters": "The focus is on call\u2011center metrics, not on agent frameworks or infrastructure the reader uses.",
    "tags": [],
    "published_at": "2026-12-17T07:40:36.000Z",
    "topics": [],
@@ -2304,7 +2304,7 @@
    "source": "huggingface_papers",
    "category": "Skip",
    "summary": "Describes a sparse foundation model aimed at answering association, intervention, and counterfactual queries on tabular data.",
-   "why_it_matters": "Focuses on tabular causality research without immediate tooling for LLM‑based agents.",
+   "why_it_matters": "Focuses on tabular causality research without immediate tooling for LLM\u2011based agents.",
    "tags": [],
    "published_at": "2026-12-16T21:20:47.000Z",
    "topics": [],
@@ -2326,8 +2326,8 @@
    "url": "https://huggingface.co/papers/2612.29367",
    "source": "huggingface_papers",
    "category": "Skip",
-   "summary": "Paper on world‑model generation for autonomous‑driving policy safety, emphasizing safe‑driving data bias.",
-   "why_it_matters": "Domain‑specific to self‑driving; not applicable to general AI agent workflows.",
+   "summary": "Paper on world\u2011model generation for autonomous\u2011driving policy safety, emphasizing safe\u2011driving data bias.",
+   "why_it_matters": "Domain\u2011specific to self\u2011driving; not applicable to general AI agent workflows.",
    "tags": [],
    "published_at": "2026-12-17T00:00:00.000Z",
    "topics": [
@@ -2351,7 +2351,7 @@
    "url": "https://arxiv.org/abs/2612.29437v1",
    "source": "arxiv_ai",
    "category": "Skip",
-   "summary": "Research paper proposing joint discrete diffusion models to improve token‑level parallel generation.",
+   "summary": "Research paper proposing joint discrete diffusion models to improve token\u2011level parallel generation.",
    "why_it_matters": "Pure research with no immediate tooling impact for building agents or infrastructure.",
    "tags": [],
    "published_at": "2026-12-17T18:59:35Z",
@@ -2395,11 +2395,11 @@
    "rank": 89
   },
   {
-   "title": "HF Paper: Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
+   "title": "HF Paper: Surround: Camera-Controllable 360\u00b0 Video Generation from Sparse Views via Persistent 3D Conditioning",
    "url": "https://huggingface.co/papers/2612.22924",
    "source": "huggingface_papers",
    "category": "Skip",
-   "summary": "Research on generating 360° video from few views using diffusion and 3D conditioning.",
+   "summary": "Research on generating 360\u00b0 video from few views using diffusion and 3D conditioning.",
    "why_it_matters": "No direct relevance to agent workflows or infrastructure engineering.",
    "tags": [],
    "published_at": "2026-12-14T18:55:40.000Z",
