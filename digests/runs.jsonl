@@ -60,3 +60,4 @@
 {"date": "2026-12-21", "at": "2026-12-21T03:50:38.366836+00:00", "duration_seconds": 549.2, "harvested": 108, "novel": 74, "kept": 37, "unreviewed": 0, "security": 0, "failed_sources": []}
 {"date": "2026-12-22", "at": "2026-12-22T03:50:52.687733+00:00", "duration_seconds": 601.9, "harvested": 118, "novel": 84, "kept": 39, "unreviewed": 0, "security": 0, "failed_sources": []}
 {"date": "2026-12-23", "at": "2026-12-23T03:46:22.103521+00:00", "duration_seconds": 316.2, "harvested": 126, "novel": 93, "kept": 37, "unreviewed": 0, "security": 0, "failed_sources": []}
+{"date": "2026-12-24", "at": "2026-12-24T03:46:13.265754+00:00", "duration_seconds": 300.3, "harvested": 126, "novel": 105, "kept": 44, "unreviewed": 0, "security": 0, "failed_sources": []}
