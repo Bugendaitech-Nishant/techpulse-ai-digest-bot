@@ -143,7 +143,7 @@
    ],
    "next_step": "Try",
    "next_step_detail": "Clone the repo and run `npm install && npm run dev` to spin up a local bot fleet.",
-   "story_id": "",
+   "story_id": "a6d839f3b6",
    "verification": "corrected",
    "verification_note": "",
    "relevance_score": 1.0,

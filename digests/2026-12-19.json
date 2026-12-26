@@ -112,7 +112,7 @@
    ],
    "next_step": "Try",
    "next_step_detail": "Install via `pip install orca-cli` and launch a sample bot with `orca run sample-bot`.",
-   "story_id": "",
+   "story_id": "a6d839f3b6",
    "verification": "corrected",
    "verification_note": "",
    "relevance_score": 1.0,
